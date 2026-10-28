@@ -1,0 +1,15 @@
+# Python environments
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Caches
+.cache/
+wandb/
+
+# macOS
+.DS_Store

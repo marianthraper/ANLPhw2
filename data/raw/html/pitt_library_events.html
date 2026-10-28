@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- iid: 497 -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            
+            <link href="https://static-assets-us.libcal.com/bootstrap_23/bootstrap3_16.min.css" rel="stylesheet">
+    
+
+    <link href="//cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <link href="https://static-assets-us.libcal.com/css_165/LibCal_public.min.css" rel="stylesheet">
+    <link href="https://static-assets-us.libcal.com/css_165/print.min.css" rel="stylesheet" media="print">
+    
+<script src="https://static-assets-us.libcal.com/jquery_16/jquery.min.js"></script>
+
+
+    <script src="https://static-assets-us.libcal.com/bootstrap_23/bootstrap3.min.js"></script>
+    <script src="https://static-assets-us.libcal.com/js_165/LibCal_public.min.js"></script>
+        <script>
+    springSpace.dateFormat = "dddd, MMMM D, YYYY";
+    springSpace.dateShortFormat = "dddd, MMMM D, YYYY";
+    springSpace.timeFormat = "h:mma";
+    springSpace.timezone = 'America/New_York';
+    springSpace.currency = "USD";
+
+    springSpace.language = 'en'; // en
+    springSpace.locale = 'en-US'; // en-US
+
+    springSpace.phpTimeFormat = 'g:ia';
+
+    springSpace.bootstrapAsset = 'https://static-assets-us.libcal.com/bootstrap_23/bootstrap3_16.min.css';
+    springSpace.publicCssAsset = 'https://static-assets-us.libcal.com/css_165/LibCal_public.min.css';
+    springSpace.adminCssAsset = 'https://static-assets-us.libcal.com/css_165/LibCal_admin.min.css';
+</script>
+        <title>
+                LibCal -
+        University of Pittsburgh
+    </title>
+    <style>
+            .container {
+            width: 100%;
+        }
+
+        @media (min-width: 768px) {
+            .container {
+                padding-left: 24px;
+                padding-right: 24px;
+            }
+
+            .s-lc-public-banner, .s-lc-public-footer {
+                margin-right: -24px;
+                margin-left: -24px;
+            }
+        }
+    </style>
+        <link rel="stylesheet" href="https://static-assets-us.libcal.com/fullcalendar_16/fullcalendar.min.css"/>
+    <style>
+@import url('https://fonts.googleapis.com/css?family=Open+Sans:400,600,700|Rubik:400,600,700&display=swap');
+
+@import url(https://fonts.googleapis.com/css?family=Crete+Round:400,400italic);@import url(https://fonts.googleapis.com/css?family=PT+Sans:400,700,400italic,700italic);
+
+/* Change site width -- Aug 2020-- MJJ */
+
+body {
+  font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+   font-size: 15px;
+  font-weight: normal;
+  font-style: normal;
+  line-height: 1.5;
+  background: #ffffff;
+  word-wrap: break-word;
+    padding-left: 0px;
+    padding-right: 0px;
+}
+
+h1, p#s-lc-eq-grid-help {font-size:24px; font-family: Rubik, Helvetica, Arial, sans-serif; color: #003594;}
+p#s-lc-eq-grid-help {color: #FF0000;}
+
+h1#s-lc-public-header-title {
+    font-size: 50px;
+    margin: -2px 10px 10px 0;
+    font-weight: bold;
+}
+
+.s-lc-public-header-description {
+    font-size: 20px;
+    margin-left: 0;
+    margin-bottom: 0;
+    margin-right: 10px;
+    margin-top: -10px;
+}
+
+.container {
+    padding: 0 20px;
+}
+
+@media (min-width: 1200px){
+.container {
+    width: 90%;
+}
+}
+
+/* new CSS rule changes -- August 2020-- mjj **********************************************************************************************************************************************************************************************************************************************************************************************************************************/
+
+
+/* Header ***********************************************************************************************/
+#header {
+  height: 100%;
+  clear: both;
+  border-bottom: solid 0px #003594;
+  padding: 0px;
+  margin-bottom: 0px;
+}
+
+#header_left {
+  width: 100%;
+  height: 100%;
+  float: left;
+  display: block;
+  margin-top: 0px;
+  margin-left: 0px;
+  position: relative;
+  top: auto;
+  right: auto;
+}
+
+#header_left h1 {
+  text-indent: -1000px;
+  height: 0;
+  margin: 0px;
+}
+
+.s-lc-box-title h1 {
+    font-size: 22px;
+    margin: 0;
+    line-height: normal;
+    color: #fff;
+}
+
+.fc-toolbar h2 {
+    font-size: 2em;
+    margin: 0 0 20px 0;
+}
+
+#header_right {
+  width: 100%;
+  float: right;
+  display: block;
+  margin: 0;
+  background-color: #003594;
+}
+#header_left a img {
+  width: 100%;
+  height: auto;
+}
+
+@media only screen and (max-width: 750px) {
+
+  #header {
+    height: 100%;
+    width: 100%;
+    clear: both;
+    border-bottom: solid 0px #003594;
+    padding: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+  }
+	
+	
+}
+
+
+@media only screen and (max-width: 550px) {
+  #header {
+    height: 100%;
+    width: 100%;
+    clear: both;
+    border-bottom: solid 0px #003594;
+    padding: 0px;
+    margin-top: 0px;
+    margin-bottom: 30px;
+  }
+  #header_left a img {
+    width: 100%;
+    height: auto;
+    padding: 0;
+  }
+  #header_left {
+    width: 100%;
+	height: auto;
+    float: left;
+    display: block;
+    margin-top: 0;
+    margin-left: 0px;
+	z-index: 0;
+    padding: 0px;
+  }
+  #header_right {
+    width: auto;
+    float: right;
+    display: block;
+    margin: 0 0 20px 0;
+    background-color: #003594;
+    z-index: 100;
+  }
+}
+@media (min-width: 1000px) {
+  #header {
+    height: 137px;
+    clear: both;
+    border-bottom: solid 36px #003594;
+    padding: 0px;
+    margin-bottom: 30px;
+    margin-top: 20px;
+  }
+  #header_left {
+    width: 400px;
+    float: left;
+    display: inline-block;
+    margin-top: 15px;
+    margin-left: 20px;
+    z-index: 500;
+    position: relative;
+    top: auto;
+    right: auto;
+  }
+  #header_right {
+    width: auto;
+    float: right;
+    display: inline-block;
+    margin: 37px 20px 0px 0px;
+    background-color: transparent;
+  }
+  #header_left a img {
+    width: 100%;
+    max-width: 570px;
+    height: auto;
+  }
+}
+
+@media (max-width: 1060px) {
+
+	#header_left, #header_right {
+		margin: 0px;
+	}
+	
+	
+}
+
+/*Navigation to uls homepage***********************************************/
+
+
+ul.tb-megamenu {
+  list-style: none;
+}
+.tb-megamenu li a {
+  border-right: 0px solid #222;
+  border-top: 0;
+  color: #004f9e;
+  font-weight: 600;
+  padding: 15px 20px;
+  text-shadow: none;
+  display: inline-block;
+  cursor: pointer;
+  list-style: none;
+  font-size: 20px;
+  text-decoration: none;
+  width: auto;
+}
+.tb-megamenu li a:hover {
+  background-color: #feb81c;
+  color: #004f9e;
+  text-decoration: none;
+  text-shadow: none;
+  outline: none;
+}
+.tb-megamenu li {
+  float: left;
+  margin-left: 0%;
+}
+
+@media (max-width: 1000px) {
+  .tb-megamenu li a {
+    color: #fff;
+  }
+}
+
+@media (max-width: 750px) {	
+
+	.tb-megamenu li {
+    float: left;
+    margin-left: 0%;
+    width: 100%;
+    text-align: center;
+}
+	
+	.tb-megamenu li a {
+    font-size: 25px;
+    text-decoration: none;
+    width: 100%;
+	border-bottom: solid 1px #fff;
+	padding: 10px 20px;
+}
+	
+	ul.tb-megamenu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}	
+	
+}
+
+#s-lg-tabs-container .nav-tabs > li > a, #s-lg-tabs-container .nav-tabs > li > button, #s-lg-tabs-container .nav-pills > li > a, #s-lg-tabs-container .nav-pills > li > button {
+    border: 1px solid transparent;
+    -webkit-border-radius: 4px 4px 0 0;
+    -moz-border-radius: 4px 4px 0 0;
+    border-radius: 4px 4px 0 0;
+    background-color: #003594;
+    color: #fff;
+    font-weight: bold;
+    padding: 4px 15px;
+}
+
+#s-lg-tabs-container .nav-tabs > .active > a, #s-lg-tabs-container .nav-tabs > .active > button, #s-lg-tabs-container .nav-pills > .active > a, #s-lg-tabs-container .nav-pills > .active > button {
+    color: #fff;
+    cursor: default;
+    background-color: #337ab7;
+    border: 1px solid transparent;
+    -webkit-border-radius: 4px 4px 0 0;
+    -moz-border-radius: 4px 4px 0 0;
+    border-radius: 4px 4px 0 0;
+    border-bottom-color: transparent;
+    font-weight: bold;
+}
+
+#s-lg-tabs-container .nav-tabs > li > a:hover, #s-lg-tabs-container .nav-tabs > li > button:hover, #s-lg-tabs-container .nav-pills > li > a:hover, #s-lg-tabs-container .nav-pills > li > button:hover {
+    border: 1px solid transparent;
+    -webkit-border-radius: 4px 4px 0 0;
+    -moz-border-radius: 4px 4px 0 0;
+    border-radius: 4px 4px 0 0;
+    background-color: #feb81c;
+    color: #003594;
+}
+
+.label-info {
+    background-color: #003594;
+}
+
+.label-info[href]:focus, .label-info[href]:hover {
+    background-color: #feb81c;
+    color: #003594;
+}
+
+.s-lib-box .s-lib-box-title {
+    border-bottom: 0px;
+    font-size: 20px;
+    color: #333333;
+   font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-weight: bold!important;
+    line-height: 24px;
+    padding: 8px;
+}
+
+#s-lg-guide-tabs-title-bar {
+    border-top: 0px solid #70A1EB;
+}
+
+#s-lg-guide-desc-container {
+    margin-bottom: 30px;
+}
+
+#s-lib-public-header {
+    padding-bottom: 30px;
+}
+
+#s-lib-admin-bc .breadcrumb, #s-lib-bc .breadcrumb {
+    margin: 5px 0 10px;
+    font-weight: 700;
+    font-size: 15px;
+    padding: 0;
+    background-color: transparent;
+}
+
+@media only screen and (max-width: 550px) {
+	#s-lib-admin-bc .breadcrumb, #s-lib-bc .breadcrumb {
+    font-size: 20px;    
+}
+	
+}
+
+.s-lc-color-bars {
+    background-image:none;
+    background-image:none;
+    background-color: #003594;
+    color: #fff;
+}
+
+.s-lc-public-footer {
+    font-size: .9em;
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 5px;
+    border-top: 1px solid #bbb;
+    background-color: #ffffff;
+    margin: 40px 0 0 0;
+}
+
+div#s-lc-public-cust-footer p {
+    margin: 24px auto;
+    width: 80px;
+}
+
+#s-lc-public-bc .breadcrumb {
+    margin: 5px 0 5px 0;
+    font-weight: 700;
+    font-size: 15px;
+    padding: 0;
+    background-color: transparent;
+}
+
+</style>
+</head>
+<body id="index_php" class="s-lc-public s-lc-public-page-5">
+
+
+<a id="s-lc-public-skiplink" class="s-lc-skiplink alert-info" href="#s-lc-public-title-area">Skip to Main Content</a>
+
+<div id="s-lc-public-cust-header" role="banner"><div id="header">
+
+        <div id="header_left">
+            <a href="https://library.pitt.edu" target="_self"><img src="https://library.pitt.edu/themes/custom/uls2020/images/ULS_logo1.png" alt="University of Pittsburgh Library System" title="University of Pittsburgh Library System"/><h1>University of Pittsburgh Library System</h1></a>
+        </div><!--closeheaderleft-->
+
+        <div id="header_right">
+			<ul class="tb-megamenu">
+				<li class="tb-megamenu-item"><a href="https://library.pitt.edu/collections" title="Collections" target="_self">Collections</a></li> 
+				<li class="tb-megamenu-item"><a href="https://library.pitt.edu/libraries" title="Libraries" target="_self">Libraries</a></li>
+				<li class="tb-megamenu-item"><a href="https://library.pitt.edu/services" title="Services" target="_self">Services</a></li>
+				<li class="tb-megamenu-item"><a href="https://library.pitt.edu/about-us" title="About Us" target="_self">About Us</a></li>
+				<li class="tb-megamenu-item"><a href="https://pitt.primo.exlibrisgroup.com/discovery/account?vid=01PITT_INST:01PITT_INST&amp;section=overview&amp;lang=en" title="Log on to see about your loans, requests, fines and fee information">
+                    My Account</a></li>
+			</ul>	
+        </div><!--closeheaderright-->	
+</div><!--closeheader--></div>
+<div class="container">
+    
+    <div id="s-lc-public-bc" class="row">
+        <div class="col-md-12">
+            <nav aria-label="Breadcrumb">
+                <ol class="breadcrumb">
+                    <li><a href="http://www.library.pitt.edu/">University of Pittsburgh</a></li>
+
+                    <li class="s-lc-desktop-only"><a href="https://pitt.libcal.com" aria-current="page">LibCal</a></li>
+
+                    
+                    
+                                                        </ol>
+            </nav>
+        </div>
+    </div>
+
+    <noscript>
+        <div class="alert alert-danger" id="noscript">Your browser has javascript disabled. Without javascript some functions will not work.</div>
+    </noscript>
+
+    <main aria-label="Main Content">
+        <div id="s-lc-public-title-area">
+                    <div id="s-lc-public-header" class="s-lc-header row clearfix">
+        <div class="col-md-12">
+            <div class="s-lc-public-header-text">
+                                    <h1 id="s-lc-public-header-title">
+                        Reservable Library Spaces
+                    </h1>
+                
+                                    <div class="s-lc-public-header-description">
+                        Reserve a group study or audio/video production space!
+                    </div>
+                            </div>
+        </div>
+    </div>
+        </div>
+
+            <div id="s-lc-page-maincontent"><div class="s-lc-row row">
+			<div id="s-lc-page-column-0" class="s-lc-column-top col-md-12"></div>
+		</div><div class="s-lc-row row"><div id="s-lc-page-column-1" class="s-lc-page-column col-md-6"><div id="s-lc-box-6858-container" class="s-lc-box-container s-lc-color-bars-border  s-lc-box-type-1 s-lc-box-position-1">
+				<div id="s-lc-box-6858" class="s-lc-box s-lc-box-html" role="region" aria-label="Reserve a Space">
+					<div class="s-lc-box-title s-lc-color-bars s-lc-color-bars-border"><h1>Reserve a Space </h1></div>
+					<div class="s-lc-box-content clearfix"><div id="s-lc-content-text-100709" class="s-lc-content-text s-lc-content cf">
+			<p><strong><big>Hillman Library</big></strong></p>
+
+
+		</div><div id="s-lc-content-link-5267" class="s-lc-content-link s-lc-content"><a class="s-lc-content-link-a" href="http://pitt.libcal.com/spaces">Group Study Spaces</a></div><div id="s-lc-content-text-59011" class="s-lc-content-text s-lc-content cf">
+			<p><a href="https://pitt.libcal.com/space/87211">Overhead Scanner - Ground Floor</a></p>
+
+
+		</div><div id="s-lc-content-text-99818" class="s-lc-content-text s-lc-content cf">
+			<p><a href="https://pitt.libcal.com/space/34685">Microforms Reader/OCR - Ground Floor</a></p>
+
+
+		</div><div id="s-lc-content-text-100707" class="s-lc-content-text s-lc-content cf">
+			<p><a href="https://pitt.libcal.com/reserve/editing/booth1">Editing Booth 1 - Ground Floor</a></p>
+
+
+		</div><div id="s-lc-content-text-100708" class="s-lc-content-text s-lc-content cf">
+			<p><a href="https://pitt.libcal.com/reserve/editing/booth2">Editing Booth 2 - Ground Floor</a></p>
+
+
+		</div><div id="s-lc-content-text-100743" class="s-lc-content-text s-lc-content cf">
+			<p><a href="https://pitt.libcal.com/reserve/video-recording/one-button">One Button Studio - Ground Floor</a></p>
+
+
+		</div><div id="s-lc-content-text-100710" class="s-lc-content-text s-lc-content cf">
+			<p><strong><big>David Lawrence Hall</big></strong></p>
+
+
+		</div><div id="s-lc-content-text-31304" class="s-lc-content-text s-lc-content cf">
+			<p><a href="https://pitt.libcal.com/reserve/Pitt-IT-Labs">Pitt IT Computing Lab Team Rooms - 230</a>&nbsp;<i aria-hidden="true"></i></p>
+
+
+		</div></div>
+					
+				</div>
+			</div></div><div id="s-lc-page-column-2" class="s-lc-page-column col-md-6"><div id="s-lc-box-6861-container" class="s-lc-box-container s-lc-color-bars-border  s-lc-box-type-1 s-lc-box-position-1">
+				<div id="s-lc-box-6861" class="s-lc-box s-lc-box-html" role="region" aria-label="The Fine Print">
+					<div class="s-lc-box-title s-lc-color-bars s-lc-color-bars-border"><h1>The Fine Print </h1></div>
+					<div class="s-lc-box-content clearfix"><div id="s-lc-content-text-4911" class="s-lc-content-text s-lc-content cf">
+			<p><big><strong>Here are some things to know first about all reservations:</strong></big></p>
+
+<ul>
+	<li>No food or drink is permitted in these spaces</li>
+	<li>Please use your Pitt email address to make the reservation</li>
+	<li>Please have your reservation confirmation handy</li>
+	<li>If a space is not reserved it&#39;s available on a first come/first served basis</li>
+	<li>Please be courteous and respect others&#39; reservations</li>
+	<li>These&nbsp;are designated primarily as&nbsp;spaces for knowledge acquisition and production, which include &nbsp;study, reading, writing, and similar academic pursuits&nbsp;</li>
+</ul>
+
+<p><big><strong>For Group Study Spaces:</strong></big></p>
+
+<ul>
+	<li>Group study spaces can be reserved for up to 6&nbsp;hours/week per user</li>
+	<li>Group study spaces can be reserved for up to 24&nbsp;hours/month per user</li>
+	<li>Spaces are equipped with large monitors, whiteboards and markers</li>
+</ul>
+
+<p><big><strong>For One Button Studio:</strong></big></p>
+
+<ul>
+	<li><strong>This space is intended for video/audio recording&nbsp;ONLY and should not be used as a meeting or study space.</strong></li>
+	<li>Editing Booths can be reserved for up to 3&nbsp;hours blocks</li>
+	<li>Editing Booths can be reserved for up to 6&nbsp;hours/week</li>
+	<li>Editing Booths can be reserved for up to 5 bookings/month</li>
+</ul>
+
+<p><big><strong>For Editing Booths:</strong></big></p>
+
+<ul>
+	<li><strong>This space is intended for media post-production editing ONLY and should not be used as a meeting or study space.</strong></li>
+	<li>Editing Booths can be reserved for up to 3&nbsp;hours blocks</li>
+	<li>Editing Booths can be reserved for up to 6&nbsp;hours/week</li>
+	<li>Editing Booths can be reserved for up to 5 bookings/month</li>
+</ul>
+
+<p><em>Thanks for using our reservation system!</em></p>
+
+
+		</div></div>
+					
+				</div>
+			</div></div></div><div class="s-lc-row row">
+			<div id="s-lc-page-column-4" class="s-lc-column-bottom col-md-12"></div>
+		</div></div>
+    </main>
+
+    <footer id="s-lc-public-footer" class="row s-lc-public-footer">
+        <div id="s-lc-public-footer-brand">
+    <span title="libcal-us-2">Powered by</span> <a href="https://www.springshare.com" class="s-lc-link-in-text">Springshare</a>.
+</div>
+
+<div id="s-lc-public-footer-rights">
+    All rights reserved.
+</div>
+
+    <div id="s-lc-footer-support-link">
+        <a href="mailto:jeffw@pitt.edu">Report a tech support issue.</a>
+    </div>
+
+                
+        <div id="s-lc-public-footer-admin-links" role="navigation" aria-label="Admin Footer">
+                            <a id="s-lc-sign-in" href="https://pitt.libapps.com/libapps/login.php?site_id=4880&amp;target=">Login to LibApps</a>
+                    </div>
+
+        <div class="s-lc-public-footer-actions">
+    
+<div id="s-lc-language">
+    <select id="s-lc-language-selector" aria-label="Select Language">
+                <option value="ca" >català</option>
+                <option value="cy" >Cymraeg</option>
+                <option value="en" selected>English</option>
+                <option value="es" >español</option>
+                <option value="fr" >français</option>
+                <option value="ga" >Irish</option>
+                <option value="ja" >日本語 Nihongo</option>
+                <option value="nl" >Nederlands</option>
+                <option value="sl" >slovenski jezik</option>
+                <option value="vi" >Tiếng Việt</option>
+                <option value="zh" >中文 Zhōngwén</option>
+            </select>
+</div>
+</div>
+    </footer>
+
+    
+</div>
+
+<div id="s-lc-public-cust-footer"><p align"center"> <a href="http://www.library.pitt.edu" title="University of Pittsburgh's University Library System Home Page" rel="home"> <img alt="University Library System - Home" src="https://library.pitt.edu/sites/default/files/images/medialibrary/ULS-mark_center_blue_transparent_80px.png"></a></p></div>
+    <script defer src="https://static-assets-us.libcal.com/js_165/selectpicker.min.js"></script>
+    <script defer src="https://static-assets-us.libcal.com/fullcalendar_16/fullcalendar.min.js"></script>
+    <script>
+    var springyFullCalendar = {
+        commonOptions: {
+            schedulerLicenseKey: '0391239527-fcs-1659132663',
+            now: '2026\u002D10\u002D25\u002015\u003A23',
+            nowIndicator: true,
+            scrollTime: '14\u003A00\u003A00',
+            lazyFetching: false,
+            locale: springSpace.language,
+            themeSystem: 'bootstrap',
+            eventTextColor: '#222',
+            eventDisplay: 'block',
+            eventOrder: 'start,duration,allDay,title', // https://fullcalendar.io/docs/eventOrder
+            moreLinkClick: 'day',
+            bootstrapFontAwesome: {
+                goToDate: 'fa-calendar',
+                goToNextAvailable: 'fa-fast-forward',
+                refresh: 'fa-refresh',
+            },
+            navLinks: true, // https://fullcalendar.io/docs/navLinks
+            resourceOrder: false, // https://fullcalendar.io/docs/resourceOrder
+            stickyHeaderDates: false, // https://fullcalendar.io/docs/stickyHeaderDates && https://github.com/springshare/LibCal/issues/11801
+            views: {
+                day: {
+                    dayHeaderFormat: 'dddd',
+                    titleFormat: springSpace.dateFormat,
+                },
+                week: {
+                    dayHeaderFormat: 'ddd,\u0020MMM\u0020D',
+                    titleFormat: springSpace.dateFormat,
+                },
+                month: {
+                    titleFormat: 'MMMM\u0020YYYY',
+                    dayCellContent: function (info) {
+                        // regardless of language, show the day as a number with no extra characters
+                        return info.date.getDate();
+                    },
+                },
+            },
+        },
+        timelineOptions: {
+            height: 'auto',
+            refetchResourcesOnNavigate: false,
+            eventOverlap: false,
+            displayEventTime: false,
+            slotDuration: '01\u003A00',
+            titleFormat: springSpace.dateFormat,
+            views: {
+                timelineSingleDay: {
+                    type: 'resourceTimeline',
+                    buttonText: 'Day\u0020View',
+                    duration: {days: 1},
+                    slotLabelFormat: springSpace.timeFormat,
+                },
+                timelineHourlyShort: {
+                    type: 'resourceTimeline',
+                    duration: {days: 3},
+                    slotLabelFormat: [springSpace.dateFormat, springSpace.timeFormat],
+                },
+                timelineHourlyLong: {
+                    type: 'resourceTimeline',
+                    duration: {days: 7},
+                    slotLabelFormat: [springSpace.dateFormat, springSpace.timeFormat],
+                },
+                timelineDailyLong: {
+                    type: 'resourceTimeline',
+                    slotDuration: '24:00',
+                    duration: {days: 28},
+                    slotLabelFormat: ['dd D'],
+                    nowIndicator: false
+                },
+                resourceTimeGridWeek: {
+                    buttonText: 'Week\u0020View',
+                    slotLabelFormat: springSpace.timeFormat,
+                },
+            },
+        },
+        publicTexts: {
+            allDay: 'All\u0020Day',
+            available: 'Available',
+            dayGridMonth: 'Month',
+            dayGridWeek: 'Agenda',
+            goToDate: 'Go\u0020To\u0020Date',
+            goToNextAvailable: 'Next\u0020Available',
+            next: 'Next',
+            prev: 'Previous',
+            timeGridDay: 'Day',
+            timeGridWeek: 'Week',
+            today: 'Today',
+            unavailable: 'Unavailable\/Padding',
+            yourBooking: 'Your\u0020Booking',
+            listWeek: 'Week\u0020List',
+        },
+        adminTexts: {
+            goToDate: 'Go\u0020To\u0020Date',
+            refresh: 'Refresh',
+            prev: 'Previous',
+            next: 'Next',
+            today: 'Today',
+            week: 'Week',
+            month: 'Month',
+            day: 'Day',
+            dayGridWeek: 'Agenda',
+            allDay: 'All\u0020Day',
+            atLocation: '\u0025title\u0025\u0020at\u0020\u0025location\u0025',
+        },
+    };
+
+    // placeholder for dynamic content boxes with a full calendar
+    var calendarList = {};
+
+    function reRenderCalendarList() {
+        for (var calId in calendarList) {
+            calendarList[calId].render();
+        }
+    }
+</script>
+<script defer src="https://static-assets-us.libcal.com/js_165/direct/full-calendar-common.min.js"></script>
+
+            <script>
+            jQuery(function() {
+                                jQuery('a[data-toggle="tab"]').on('shown.bs.tab', reRenderCalendarList);
+
+                                                    hit(497, 'home', 'r');
+                            });
+        </script>
+    
+
+
+</body>
+</html>

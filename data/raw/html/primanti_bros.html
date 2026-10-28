@@ -1,0 +1,376 @@
+<!DOCTYPE html><html
+class="scroll-smooth" lang="en-US"><head><meta
+charset="utf-8"><meta
+name="viewport" content="width=device-width, initial-scale=1.0"><meta
+name="author" content="@siebird"><meta
+name="apple-itunes-app" content="app-id=1146368528"><meta
+name="theme-color" content="#AC162C"/> <script>/*! modernizr 3.6.0 (Custom Build) | MIT *
+        * https://modernizr.com/download/?-webp-setclasses !*/
+!function(e,n,A){function o(e){var n=u.className,A=Modernizr._config.classPrefix||"";if(c&&(n=n.baseVal),Modernizr._config.enableJSClass){var o=new RegExp("(^|\\s)"+A+"no-js(\\s|$)");n=n.replace(o,"$1"+A+"js$2")}Modernizr._config.enableClasses&&(n+=" "+A+e.join(" "+A),c?u.className.baseVal=n:u.className=n)}function t(e,n){return typeof e===n}function a(){var e,n,A,o,a,i,l;for(var f in r)if(r.hasOwnProperty(f)){if(e=[],n=r[f],n.name&&(e.push(n.name.toLowerCase()),n.options&&n.options.aliases&&n.options.aliases.length))for(A=0;A<n.options.aliases.length;A++)e.push(n.options.aliases[A].toLowerCase());for(o=t(n.fn,"function")?n.fn():n.fn,a=0;a<e.length;a++)i=e[a],l=i.split("."),1===l.length?Modernizr[l[0]]=o:(!Modernizr[l[0]]||Modernizr[l[0]]instanceof Boolean||(Modernizr[l[0]]=new Boolean(Modernizr[l[0]])),Modernizr[l[0]][l[1]]=o),s.push((o?"":"no-")+l.join("-"))}}function i(e,n){if("object"==typeof e)for(var A in e)f(e,A)&&i(A,e[A]);else{e=e.toLowerCase();var t=e.split("."),a=Modernizr[t[0]];if(2==t.length&&(a=a[t[1]]),"undefined"!=typeof a)return Modernizr;n="function"==typeof n?n():n,1==t.length?Modernizr[t[0]]=n:(!Modernizr[t[0]]||Modernizr[t[0]]instanceof Boolean||(Modernizr[t[0]]=new Boolean(Modernizr[t[0]])),Modernizr[t[0]][t[1]]=n),o([(n&&0!=n?"":"no-")+t.join("-")]),Modernizr._trigger(e,n)}return Modernizr}var s=[],r=[],l={_version:"3.6.0",_config:{classPrefix:"",enableClasses:!0,enableJSClass:!0,usePrefixes:!0},_q:[],on:function(e,n){var A=this;setTimeout(function(){n(A[e])},0)},addTest:function(e,n,A){r.push({name:e,fn:n,options:A})},addAsyncTest:function(e){r.push({name:null,fn:e})}},Modernizr=function(){};Modernizr.prototype=l,Modernizr=new Modernizr;var f,u=n.documentElement,c="svg"===u.nodeName.toLowerCase();!function(){var e={}.hasOwnProperty;f=t(e,"undefined")||t(e.call,"undefined")?function(e,n){return n in e&&t(e.constructor.prototype[n],"undefined")}:function(n,A){return e.call(n,A)}}(),l._l={},l.on=function(e,n){this._l[e]||(this._l[e]=[]),this._l[e].push(n),Modernizr.hasOwnProperty(e)&&setTimeout(function(){Modernizr._trigger(e,Modernizr[e])},0)},l._trigger=function(e,n){if(this._l[e]){var A=this._l[e];setTimeout(function(){var e,o;for(e=0;e<A.length;e++)(o=A[e])(n)},0),delete this._l[e]}},Modernizr._q.push(function(){l.addTest=i}),Modernizr.addAsyncTest(function(){function e(e,n,A){function o(n){var o=n&&"load"===n.type?1==t.width:!1,a="webp"===e;i(e,a&&o?new Boolean(o):o),A&&A(n)}var t=new Image;t.onerror=o,t.onload=o,t.src=n}var n=[{uri:"data:image/webp;base64,UklGRiQAAABXRUJQVlA4IBgAAAAwAQCdASoBAAEAAwA0JaQAA3AA/vuUAAA=",name:"webp"},{uri:"data:image/webp;base64,UklGRkoAAABXRUJQVlA4WAoAAAAQAAAAAAAAAAAAQUxQSAwAAAABBxAR/Q9ERP8DAABWUDggGAAAADABAJ0BKgEAAQADADQlpAADcAD++/1QAA==",name:"webp.alpha"},{uri:"data:image/webp;base64,UklGRlIAAABXRUJQVlA4WAoAAAASAAAAAAAAAAAAQU5JTQYAAAD/////AABBTk1GJgAAAAAAAAAAAAAAAAAAAGQAAABWUDhMDQAAAC8AAAAQBxAREYiI/gcA",name:"webp.animation"},{uri:"data:image/webp;base64,UklGRh4AAABXRUJQVlA4TBEAAAAvAAAAAAfQ//73v/+BiOh/AAA=",name:"webp.lossless"}],A=n.shift();e(A.name,A.uri,function(A){if(A&&"load"===A.type)for(var o=0;o<n.length;o++)e(n[o].name,n[o].uri)})}),a(),o(s),delete l.addTest,delete l.addAsyncTest;for(var p=0;p<Modernizr._q.length;p++)Modernizr._q[p]();e.Modernizr=Modernizr}(window,document);
+/*! Lazy Load background images !*/
+document.addEventListener("DOMContentLoaded",function(){var e;if("IntersectionObserver"in window){e=document.querySelectorAll(".lazy");var n=new IntersectionObserver(function(e,t){e.forEach(function(e){if(e.isIntersecting){var t=e.target;t.classList.remove("lazy"),n.unobserve(t)}})});e.forEach(function(e){n.observe(e)})}else{var t;function o(){t&&clearTimeout(t),t=setTimeout(function(){var n=window.pageYOffset;e.forEach(function(e){e.offsetTop<window.innerHeight+n&&(e.src=e.dataset.src,e.classList.remove("lazy"))}),0==e.length&&(document.removeEventListener("scroll",o),window.removeEventListener("resize",o),window.removeEventListener("orientationChange",o))},20)}e=document.querySelectorAll(".lazy"),document.addEventListener("scroll",o),window.addEventListener("resize",o),window.addEventListener("orientationChange",o)}});</script> <link
+rel="preload" href="https://primantibros.com/assets/fonts/Uniform-Medium.woff2" as="font" type="font/woff2" crossorigin><link
+rel="preload" href="https://primantibros.com/assets/fonts/Uniform-Bold.woff2" as="font" type="font/woff2" crossorigin><link
+rel="preload" href="https://primantibros.com/assets/fonts/AlternateGothicStd-No1.woff2" as="font" type="font/woff2" crossorigin>
+ <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-TSD683H');</script> 
+ <script src="//action.dstillery.com/orbserv/nsjs?adv=cl1028079&ns=5716&nc=Primanti-Bros-Website-Visitor&ncv=49" type="text/javascript"></script><noscript><img
+width="1" height="1" src="//action.dstillery.com/orbserv/nspix?adv=cl1028079&ns=5716&nc=Primanti-Bros-Website-Visitor&ncv=49" /></noscript>
+ <script type="text/javascript" src="https://wifa.st/static/pixel/pixel.min.js?id=5db85edc007a3a0001cfa0f7"></script>  <script src="https://js.adsrvr.org/up_loader.1.1.0.js" type="text/javascript"></script> <script type="text/javascript">  var dynParam={      "td1":"5db85edc007a3a0001cfa0f7",  };            ttd_dom_ready(function(){if(typeof TTDUniversalPixelApi==='function'){var universalPixelApi=new TTDUniversalPixelApi();universalPixelApi.init("hm8b03l",["y4kun0a"],"https://insight.adsrvr.org/track/up");}});</script> <meta
+name="Primanti Bros. FanFare Rewards" content="app-id=1146368528, affiliate-data=myAffiliateData, app-argument=myURL">
+ <script>(function(d){var s=d.createElement("script");s.setAttribute("data-account","uAAakSq4YN");s.setAttribute("src","https://cdn.userway.org/widget.js");(d.body||d.head).appendChild(s);})(document)</script><noscript>Please ensure Javascript is enabled for purposes of <a
+href="https://userway.org">website accessibility</a></noscript><meta
+name="google-site-verification" content="YLotjM1s6dgNyCWFgvyNp5R_OUG5CM5RTbyxGLGcfso" /><meta
+name="facebook-domain-verification" content="amoxt3dupjcec2n8t9c7y95bcv6842" /><link
+rel="icon" href="/images/primanti-bros-icon-red-vertical.png" />
+<title>Almost Famous, Always A Favorite. Since 1933 | Primanti Bros.</title>
+<script type="module">!function(){const e=document.createElement("link").relList;if(!(e&&e.supports&&e.supports("modulepreload"))){for(const e of document.querySelectorAll('link[rel="modulepreload"]'))r(e);new MutationObserver((e=>{for(const o of e)if("childList"===o.type)for(const e of o.addedNodes)if("LINK"===e.tagName&&"modulepreload"===e.rel)r(e);else if(e.querySelectorAll)for(const o of e.querySelectorAll("link[rel=modulepreload]"))r(o)})).observe(document,{childList:!0,subtree:!0})}function r(e){if(e.ep)return;e.ep=!0;const r=function(e){const r={};return e.integrity&&(r.integrity=e.integrity),e.referrerpolicy&&(r.referrerPolicy=e.referrerpolicy),"use-credentials"===e.crossorigin?r.credentials="include":"anonymous"===e.crossorigin?r.credentials="omit":r.credentials="same-origin",r}(e);fetch(e.href,r)}}();</script>
+<script>!function(){var e=document.createElement("script");if(!("noModule"in e)&&"onbeforeload"in e){var t=!1;document.addEventListener("beforeload",(function(n){if(n.target===e)t=!0;else if(!n.target.hasAttribute("nomodule")||!t)return;n.preventDefault()}),!0),e.type="module",e.src=".",document.head.appendChild(e),e.remove()}}();</script>
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '674227649686220');
+fbq('track', 'PageView');
+</script>
+<script>(function() {
+var tag = document.createElement('script');
+tag.src = "https://cdn.usefathom.com/script.js";
+tag.defer = true;
+tag.setAttribute("data-site", "QLVSRHOV");
+var firstScriptTag = document.getElementsByTagName('script')[0];
+firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
+})();
+</script><meta name="generator" content="SEOmatic">
+<meta name="description" content="The First Primanti Bros. Restaurant wasn’t a restaurant at all. It was a cart. That’s how we started. Awesome, right?">
+<meta name="referrer" content="no-referrer-when-downgrade">
+<meta name="robots" content="all">
+<meta content="15349859252" property="fb:profile_id">
+<meta content="en_US" property="og:locale">
+<meta content="Primanti Bros." property="og:site_name">
+<meta content="website" property="og:type">
+<meta content="https://primantibros.com/" property="og:url">
+<meta content="Almost Famous, Always A Favorite. Since 1933" property="og:title">
+<meta content="The First Primanti Bros. Restaurant wasn’t a restaurant at all. It was a cart. That’s how we started. Awesome, right?" property="og:description">
+<meta content="https://primantibros.com/images/_1200x630_crop_center-center_82_none/PromotionsHeader.jpg?mtime=1592504563" property="og:image">
+<meta content="1200" property="og:image:width">
+<meta content="630" property="og:image:height">
+<meta content="https://www.pinterest.com/primantibros/" property="og:see_also">
+<meta content="https://www.instagram.com/primantibros/" property="og:see_also">
+<meta content="https://www.youtube.com/channel/UCZwMvKv-mGiI_doL5wTARYg" property="og:see_also">
+<meta content="https://www.linkedin.com/company/primanti-brothers-restaurants/" property="og:see_also">
+<meta content="https://en.wikipedia.org/wiki/Primanti_Brothers" property="og:see_also">
+<meta content="https://www.facebook.com/PrimantiBrothers/" property="og:see_also">
+<meta content="https://twitter.com/primantibros" property="og:see_also">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@primantibros">
+<meta name="twitter:creator" content="@primantibros">
+<meta name="twitter:title" content="Almost Famous, Always A Favorite. Since 1933">
+<meta name="twitter:description" content="The First Primanti Bros. Restaurant wasn’t a restaurant at all. It was a cart. That’s how we started. Awesome, right?">
+<meta name="twitter:image" content="https://primantibros.com/images/_800x418_crop_center-center_82_none/PromotionsHeader.jpg?mtime=1592504563">
+<meta name="twitter:image:width" content="800">
+<meta name="twitter:image:height" content="418">
+<link href="https://primantibros.com/dist/assets/_commonjsHelpers-725317a4.js" rel="modulepreload" crossorigin>
+<link href="https://primantibros.com/" rel="canonical">
+<link href="https://primantibros.com/" rel="home">
+<link type="text/plain" href="https://primantibros.com/humans.txt" rel="author">
+<link href="https://primantibros.com/dist/assets/app-9d4be55c.css" rel="stylesheet">
+<link href="https://primantibros.com/dist/assets/glightbox-30fa786b.css" rel="stylesheet">
+<style>        #header.bg-custom { background-color: #f6f8fa }
+        #header.text-custom { color: #000 }
+    </style>
+<style>        #footer.bg-custom { background-color: #ffffff }
+        #footer.text-custom { color: #000 }
+    </style></head><body
+class="font-body font-medium"><noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=674227649686220&ev=PageView&noscript=1" /></noscript>
+
+<noscript><iframe
+src="https://www.googletagmanager.com/ns.html?id=GTM-TSD683H"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><div
+id="wrapper" class="relative transition left-0"><header
+id="header" class="sticky top-0 w-full bg-custom bg-cover z-50"><style type="text/css">html.no-webp #header{background-image:url(https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/889/footer-graphics_b6f041e4b65b252570391fe38bdd9552.png)}@media (min-width:375px){html.no-webp #header{background-image:url(https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/889/footer-graphics_f8d9489538e2d956a894753ce4cb873d.png)}}@media (min-width:640px){html.no-webp #header{background-image:url(https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/889/footer-graphics_64344cd0d8169e037089aab94ecf07fe.png)}}@media (min-width:1280px){html.no-webp #header{background-image:url(https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/889/footer-graphics_3cd6bbe8fadf32b854b08a6606779a4f.png)}}@media (min-width:1920px){html.no-webp #header{background-image:url(https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/889/footer-graphics_0c960240cf755edd486e2457262a1ec5.png)}}@media (min-width:1920px){html.no-webp #header{background-image:url(https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/889/footer-graphics_4c03d4bc09f568b22a53372ae912d1cd.png)}}html.webp #header{background-image:url(https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/889/footer-graphics_b6f041e4b65b252570391fe38bdd9552.webp)}@media (min-width:375px){html.webp #header{background-image:url(https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/889/footer-graphics_f8d9489538e2d956a894753ce4cb873d.webp)}}@media (min-width:640px){html.webp #header{background-image:url(https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/889/footer-graphics_64344cd0d8169e037089aab94ecf07fe.webp)}}@media (min-width:1280px){html.webp #header{background-image:url(https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/889/footer-graphics_3cd6bbe8fadf32b854b08a6606779a4f.webp)}}@media (min-width:1920px){html.webp #header{background-image:url(https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/889/footer-graphics_0c960240cf755edd486e2457262a1ec5.webp)}}@media (min-width:1920px){html.webp #header{background-image:url(https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/889/footer-graphics_4c03d4bc09f568b22a53372ae912d1cd.webp)}}</style><div
+class="flex justify-between"><div
+class="block w-3/5 xl:w-4/5 p-2 md:pr-24 xl:pr-48 bg-black flex flex-row justify-end items-start"><div
+class="header-location-btn relative">
+<a
+href="https://restaurants.primantibros.com/search" class="flex flex-row justify-end items-center md:items-start p-2 rounded-sm hover:bg-red-600 location-link">
+<svg
+xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="fill-current inline-block w-6 h-6 text-red-100 mr-2">
+<path
+d="M12 3c2.131 0 4 1.73 4 3.702 0 2.05-1.714 4.941-4 8.561-2.286-3.62-4-6.511-4-8.561C8 4.73 9.869 3 12 3zm0-2C8.852 1 6 3.553 6 6.702 6 9.85 8.602 13.609 12 19c3.398-5.391 6-9.15 6-12.298C18 3.553 15.149 1 12 1zm0 8a2 2 0 11-.001-3.999A2 2 0 0112 9zm8 6h-3.135a118.64 118.64 0 01-1.232 2h3.131l.5 1H15l-.344.544-.289.456h.558l.858 2H8.295l.858-2h.479l-.289-.456L9 18H6.958l-1.011-1h2.42c-.435-.691-.848-1.359-1.232-2H4l-4 8h24l-4-8zM7.206 21h-3.97L5 17.472 6.516 19h1.549l-.859 2zm8.808-2h3.75l1 2h-3.892l-.858-2z"/>
+</svg>                    <span
+class="font-bold text-red-100">
+<span
+class="title">FIND A LOCATION</span>
+<span
+class="hidden md:block font-medium text-2xs uppercase address">For menus, online ordering, & more</span>
+</span>
+</a></div></div><a
+href="https://order.primantibros.com" class="online-order-link flex items-center justify-center block w-2/5 xl:w-1/5 p-4 font-bold text-sm md:text-md lg:text-lg xl:text-xl text-center text-white hover:text-white bg-red-500 hover:bg-red-700 uppercase transition">Order Now</a></div><div
+class="container"><div
+class="py-6"><div
+class="flex justify-between items-center flex-nowrap sm:flex-wrap "><div
+class="brand-logo w-3/5 sm:w-1/5">
+<a
+href="https://primantibros.com/">
+<picture><source
+sizes="100vw" srcset="https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/2760/testing-logo-for-web-header_2bca39983d9d2b5572265e026f5a0c31.webp" type="image/webp"><source
+sizes="100vw" srcset="https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/2760/testing-logo-for-web-header_2bca39983d9d2b5572265e026f5a0c31.png" type="image/jpeg"><img
+width="336" height="70" src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27160%27%20height%3D%2790%27%20style%3D%27background%3Atransparent%27%2F%3E" alt="Primanti Bros"    /></picture>
+</a></div><div
+class="site-navigation pl-4 sm:pl-0"><ul
+class="flex flex-wrap items-center sm:justify-center m-0 p-0"><li
+class="hidden lg:block"><a
+href="https://restaurants.primantibros.com/search" class="transition py-2 px-4 text-xl text-black hover:text-red-500 font-bold font-body" >Locations &amp; Menu</a></li><li
+class="hidden lg:block"><a
+href="https://catering.primantibros.com" class="transition py-2 px-4 text-xl text-black hover:text-red-500 font-bold font-body" >Catering</a></li><li
+class="hidden lg:block"><a
+href="https://primantibros.myguestaccount.com/guest/" class="transition py-2 px-4 text-xl text-black hover:text-red-500 font-bold font-body" target="_blank" rel="noopener">FanFare Rewards</a></li><li
+class="hidden lg:block"><a
+href="https://primantibros.com/careers" class="transition py-2 px-4 text-xl text-black hover:text-red-500 font-bold font-body" >Careers</a></li><li
+class="flex items-center menu-toggler md:ml-4 xl:ml-0 ">
+<a
+href="#" class="transition py-2 px-4 text-xl text-black hover:text-red-500 font-bold font-body pr-4 hidden sm:block md:hidden xl:block" aria-label="Open the navigation menu">More</a><div
+class="nav-icon">
+<span
+class="nav-1" aria-hidden="true"></span>
+<span
+class="nav-2" aria-hidden="true"></span>
+<span
+class="nav-3" aria-hidden="true"></span>
+<span
+class="nav-4" aria-hidden="true"></span></div></li></ul></div><div
+id="nav-drawer" class="fixed w-4/5 sm:w-2/5 xl:w-1/5 transition inset-y-0 right-0 bg-black p-6 overflow-y-auto" aria-expanded="false"><ul
+class="list-none p-0 m-0"><li
+class="ml-0"><a
+href="https://restaurants.primantibros.com/search" class="block py-2 px-4 text-gray-100 hover:text-red-100 hover:bg-red-500 font-bold font-body text-xl transition" >Locations &amp; Menu</a></li><li
+class="ml-0"><a
+href="https://primantibros.myguestaccount.com/guest/" class="block py-2 px-4 text-gray-100 hover:text-red-100 hover:bg-red-500 font-bold font-body text-xl transition" target="_blank" rel="noopener">FanFare Rewards</a></li><li
+class="ml-0"><a
+href="https://primantibros.com/missingpoints" class="block py-2 px-4 text-gray-100 hover:text-red-100 hover:bg-red-500 font-bold font-body text-xl transition" >FanFare Rewards: Missing Points</a></li><li
+class="ml-0"><a
+href="https://catering.primantibros.com/" class="block py-2 px-4 text-gray-100 hover:text-red-100 hover:bg-red-500 font-bold font-body text-xl transition" >Catering</a></li><li
+class="ml-0"><a
+href="https://primantibros.com/promotions" class="block py-2 px-4 text-gray-100 hover:text-red-100 hover:bg-red-500 font-bold font-body text-xl transition" >Promotions</a></li><li
+class="ml-0"><a
+href="https://primantibros.myguestaccount.com/guest/egift" class="block py-2 px-4 text-gray-100 hover:text-red-100 hover:bg-red-500 font-bold font-body text-xl transition" target="_blank" rel="noopener">Buy Gift Cards</a></li><li
+class="ml-0"><a
+href="https://primantibros.myguestaccount.com/guest/nologin/account-balance" class="block py-2 px-4 text-gray-100 hover:text-red-100 hover:bg-red-500 font-bold font-body text-xl transition" >Check Gift Card Balance</a></li><li
+class="ml-0"><a
+href="https://fundraising.primantibros.com" class="block py-2 px-4 text-gray-100 hover:text-red-100 hover:bg-red-500 font-bold font-body text-xl transition" target="_blank" rel="noopener">Fundraising</a></li><li
+class="ml-0"><a
+href="https://www.rallyhouse.com/a/local/yb/primanti-bros" class="block py-2 px-4 text-gray-100 hover:text-red-100 hover:bg-red-500 font-bold font-body text-xl transition" target="_blank" rel="noopener">Shop</a></li><li
+class="ml-0"><a
+href="https://primantibros.com/careers" class="block py-2 px-4 text-gray-100 hover:text-red-100 hover:bg-red-500 font-bold font-body text-xl transition" >Careers</a></li><li
+class="ml-0"><a
+href="https://primantibros.com/our-story" class="block py-2 px-4 text-gray-100 hover:text-red-100 hover:bg-red-500 font-bold font-body text-xl transition" >Our Story</a></li><li
+class="ml-0"><a
+href="https://primantibros.com/contact-us" class="block py-2 px-4 text-gray-100 hover:text-red-100 hover:bg-red-500 font-bold font-body text-xl transition" >Contact Us</a></li></ul></div></div></div></div></header><section
+class="innerpage-banner relative min-h-[658px] md:min-h-[800px] h-screen flex"><video
+id="banner_video" class="absolute w-full h-full object-cover object-center bottom-0"  autoplay  loop  muted  playsinline preload="none">
+<source
+src="https://primantibros.com/images/PRIMANTI_BROS_SIZZLE_01_NO_LOGO_1.mp4" type="video/mp4"></video> <script>document.getElementById('banner_video').setAttribute("poster",'https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/40497/EV_Sandwich_2bca39983d9d2b5572265e026f5a0c31.png');</script> <span
+class="absolute bottom-0 left-0 h-full w-full z-10 transition-all duration-300 bg-black opacity-50"></span><div
+class="relative z-20 banner-content px-5 py-10 md:p-20 inset-0 flex flex-col w-full justify-center content-align middle left text-left"><h1 class="font-heading-2 text-[40px] leading-[45px] md:text-[80px] md:leading-[87px] white text-white">
+ALMOST<br
+/>
+FAMOUS<br
+/>
+SINCE<br
+/>
+1933</h1><div
+class="inline-block">
+<a
+href="https://restaurants.primantibros.com/search" class="mb-2  red text-red-500 btn uppercase mt-2" >
+LOCATIONS
+</a></div></div><div
+class="absolute z-20 flex flex-row gap-5 bottom-4 left-4">
+<a
+href="javaScript:;" class="banner-video-play" aria-label="Play / Pause Video">
+<svg
+class="play w-auto h-6 md:h-8" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+<path
+fill="#fff" d="M144 512H48c-26.5 0-48-24.571-48-54.857V54.857C0 24.571 21.5 0 48 0h96c26.5 0 48 24.571 48 54.857v402.286C192 487.429 170.5 512 144 512Zm304-54.857V54.857C448 24.571 426.5 0 400 0h-96c-26.5 0-48 24.571-48 54.857v402.286C256 487.429 277.5 512 304 512h96c26.5 0 48-24.571 48-54.857Z"/>
+</svg>
+<svg
+class="pause hidden w-auto h-6 md:h-8" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+<path
+fill="#fff" d="M424.4 214.7L72.4 6.6C43.8-10.3 0 6.1 0 47.9V464c0 37.5 40.7 60.1 72.4 41.3l352-208c31.4-18.5 31.5-64.1 0-82.6z"/>
+</svg>
+</a>
+<a
+href="javaScript:;" class="banner-video-sound" aria-label="Toggle video sound">
+<svg
+class="mute w-auto h-6 md:h-8" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 384">
+<path
+fill="#fff" fill-rule="nonzero" d="m215.027 7.046-88.969 88.949H24c-13.26 0-24 10.74-24 24v143.997c0 13.25 10.74 24 24 24h102.058l88.97 88.949c15.029 15.03 40.969 4.47 40.969-16.97V24.016c0-21.46-25.96-31.98-40.97-16.97Z"/>
+</svg>
+<svg
+class="unmute hidden w-auto h-6 md:h-8" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 521.311 384">
+<path
+fill="#fff" fill-rule="nonzero" d="m215.027 7.055-88.969 88.948H24c-13.26 0-24 10.74-24 24v143.998c0 13.25 10.74 24 24 24h102.058l88.97 88.949c15.029 15.03 40.969 4.47 40.969-16.97V24.024c0-21.46-25.96-31.98-40.97-16.97Zm204.17-3.875c-8.935-5.864-20.943-3.392-26.806 5.56-5.872 8.935-3.376 20.942 5.56 26.806C450.963 70.336 482.6 128.82 482.6 192c0 63.18-31.638 121.665-84.65 156.455-8.936 5.855-11.432 17.87-5.56 26.798 5.632 8.568 17.543 11.647 26.806 5.56 63.932-41.966 102.114-112.561 102.114-188.82 0-76.26-38.182-146.848-102.114-188.813Zm25.319 188.812c0-50.82-25.647-97.546-68.612-124.984-8.952-5.712-20.823-3.056-26.495 5.967-5.671 9.024-3.023 20.967 5.928 26.687 31.798 20.31 50.781 54.82 50.781 92.33s-18.983 72.02-50.78 92.33c-8.952 5.712-11.6 17.655-5.929 26.687 5.208 8.287 16.895 12.111 26.495 5.968 42.965-27.439 68.612-74.156 68.612-124.985ZM331.106 130.5c-9.263-5.064-20.95-1.728-26.086 7.56-5.112 9.287-1.728 20.958 7.56 26.086 10.327 5.671 16.743 16.35 16.743 27.846 0 11.503-6.416 22.175-16.735 27.846-9.288 5.128-12.672 16.8-7.56 26.087 5.144 9.327 16.84 12.64 26.087 7.56 22.582-12.44 36.613-35.998 36.613-61.5 0-25.503-14.03-49.054-36.621-61.485Z"/>
+</svg>
+</a></div></section><section
+class="flex items-stretch flex-wrap justify-center bg-white gap-1 py-1">
+<a
+href="https://restaurants.primantibros.com/"            class="w-full md:w-[calc(50%-2px)] overflow-hidden"
+target="_blank" rel="noopener"        ><div
+class="aspect-[60/23]">
+<picture><source
+sizes="100vw" srcset="https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/89433/PrimantiBros-2026-08-LIT-August-Sept-web-promo-block-r01_2bca39983d9d2b5572265e026f5a0c31.webp 576w, https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/89433/PrimantiBros-2026-08-LIT-August-Sept-web-promo-block-r01_2eeda4fd979e6c1acde91b8436f77990.webp 768w, https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/89433/PrimantiBros-2026-08-LIT-August-Sept-web-promo-block-r01_e252dbdc27543e10d1bdf1969fe750e5.webp 900w" type="image/webp"><source
+sizes="100vw" srcset="https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/89433/PrimantiBros-2026-08-LIT-August-Sept-web-promo-block-r01_2bca39983d9d2b5572265e026f5a0c31.png 576w, https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/89433/PrimantiBros-2026-08-LIT-August-Sept-web-promo-block-r01_2eeda4fd979e6c1acde91b8436f77990.png 768w, https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/89433/PrimantiBros-2026-08-LIT-August-Sept-web-promo-block-r01_e252dbdc27543e10d1bdf1969fe750e5.png 900w" type="image/jpeg"><img
+width="900" height="345" src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27160%27%20height%3D%2790%27%20style%3D%27background%3Atransparent%27%2F%3E" alt="Primanti Bros 2026 08 LIT August Sept web promo block r01" loading='lazy'  class="object-cover h-full w-full" /></picture></div>
+</a>
+<a
+href="https://restaurants.primantibros.com/"            class="w-full md:w-[calc(50%-2px)] overflow-hidden"
+><div
+class="aspect-[60/23]">
+<picture><source
+sizes="100vw" srcset="https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/89801/PrimantiBros-2026-08-Pouncey-Punch-August-Sept-web-promo-block-r01_2bca39983d9d2b5572265e026f5a0c31.webp 576w, https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/89801/PrimantiBros-2026-08-Pouncey-Punch-August-Sept-web-promo-block-r01_2eeda4fd979e6c1acde91b8436f77990.webp 768w, https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/89801/PrimantiBros-2026-08-Pouncey-Punch-August-Sept-web-promo-block-r01_e252dbdc27543e10d1bdf1969fe750e5.webp 900w" type="image/webp"><source
+sizes="100vw" srcset="https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/89801/PrimantiBros-2026-08-Pouncey-Punch-August-Sept-web-promo-block-r01_2bca39983d9d2b5572265e026f5a0c31.png 576w, https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/89801/PrimantiBros-2026-08-Pouncey-Punch-August-Sept-web-promo-block-r01_2eeda4fd979e6c1acde91b8436f77990.png 768w, https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/89801/PrimantiBros-2026-08-Pouncey-Punch-August-Sept-web-promo-block-r01_e252dbdc27543e10d1bdf1969fe750e5.png 900w" type="image/jpeg"><img
+width="900" height="345" src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27160%27%20height%3D%2790%27%20style%3D%27background%3Atransparent%27%2F%3E" alt="Primanti Bros 2026 08 Pouncey Punch August Sept web promo block r01" loading='lazy'  class="object-cover h-full w-full" /></picture></div>
+</a>
+<a
+href="https://order.primantibros.com/"            class="w-full md:w-[calc(50%-2px)] overflow-hidden"
+target="_blank" rel="noopener"        ><div
+class="aspect-[60/23]">
+<picture><source
+sizes="100vw" srcset="https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/48083/Order-Online-Promo-Block_2bca39983d9d2b5572265e026f5a0c31.webp 576w, https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/48083/Order-Online-Promo-Block_2eeda4fd979e6c1acde91b8436f77990.webp 768w, https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/48083/Order-Online-Promo-Block_e252dbdc27543e10d1bdf1969fe750e5.webp 900w" type="image/webp"><source
+sizes="100vw" srcset="https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/48083/Order-Online-Promo-Block_2bca39983d9d2b5572265e026f5a0c31.png 576w, https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/48083/Order-Online-Promo-Block_2eeda4fd979e6c1acde91b8436f77990.png 768w, https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/48083/Order-Online-Promo-Block_e252dbdc27543e10d1bdf1969fe750e5.png 900w" type="image/jpeg"><img
+width="900" height="345" src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27160%27%20height%3D%2790%27%20style%3D%27background%3Atransparent%27%2F%3E" alt="Order Online Promo Block" loading='lazy'  class="object-cover h-full w-full" /></picture></div>
+</a>
+<a
+href="http://onelink.to/tkuy6p"            class="w-full md:w-[calc(50%-2px)] overflow-hidden"
+target="_blank" rel="noopener"        ><div
+class="aspect-[60/23]">
+<picture><source
+sizes="100vw" srcset="https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/50847/PrimantiBros-2024-02-web-home-promo-block-900x345-Fan-Fare-r01_2bca39983d9d2b5572265e026f5a0c31.webp 576w, https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/50847/PrimantiBros-2024-02-web-home-promo-block-900x345-Fan-Fare-r01_2eeda4fd979e6c1acde91b8436f77990.webp 768w, https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/50847/PrimantiBros-2024-02-web-home-promo-block-900x345-Fan-Fare-r01_e252dbdc27543e10d1bdf1969fe750e5.webp 900w" type="image/webp"><source
+sizes="100vw" srcset="https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/50847/PrimantiBros-2024-02-web-home-promo-block-900x345-Fan-Fare-r01_2bca39983d9d2b5572265e026f5a0c31.png 576w, https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/50847/PrimantiBros-2024-02-web-home-promo-block-900x345-Fan-Fare-r01_2eeda4fd979e6c1acde91b8436f77990.png 768w, https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/50847/PrimantiBros-2024-02-web-home-promo-block-900x345-Fan-Fare-r01_e252dbdc27543e10d1bdf1969fe750e5.png 900w" type="image/jpeg"><img
+width="900" height="345" src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27160%27%20height%3D%2790%27%20style%3D%27background%3Atransparent%27%2F%3E" alt="Primanti Bros 2024 02 web home promo block 900x345 Fan Fare r01" loading='lazy'  class="object-cover h-full w-full" /></picture></div>
+</a></section><main
+id="content-area"></main></div><footer
+id="footer" class="relative bg-white z-40"><div
+class="footer-navigation bg-white"><div
+class="container px-0 border-b border-red-500"><ul
+class="flex flex-wrap p-0 m-0"><li
+class="w-1/2 lg:w-1/4 text-center">
+<a
+href="https://order.primantibros.com/" class="block p-3 sm:p-6 hover:text-white hover:bg-red-500 font-medium text-base text-black sm:text-lg md:text-2xl xl:text-3xl px-2 uppercase" >
+Order Now
+<svg
+xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="fill-current inline-block w-4 h-4 ml-2">
+<path
+d="M5 3l3.057-3L20 12 8.057 24 5 21l9-9z"/>
+</svg>            		    </a></li><li
+class="w-1/2 lg:w-1/4 text-center">
+<a
+href="https://primantibros.myguestaccount.com/guest/" class="block p-3 sm:p-6 hover:text-white hover:bg-red-500 font-medium text-base text-black sm:text-lg md:text-2xl xl:text-3xl px-2 uppercase" target="_blank" rel="noopener">
+Loyalty
+<svg
+xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="fill-current inline-block w-4 h-4 ml-2">
+<path
+d="M5 3l3.057-3L20 12 8.057 24 5 21l9-9z"/>
+</svg>            		    </a></li><li
+class="w-1/2 lg:w-1/4 text-center">
+<a
+href="https://primantibros.myguestaccount.com/guest/egift" class="block p-3 sm:p-6 hover:text-white hover:bg-red-500 font-medium text-base text-black sm:text-lg md:text-2xl xl:text-3xl px-2 uppercase" target="_blank" rel="noopener">
+Gift Cards
+<svg
+xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="fill-current inline-block w-4 h-4 ml-2">
+<path
+d="M5 3l3.057-3L20 12 8.057 24 5 21l9-9z"/>
+</svg>            		    </a></li><li
+class="w-1/2 lg:w-1/4 text-center">
+<a
+href="https://primantibros.com/careers" class="block p-3 sm:p-6 hover:text-white hover:bg-red-500 font-medium text-base text-black sm:text-lg md:text-2xl xl:text-3xl px-2 uppercase" >
+Careers
+<svg
+xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="fill-current inline-block w-4 h-4 ml-2">
+<path
+d="M5 3l3.057-3L20 12 8.057 24 5 21l9-9z"/>
+</svg>            		    </a></li></ul></div></div><div
+id="footerImg" class="footer-contact py-4 md:py-8 bg-custom"><style type="text/css">html.no-webp #footerImg{background-image:url(https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/889/footer-graphics_84a873eebaaa73965cdaaa4298c0052d.png)}html.webp #footerImg{background-image:url(https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/889/footer-graphics_84a873eebaaa73965cdaaa4298c0052d.webp)}</style><div
+class="container "><div
+class="flex flex-wrap -mx-4"><div
+class="w-full sm:w-2/5 lg:w-1/3 p-4 "><div
+class="">
+<a
+href="https://primantibros.com/" class="block mb-4" alt="Primanti Bros">
+<picture><source
+sizes="100vw" srcset="https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/2760/testing-logo-for-web-header_2bca39983d9d2b5572265e026f5a0c31.webp 336w" type="image/webp"><source
+sizes="100vw" srcset="https://primantibros.com/imager/7bc0ee636b3b83484fc3b9348863bd22/2760/testing-logo-for-web-header_2bca39983d9d2b5572265e026f5a0c31.png 336w" type="image/jpeg"><img
+width="336" height="70" src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27160%27%20height%3D%2790%27%20style%3D%27background%3Atransparent%27%2F%3E" alt="Primanti Bros" loading='lazy'   /></picture>
+</a><p
+class="mb-3 text-black"><strong>World Sandwich Headquarters</strong></p>                        <a
+href="tel:+14123252455" class="block font-bold mb-3 text-black">+1 (412) 325-2455</a>                        <span
+class="block mb-3 text-black">424 South 27th Street, Building 3, Suite 220 <br>Pittsburgh, PA 15203</span></div></div><div
+class="w-full sm:w-1/5 lg:w-1/3 p-4 footer-links "><ul
+class="pt-3 sm:pt-0 sm:pl-0"><li
+class="mb-3"><a
+href="https://primantibros.com/missingpoints" class="text-black" >FanFare Rewards: Missing Points</a></li><li
+class="mb-3"><a
+href="https://primantibros.com/accessability" class="text-black" >Accessibility</a></li><li
+class="mb-3"><a
+href="https://www.rallyhouse.com/a/local/yb/primanti-bros" class="text-black" target="_blank" rel="noopener">Shop</a></li><li
+class="mb-3"><a
+href="https://primantibros.com/careers" class="text-black" >Careers</a></li><li
+class="mb-3"><a
+href="https://primantibros.myguestaccount.com/guest/" class="text-black" >Loyalty</a></li><li
+class="mb-3"><a
+href="https://fundraising.primantibros.com" class="text-black" target="_blank" rel="noopener">Fundraising</a></li><li
+class="mb-3"><a
+href="https://primantibros.com/contact-us" class="text-black" >Contact Us</a></li><li
+class="mb-3"><a
+href="https://primantibros.com/legal" class="text-black" >Legal</a></li><li
+class="mb-3"><a
+href="https://primantibros.com/nutrition-calculator" class="text-black" >Nutrition Calculator</a></li></ul></div><div
+class="w-full sm:w-2/5 lg:w-1/3 p-4"><h3 class="text-2xl mb-2 text-black">Stay in Touch</h3><div
+class="flex mb-4">
+<a
+href="https://twitter.com/primantibros" class="mb-3" target="_blank" rel="noopener" aria-label="Twitter"><svg
+xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="fill-current inline-block w-6 h-6 text-red-500 hover:text-black">
+<path
+d="M19 0H5a5 5 0 00-5 5v14a5 5 0 005 5h14a5 5 0 005-5V5a5 5 0 00-5-5zm-.139 9.237c.209 4.617-3.234 9.765-9.33 9.765a9.286 9.286 0 01-5.032-1.475 6.605 6.605 0 004.86-1.359 3.285 3.285 0 01-3.066-2.28 3.3 3.3 0 001.482-.056c-1.579-.317-2.668-1.739-2.633-3.26.442.246.949.394 1.486.411A3.289 3.289 0 015.612 6.6a9.32 9.32 0 006.766 3.43 3.286 3.286 0 015.594-2.993 6.583 6.583 0 002.086-.796 3.296 3.296 0 01-1.443 1.816A6.578 6.578 0 0020.5 7.54a6.66 6.66 0 01-1.639 1.697z"/>
+</svg></a>
+<a
+href="https://www.facebook.com/PrimantiBrothers/" class="ml-3 mb-3" target="_blank" rel="noopener" aria-label="facebook"><svg
+xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="fill-current inline-block w-6 h-6 text-red-500 hover:text-black">
+<path
+d="M19 0H5a5 5 0 00-5 5v14a5 5 0 005 5h14a5 5 0 005-5V5a5 5 0 00-5-5zm-3 7h-1.924C13.461 7 13 7.252 13 7.889V9h3l-.238 3H13v8h-3v-8H8V9h2V7.077C10 5.055 11.064 4 13.461 4H16v3z"/>
+</svg></a>
+<a
+href="http://www.instagram.com/primantibros" class="ml-3 mb-3" target="_blank" rel="noopener" aria-label="instagram"><svg
+xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="fill-current inline-block w-6 h-6 text-red-500 hover:text-black">
+<path
+d="M15.233 5.488c-.843-.038-1.097-.046-3.233-.046s-2.389.008-3.232.046c-2.17.099-3.181 1.127-3.279 3.279-.039.844-.048 1.097-.048 3.233s.009 2.389.047 3.233c.099 2.148 1.106 3.18 3.279 3.279.843.038 1.097.047 3.233.047 2.137 0 2.39-.008 3.233-.046 2.17-.099 3.18-1.129 3.279-3.279.038-.844.046-1.097.046-3.233s-.008-2.389-.046-3.232c-.099-2.153-1.111-3.182-3.279-3.281zM12 16.108a4.108 4.108 0 110-8.215 4.108 4.108 0 010 8.215zm4.271-7.418a.96.96 0 110-1.92.96.96 0 010 1.92zM14.667 12a2.667 2.667 0 11-5.334 0 2.667 2.667 0 015.334 0zM19 0H5a5 5 0 00-5 5v14a5 5 0 005 5h14a5 5 0 005-5V5a5 5 0 00-5-5zm.952 15.298c-.132 2.909-1.751 4.521-4.653 4.654-.854.039-1.126.048-3.299.048s-2.444-.009-3.298-.048c-2.908-.133-4.52-1.748-4.654-4.654C4.009 14.445 4 14.173 4 12c0-2.172.009-2.445.048-3.298.134-2.908 1.748-4.521 4.654-4.653C9.556 4.009 9.827 4 12 4s2.445.009 3.299.048c2.908.133 4.523 1.751 4.653 4.653.039.854.048 1.127.048 3.299 0 2.173-.009 2.445-.048 3.298z"/>
+</svg></a>
+<a
+href="mailto:" class="ml-3 mb-3" aria-label="email"><svg
+xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="fill-current inline-block w-6 h-6 text-red-500 hover:text-black">
+<path
+d="M0 3v18h24V3H0zm6.623 7.929L2 16.641V7.183l4.623 3.746zM2.482 5h19.035L12 12.713 2.482 5zm5.694 7.188L12 15.287l3.83-3.104L21.442 19H2.663l5.513-6.812zm9.208-1.264L22 7.183v9.348l-4.616-5.607z"/>
+</svg></a></div><div><h3 class="text-2xl mb-2 text-black">Download Our Rewards App</h3><div
+class="flex flex-wrap">
+<a
+href="https://apps.apple.com/us/app/primanti-bros-fanfare-rewards/id1146368528" target="_blank" rel="noopener" class="mr-4 mb-2">
+<picture><source
+sizes="100vw" srcset="https://primantibros.com/imager/1f5ba471da175dd70cac8235d091e2ed/app-store-image_2bca39983d9d2b5572265e026f5a0c31.webp" type="image/webp"><source
+sizes="100vw" srcset="https://primantibros.com/imager/1f5ba471da175dd70cac8235d091e2ed/app-store-image_2bca39983d9d2b5572265e026f5a0c31.png" type="image/jpeg"><img
+src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27160%27%20height%3D%2790%27%20style%3D%27background%3Atransparent%27%2F%3E" alt="Download our app on the App Store" loading='lazy'   /></picture>
+</a><a
+href="https://play.google.com/store/apps/details?id=com.punchh.primanti&amp;hl=en_US" target="_blank" rel="noopener" class="mr-4 mb-2">
+<picture><source
+sizes="100vw" srcset="https://primantibros.com/imager/1f5ba471da175dd70cac8235d091e2ed/play-store-image_2bca39983d9d2b5572265e026f5a0c31.webp" type="image/webp"><source
+sizes="100vw" srcset="https://primantibros.com/imager/1f5ba471da175dd70cac8235d091e2ed/play-store-image_2bca39983d9d2b5572265e026f5a0c31.png" type="image/jpeg"><img
+src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27160%27%20height%3D%2790%27%20style%3D%27background%3Atransparent%27%2F%3E" alt="Download our app at Google Play" loading='lazy'   /></picture>
+</a></div></div></div></div></div></div><div
+class="footer-copyright"><div
+class="container text-center py-2 md:text-right "><p>&copy; 2026 Primanti Bros | All Rights Reserved.</p></div></div></footer><link
+rel="stylesheet" href="/assets/fonts/stylesheet.css" defer="">
+ <script>(function(){var script=document.createElement('script');script.type='text/javascript';script.src='https://cdn.raekdata.com/js/raek.min.js';script.setAttribute('token','79f2a3898c44cf5e960ff9c2c89772ca3e42795017d16d7452b80c1f440f358271364e76d2d2d9b844a58c49a7b80f93d37738f4a471d73be5e179049a3b4ada');document.getElementsByTagName('head')[0].appendChild(script);})();</script> 
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Corporation","description":"The First Primanti Bros. Restaurant wasn’t a restaurant at all. It was a cart. That’s how we started. Awesome, right?","image":{"@type":"ImageObject","url":"https://primantibros.com/images/_1200x630_crop_center-center_82_none/PromotionsHeader.jpg?mtime=1592504563"},"mainEntityOfPage":"https://primantibros.com/","name":"Almost Famous, Always A Favorite. Since 1933","url":"https://primantibros.com/"},{"@id":"https://www.primantibros.com/#identity","@type":"LocalBusiness","address":{"@type":"PostalAddress","addressCountry":"US","addressLocality":"Pittsburgh","addressRegion":"PA","postalCode":"15203","streetAddress":"2100 Wharton Street, #720"},"alternateName":"Primanti Bros Restuarants","description":"Long-running Pittsburgh-born chain known for sandwiches piled high with coleslaw & french fries.","email":"customerrelations@primantibros.com","geo":{"@type":"GeoCoordinates","latitude":"40.430120","longitude":"-79.975180"},"name":"Primanti Bros.","priceRange":"$","sameAs":["https://twitter.com/primantibros","https://www.facebook.com/PrimantiBrothers/","https://en.wikipedia.org/wiki/Primanti_Brothers","https://www.linkedin.com/company/primanti-brothers-restaurants/","https://www.youtube.com/channel/UCZwMvKv-mGiI_doL5wTARYg","https://www.instagram.com/primantibros/","https://www.pinterest.com/primantibros/"],"telephone":"+14123252455","url":"https://www.primantibros.com/"},{"@id":"https://siebird.com#creator","@type":"WebSite","alternateName":"Siebird","inLanguage":"en-us","name":"Siebird, LLC.","url":"https://siebird.com"},{"@type":"BreadcrumbList","description":"Breadcrumbs list","itemListElement":[{"@type":"ListItem","item":"https://primantibros.com/","name":"Homepage","position":1}],"name":"Breadcrumbs"}]}</script><script src="https://primantibros.com/dist/assets/polyfills-legacy-51a176d6.js" nomodule onload="e=new CustomEvent(&#039;vite-script-loaded&#039;, {detail:{path: &#039;vite/legacy-polyfills-legacy&#039;}});document.dispatchEvent(e);"></script>
+<script type="module" src="https://primantibros.com/dist/assets/app-dab15b04.js" crossorigin onload="e=new CustomEvent(&#039;vite-script-loaded&#039;, {detail:{path: &#039;src/js/app.js&#039;}});document.dispatchEvent(e);"></script>
+<script src="https://primantibros.com/dist/assets/app-legacy-a2435560.js" nomodule onload="e=new CustomEvent(&#039;vite-script-loaded&#039;, {detail:{path: &#039;src/js/app-legacy.js&#039;}});document.dispatchEvent(e);"></script>
+<script type="module" src="https://primantibros.com/dist/assets/glightbox-0a97b6ee.js" crossorigin onload="e=new CustomEvent(&#039;vite-script-loaded&#039;, {detail:{path: &#039;src/js/glightbox.js&#039;}});document.dispatchEvent(e);"></script>
+<script src="https://primantibros.com/dist/assets/glightbox-legacy-34fbc71d.js" nomodule onload="e=new CustomEvent(&#039;vite-script-loaded&#039;, {detail:{path: &#039;src/js/glightbox-legacy.js&#039;}});document.dispatchEvent(e);"></script></body></html><!-- Cached by Blitz on 2026-10-16T13:46:55-04:00 --><!-- Served by Blitz on 2026-10-19T14:52:59-04:00 -->

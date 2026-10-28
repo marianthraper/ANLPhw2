@@ -1,0 +1,3362 @@
+[
+  {
+    "id": "pittsburgh_wikipedia",
+    "title": "Pittsburgh",
+    "url": "https://en.wikipedia.org/wiki/Pittsburgh",
+    "category": "pittsburgh_general",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "pittsburgh_history_wikipedia",
+    "title": "History of Pittsburgh",
+    "url": "https://en.wikipedia.org/wiki/History_of_Pittsburgh",
+    "category": "pittsburgh_history",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "city_of_pittsburgh",
+    "title": "City of Pittsburgh",
+    "url": "https://www.pittsburghpa.gov/Home",
+    "category": "pittsburgh_general",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "britannica_pittsburgh",
+    "title": "Encyclopedia Britannica - Pittsburgh",
+    "url": "https://www.britannica.com/place/Pittsburgh",
+    "category": "pittsburgh_history",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "visit_pittsburgh",
+    "title": "Visit Pittsburgh",
+    "url": "https://www.visitpittsburgh.com",
+    "category": "pittsburgh_general",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_tax_regulations",
+    "title": "City of Pittsburgh Tax Regulations",
+    "url": "https://www.pittsburghpa.gov/City-Government/Finance-Budget/Taxes/Tax-Forms",
+    "category": "government",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_amusement_tax_regulations",
+    "title": "City of Pittsburgh Amusement Tax Regulations",
+    "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/finance/documents/tax-forms/9622_amusement_tax_regulations.pdf",
+    "category": "government",
+    "type": "pdf",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_isp_tax_regulations",
+    "title": "City of Pittsburgh Institution and Service Privilege Tax Regulations",
+    "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/finance/documents/tax-forms/9623_isp_tax_regulations.pdf",
+    "category": "government",
+    "type": "pdf",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_local_services_tax_regulations",
+    "title": "City of Pittsburgh Local Services Tax Regulations",
+    "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/finance/documents/tax-forms/9624_local_services_tax_regulations.pdf",
+    "category": "government",
+    "type": "pdf",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_parking_tax_regulations",
+    "title": "City of Pittsburgh Parking Tax Regulations",
+    "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/finance/documents/tax-forms/9625_parking_tax_regulations.pdf",
+    "category": "government",
+    "type": "pdf",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_payroll_tax_regulations",
+    "title": "City of Pittsburgh Payroll Tax Regulations",
+    "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/finance/documents/tax-forms/9626_payroll_tax_regulations.pdf",
+    "category": "government",
+    "type": "pdf",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_2025_budget",
+    "title": "City of Pittsburgh 2025 Operating Budget",
+    "url": "https://www.pittsburghpa.gov/files/assets/city/v/4/omb/documents/operating-budgets/2025-operating-budget.pdf",
+    "category": "government",
+    "type": "pdf",
+    "source_authority": "official"
+  },
+  {
+    "id": "cmu_about",
+    "title": "About Carnegie Mellon University",
+    "url": "https://www.cmu.edu/about/",
+    "category": "cmu_general",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cmu_living_in_pittsburgh",
+    "title": "Carnegie Mellon University - Living in Pittsburgh",
+    "url": "https://www.cmu.edu/campus-life/living-in-pittsburgh",
+    "category": "cmu_pittsburgh",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cmu_traditions",
+    "title": "Carnegie Mellon University Traditions",
+    "url": "https://www.cmu.edu/about/traditions",
+    "category": "cmu_tradition",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cmu_vision_mission_values",
+    "title": "Carnegie Mellon University Vision Mission Values",
+    "url": "https://www.cmu.edu/about/vision-mission-values",
+    "category": "cmu_values",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cmu_leadership",
+    "title": "Carnegie Mellon University Leadership",
+    "url": "https://www.cmu.edu/leadership",
+    "category": "cmu_leadership",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cmu_awards",
+    "title": "Carnegie Mellon University Awards",
+    "url": "https://www.cmu.edu/about/rankings-and-awards",
+    "category": "cmu_awards",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cmu_global",
+    "title": "Carnegie Mellon University Global",
+    "url": "https://www.cmu.edu/global",
+    "category": "cmu_global",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cmu_clubs",
+    "title": "Carnegie Mellon University Clubs",
+    "url": "https://tartanconnect.cmu.edu/club_signup",
+    "category": "cmu_clubs",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cmu_history",
+    "title": "Carnegie Mellon University History",
+    "url": "https://www.cmu.edu/about/history",
+    "category": "cmu_history",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_events_calendar",
+    "title": "Pittsburgh Events Calendar",
+    "url": "https://pittsburgh.events",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "event_calendar"
+  },
+  {
+    "id": "pittsburgh_events_october",
+    "title": "Pittsburgh Events Calendar October",
+    "url": "https://pittsburgh.events/october/",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "event_calendar"
+  },
+  {
+    "id": "pittsburgh_events_november",
+    "title": "Pittsburgh Events Calendar November",
+    "url": "https://pittsburgh.events/november/",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "event_calendar"
+  },
+  {
+    "id": "pittsburgh_events_december",
+    "title": "Pittsburgh Events Calendar December",
+    "url": "https://pittsburgh.events/december/",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "event_calendar"
+  },
+  {
+    "id": "pittsburgh_events_january",
+    "title": "Pittsburgh Events Calendar January",
+    "url": "https://pittsburgh.events/january/",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "event_calendar"
+  },
+  {
+    "id": "pittsburgh_events_february",
+    "title": "Pittsburgh Events Calendar February",
+    "url": "https://pittsburgh.events/february/",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "event_calendar"
+  },
+  {
+    "id": "pittsburgh_events_march",
+    "title": "Pittsburgh Events Calendar March",
+    "url": "https://pittsburgh.events/march/",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "event_calendar"
+  },
+  {
+    "id": "pittsburgh_events_april",
+    "title": "Pittsburgh Events Calendar April",
+    "url": "https://pittsburgh.events/april/",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "event_calendar"
+  },
+  {
+    "id": "pittsburgh_events_may",
+    "title": "Pittsburgh Events Calendar May",
+    "url": "https://pittsburgh.events/may/",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "event_calendar"
+  },
+  {
+    "id": "pittsburgh_events_june",
+    "title": "Pittsburgh Events Calendar June",
+    "url": "https://pittsburgh.events/june/",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "event_calendar"
+  },
+  {
+    "id": "pittsburgh_events_july",
+    "title": "Pittsburgh Events Calendar July",
+    "url": "https://pittsburgh.events/july/",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "event_calendar"
+  },
+  {
+    "id": "pittsburgh_events_august",
+    "title": "Pittsburgh Events Calendar August",
+    "url": "https://pittsburgh.events/august/",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "event_calendar"
+  },
+  {
+    "id": "pittsburgh_events_september",
+    "title": "Pittsburgh Events Calendar September",
+    "url": "https://pittsburgh.events/september/",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "event_calendar"
+  },
+  {
+    "id": "pittsburgh_events",
+    "title": "Visit Pittsburgh - Events and Festivals",
+    "url": "https://www.visitpittsburgh.com/events-festivals/",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "downtown_pittsburgh_events",
+    "title": "Downtown Pittsburgh Events Calendar",
+    "url": "https://downtownpittsburgh.com/events/",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "event_calendar"
+  },
+  {
+    "id": "pittsburgh_city_paper",
+    "title": "Pittsburgh City Paper",
+    "url": "https://www.pghcitypaper.com/community/",
+    "category": "pittsburgh_news",
+    "type": "html",
+    "source_authority": "publisher"
+  },
+  {
+    "id": "pittsburgh_city_paper_events",
+    "title": "Pittsburgh City Paper Events",
+    "url": "https://community.pghcitypaper.com/events?v=d",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "event_calendar"
+  },
+  {
+    "id": "cmu_events_october",
+    "title": "CMU Events Calendar October",
+    "url": "https://events.cmu.edu/month",
+    "category": "cmu_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cmu_events_november",
+    "title": "CMU Events Calendar November",
+    "url": "https://events.cmu.edu/month/date/20261101",
+    "category": "cmu_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cmu_events_december",
+    "title": "CMU Events Calendar December",
+    "url": "https://events.cmu.edu/month/date/20261201",
+    "category": "cmu_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cmu_events_january",
+    "title": "CMU Events Calendar January",
+    "url": "https://events.cmu.edu/month/date/20270101",
+    "category": "cmu_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cmu_events_february",
+    "title": "CMU Events Calendar February",
+    "url": "https://events.cmu.edu/month/date/20270201",
+    "category": "cmu_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cmu_events_march",
+    "title": "CMU Events Calendar March",
+    "url": "https://events.cmu.edu/month/date/20270301",
+    "category": "cmu_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cmu_events_april",
+    "title": "CMU Events Calendar April",
+    "url": "https://events.cmu.edu/month/date/20270401",
+    "category": "cmu_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cmu_events_may",
+    "title": "CMU Events Calendar May",
+    "url": "https://events.cmu.edu/month/date/20270501",
+    "category": "cmu_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cmu_events_june",
+    "title": "CMU Events Calendar June",
+    "url": "https://events.cmu.edu/month/date/20270601",
+    "category": "cmu_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cmu_events_july",
+    "title": "CMU Events Calendar July",
+    "url": "https://events.cmu.edu/month/date/20270701",
+    "category": "cmu_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cmu_events_august",
+    "title": "CMU Events Calendar August",
+    "url": "https://events.cmu.edu/month/date/20270801",
+    "category": "cmu_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cmu_events_september",
+    "title": "CMU Events Calendar September",
+    "url": "https://events.cmu.edu/month/date/20270901",
+    "category": "cmu_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cmu_events_all",
+    "title": "CMU Events Calendar - All",
+    "url": "https://events.cmu.edu/all",
+    "category": "cmu_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cmu_campus_events",
+    "title": "CMU Campus Events",
+    "url": "https://www.cmu.edu/engage/events",
+    "category": "cmu_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cmu_alumni_events",
+    "title": "CMU Alumni Events",
+    "url": "https://community.cmu.edu/s/events",
+    "category": "cmu_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_symphony",
+    "title": "Pittsburgh Symphony Orchestra",
+    "url": "https://www.pittsburghsymphony.org",
+    "category": "culture_music",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_symphony_events_page1",
+    "title": "Pittsburgh Symphony Orchestra Events page 1",
+    "url": "https://www.pittsburghsymphony.org/calendar?page=1",
+    "category": "culture_music_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_symphony_events_page2",
+    "title": "Pittsburgh Symphony Orchestra Events page 2",
+    "url": "https://www.pittsburghsymphony.org/calendar?page=2",
+    "category": "culture_music_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_symphony_events_page3",
+    "title": "Pittsburgh Symphony Orchestra Events page 3",
+    "url": "https://www.pittsburghsymphony.org/calendar?page=3",
+    "category": "culture_music_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_symphony_events_page4",
+    "title": "Pittsburgh Symphony Orchestra Events page 4",
+    "url": "https://www.pittsburghsymphony.org/calendar?page=4",
+    "category": "culture_music_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_symphony_events_page5",
+    "title": "Pittsburgh Symphony Orchestra Events page 5",
+    "url": "https://www.pittsburghsymphony.org/calendar?page=5",
+    "category": "culture_music_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_symphony_wikipedia",
+    "title": "Pittsburgh Symphony Orchestra Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pittsburgh_Symphony_Orchestra",
+    "category": "culture_music",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "pittsburgh_opera",
+    "title": "Pittsburgh Opera",
+    "url": "https://pittsburghopera.org",
+    "category": "culture_music",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_opera_calendar",
+    "title": "Pittsburgh Opera Calendar",
+    "url": "https://pittsburghopera.org/calendar/",
+    "category": "culture_music_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_opera_wikipedia",
+    "title": "Pittsburgh Opera Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pittsburgh_Opera",
+    "category": "culture_music",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "pittsburgh_cultural_trust_wikipedia",
+    "title": "Pittsburgh Cultural Trust Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pittsburgh_Cultural_Trust",
+    "category": "culture_music",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "pittsburgh_music",
+    "title": "Pittsburgh music",
+    "url": "https://www.visitpittsburgh.com/blog/pittsburghs-music-scene/",
+    "category": "culture_music",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cultural_trust",
+    "title": "Pittsburgh Cultural Trust",
+    "url": "https://trustarts.org",
+    "category": "culture_music",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cultural_trust_october",
+    "title": "Pittsburgh Cultural Trust October Events",
+    "url": "https://trustarts.org/calendar?order_by=month&genre=All%20Genres&organization_id=1&start_date=&end_date=",
+    "category": "culture_music_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cultural_trust_calendar_page_1",
+    "title": "Pittsburgh Cultural Trust Events Calendar - Page 1",
+    "url": "https://trustarts.org/calendar?genre=All+Genres&organization_id=1&start_date=&end_date=2026%2F10%2F07&filter%5Bmin%5D=2026-10-07T16%3A45%3A40-04%3A00&filter%5Bmax%5D=2028-04-07+16%3A45%3A40+-0400&filter%5Bcurrent_page%5D=production&page=1",
+    "category": "culture_music_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cultural_trust_calendar_page_2",
+    "title": "Pittsburgh Cultural Trust Events Calendar - Page 2",
+    "url": "https://trustarts.org/calendar?genre=All+Genres&organization_id=1&start_date=&end_date=2026%2F10%2F07&filter%5Bmin%5D=2026-10-07T16%3A45%3A40-04%3A00&filter%5Bmax%5D=2028-04-07+16%3A45%3A40+-0400&filter%5Bcurrent_page%5D=production&page=2",
+    "category": "culture_music_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cultural_trust_calendar_page_3",
+    "title": "Pittsburgh Cultural Trust Events Calendar - Page 3",
+    "url": "https://trustarts.org/calendar?genre=All+Genres&organization_id=1&start_date=&end_date=2026%2F10%2F07&filter%5Bmin%5D=2026-10-07T16%3A45%3A40-04%3A00&filter%5Bmax%5D=2028-04-07+16%3A45%3A40+-0400&filter%5Bcurrent_page%5D=production&page=3",
+    "category": "culture_music_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cultural_trust_calendar_page_4",
+    "title": "Pittsburgh Cultural Trust Events Calendar - Page 4",
+    "url": "https://trustarts.org/calendar?genre=All+Genres&organization_id=1&start_date=&end_date=2026%2F10%2F07&filter%5Bmin%5D=2026-10-07T16%3A45%3A40-04%3A00&filter%5Bmax%5D=2028-04-07+16%3A45%3A40+-0400&filter%5Bcurrent_page%5D=production&page=4",
+    "category": "culture_music_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cultural_trust_calendar_page_5",
+    "title": "Pittsburgh Cultural Trust Events Calendar - Page 5",
+    "url": "https://trustarts.org/calendar?genre=All+Genres&organization_id=1&start_date=&end_date=2026%2F10%2F07&filter%5Bmin%5D=2026-10-07T16%3A45%3A40-04%3A00&filter%5Bmax%5D=2028-04-07+16%3A45%3A40+-0400&filter%5Bcurrent_page%5D=production&page=5",
+    "category": "culture_music_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cultural_trust_calendar_page_6",
+    "title": "Pittsburgh Cultural Trust Events Calendar - Page 6",
+    "url": "https://trustarts.org/calendar?genre=All+Genres&organization_id=1&start_date=&end_date=2026%2F10%2F07&filter%5Bmin%5D=2026-10-07T16%3A45%3A40-04%3A00&filter%5Bmax%5D=2028-04-07+16%3A45%3A40+-0400&filter%5Bcurrent_page%5D=production&page=6",
+    "category": "culture_music_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cultural_trust_calendar_page_7",
+    "title": "Pittsburgh Cultural Trust Events Calendar - Page 7",
+    "url": "https://trustarts.org/calendar?genre=All+Genres&organization_id=1&start_date=&end_date=2026%2F10%2F07&filter%5Bmin%5D=2026-10-07T16%3A45%3A40-04%3A00&filter%5Bmax%5D=2028-04-07+16%3A45%3A40+-0400&filter%5Bcurrent_page%5D=production&page=7",
+    "category": "culture_music_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cultural_trust_calendar_page_8",
+    "title": "Pittsburgh Cultural Trust Events Calendar - Page 8",
+    "url": "https://trustarts.org/calendar?genre=All+Genres&organization_id=1&start_date=&end_date=2026%2F10%2F07&filter%5Bmin%5D=2026-10-07T16%3A45%3A40-04%3A00&filter%5Bmax%5D=2028-04-07+16%3A45%3A40+-0400&filter%5Bcurrent_page%5D=production&page=8",
+    "category": "culture_music_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cultural_trust_calendar_page_9",
+    "title": "Pittsburgh Cultural Trust Events Calendar - Page 9",
+    "url": "https://trustarts.org/calendar?genre=All+Genres&organization_id=1&start_date=&end_date=2026%2F10%2F07&filter%5Bmin%5D=2026-10-07T16%3A45%3A40-04%3A00&filter%5Bmax%5D=2028-04-07+16%3A45%3A40+-0400&filter%5Bcurrent_page%5D=production&page=9",
+    "category": "culture_music_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "carnegie_museums",
+    "title": "Carnegie Museums",
+    "url": "https://carnegiemuseums.org",
+    "category": "culture_museums",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "carnegie_museums_events_page_1",
+    "title": "Carnegie Museums Events page 1",
+    "url": "https://carnegiemuseums.org/events/list/?tribe-bar-date=2026-10-01&hide_subsequent_recurrences=1",
+    "category": "culture_museums_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "carnegie_museums_events_page_2",
+    "title": "Carnegie Museums Events page 2",
+    "url": "https://carnegiemuseums.org/events/list/page/2/?tribe-bar-date=2026-10-01&hide_subsequent_recurrences=1",
+    "category": "culture_museums_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "carnegie_museums_events_page_3",
+    "title": "Carnegie Museums Events page 3",
+    "url": "https://carnegiemuseums.org/events/list/page/3/?tribe-bar-date=2026-10-01&hide_subsequent_recurrences=1",
+    "category": "culture_museums_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "carnegie_museums_events_page_4",
+    "title": "Carnegie Museums Events page 4",
+    "url": "https://carnegiemuseums.org/events/list/page/4/?tribe-bar-date=2026-10-01&hide_subsequent_recurrences=1",
+    "category": "culture_museums_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "heinz_history_center",
+    "title": "Heinz History Center",
+    "url": "https://www.heinzhistorycenter.org",
+    "category": "culture_museums",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "heinz_history_center_events_page_1",
+    "title": "Heinz History Center Events page 1",
+    "url": "https://www.heinzhistorycenter.org/events/",
+    "category": "culture_museums_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "heinz_history_center_events_page_2",
+    "title": "Heinz History Center Events page 2",
+    "url": "https://www.heinzhistorycenter.org/events/?current_page=2#item_list",
+    "category": "culture_museums_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "heinz_history_center_events_page_3",
+    "title": "Heinz History Center Events page 3",
+    "url": "https://www.heinzhistorycenter.org/events/?current_page=3#item_list",
+    "category": "culture_museums_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "the_frick",
+    "title": "The Frick Pittsburgh",
+    "url": "https://www.thefrickpittsburgh.org",
+    "category": "culture_museums",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "the_frick_events_page_1",
+    "title": "The Frick Pittsburgh Events page 1",
+    "url": "https://www.thefrickpittsburgh.org/calendar?search=1&page=1&search_date_from=10%2F01%2F2026&search_date_to=3%2F31%2F2027",
+    "category": "culture_museums_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "the_frick_events_page_2",
+    "title": "The Frick Pittsburgh Events page 2",
+    "url": "https://www.thefrickpittsburgh.org/calendar?search=1&page=2&search_date_from=10%2F01%2F2026&search_date_to=3%2F31%2F2027",
+    "category": "culture_museums_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "the_frick_events_page_3",
+    "title": "The Frick Pittsburgh Events page 3",
+    "url": "https://www.thefrickpittsburgh.org/calendar?search=1&page=3&search_date_from=10%2F01%2F2026&search_date_to=3%2F31%2F2027",
+    "category": "culture_museums_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "the_frick_events_page_4",
+    "title": "The Frick Pittsburgh Events page 4",
+    "url": "https://www.thefrickpittsburgh.org/calendar?search=1&page=4&search_date_from=10%2F01%2F2026&search_date_to=3%2F31%2F2027",
+    "category": "culture_museums_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "the_frick_events_page_5",
+    "title": "The Frick Pittsburgh Events page 5",
+    "url": "https://www.thefrickpittsburgh.org/calendar?search=1&page=5&search_date_from=10%2F01%2F2026&search_date_to=3%2F31%2F2027",
+    "category": "culture_museums_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_museums_wikipedia",
+    "title": "Pittsburgh Museums Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_museums_in_Pittsburgh",
+    "category": "culture_museums",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "carnegie_museums_wikipedia",
+    "title": "Carnegie Museums Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Carnegie_Museums_of_Pittsburgh",
+    "category": "culture_museums",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "heinz_history_center_wikipedia",
+    "title": "Heinz History Center Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Heinz_History_Center",
+    "category": "culture_museums",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "the_frick_wikipedia",
+    "title": "The Frick Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/The_Frick_Pittsburgh",
+    "category": "culture_museums",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "pittsburgh_food_festivals",
+    "title": "Pittsburgh Food Festivals",
+    "url": "https://www.visitpittsburgh.com/events-festivals/food-festivals/",
+    "category": "food_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "picklesburgh",
+    "title": "Picklesburgh",
+    "url": "https://www.picklesburgh.com",
+    "category": "food_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "picklesburgh_vendors",
+    "title": "Picklesburgh Vendors",
+    "url": "https://www.picklesburgh.com/vendors/",
+    "category": "food_events_vendors",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "picklesburgh_sponsors",
+    "title": "Picklesburgh Sponsors",
+    "url": "https://www.picklesburgh.com/sponsors/",
+    "category": "food_events_sponsors",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_taco_fest",
+    "title": "Pittsburgh Taco Fest",
+    "url": "https://www.pghtacofest.com",
+    "category": "food_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_taco_fest_vendors",
+    "title": "Pittsburgh Taco Fest Vendors",
+    "url": "https://www.pghtacofest.com/vendors",
+    "category": "food_events_vendors",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_restaurant_week",
+    "title": "Pittsburgh Restaurant Week",
+    "url": "https://pittsburghrestaurantweek.com",
+    "category": "food_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "little_italy_days",
+    "title": "Little Italy Days",
+    "url": "https://littleitalydays.com",
+    "category": "food_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "banana_split_fest",
+    "title": "Banana Split Festival",
+    "url": "https://bananasplitfest.com",
+    "category": "food_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "visit_pittsburgh_restaurants",
+    "title": "Restaurants in Pittsburgh",
+    "url": "https://www.discovertheburgh.com/best-restaurants-in-pittsburgh/",
+    "category": "restaurants",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_magazine_restaurants",
+    "title": "Pittsburgh Magazine Restaurants",
+    "url": "https://www.pittsburghmagazine.com/the-25-best-restaurants-in-pittsburgh-for-2026/",
+    "category": "restaurants",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "banana_split_fest_vendors",
+    "title": "Banana Split Festival Vendors",
+    "url": "https://bananasplitfest.com/vendors/",
+    "category": "food_events_vendors",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "visit_pittsburgh_sports",
+    "title": "Visit Pittsburgh - Sports",
+    "url": "https://www.visitpittsburgh.com/things-to-do/pittsburgh-sports-teams/",
+    "category": "sports",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_pirates",
+    "title": "Pittsburgh Pirates",
+    "url": "https://www.mlb.com/pirates",
+    "category": "sports",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_pirates_schedule_february",
+    "title": "Pittsburgh Pirates Schedule February",
+    "url": "https://www.mlb.com/pirates/schedule/2027-02",
+    "category": "sports_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_pirates_schedule_march",
+    "title": "Pittsburgh Pirates Schedule March 2027",
+    "url": "https://www.mlb.com/pirates/schedule/2027-03",
+    "category": "sports_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_pirates_schedule_april",
+    "title": "Pittsburgh Pirates Schedule April 2027",
+    "url": "https://www.mlb.com/pirates/schedule/2027-04",
+    "category": "sports_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_pirates_schedule_may",
+    "title": "Pittsburgh Pirates Schedule May 2027",
+    "url": "https://www.mlb.com/pirates/schedule/2027-05",
+    "category": "sports_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_pirates_schedule_june",
+    "title": "Pittsburgh Pirates Schedule June 2027",
+    "url": "https://www.mlb.com/pirates/schedule/2027-06",
+    "category": "sports_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_pirates_schedule_july",
+    "title": "Pittsburgh Pirates Schedule July 2027",
+    "url": "https://www.mlb.com/pirates/schedule/2027-07",
+    "category": "sports_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_pirates_schedule_august",
+    "title": "Pittsburgh Pirates Schedule August 2027",
+    "url": "https://www.mlb.com/pirates/schedule/2027-08",
+    "category": "sports_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_pirates_schedule_september",
+    "title": "Pittsburgh Pirates Schedule September 2027",
+    "url": "https://www.mlb.com/pirates/schedule/2027-09",
+    "category": "sports_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_pirates_wikipedia",
+    "title": "Pittsburgh Pirates Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pittsburgh_Pirates",
+    "category": "sports",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "pittsburgh_pirates_schedule_note",
+    "title": "Pittsburgh Pirates Schedule Note - October 2026",
+    "url": "data/raw/txt/Pittsburgh_Pirates_Schedule_Note.txt",
+    "category": "sports_events",
+    "type": "txt",
+    "source_authority": "derived"
+  },
+  {
+    "id": "pittsburgh_steelers",
+    "title": "Pittsburgh Steelers",
+    "url": "https://www.steelers.com",
+    "category": "sports",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_steelers_schedule",
+    "title": "Pittsburgh Steelers Schedule",
+    "url": "https://www.steelers.com/schedule/",
+    "category": "sports_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_steelers_wikipedia",
+    "title": "Pittsburgh Steelers Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pittsburgh_Steelers",
+    "category": "sports",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "pittsburgh_penguins",
+    "title": "Pittsburgh Penguins",
+    "url": "https://www.nhl.com/penguins/",
+    "category": "sports",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_penguins_schedule_october2026",
+    "title": "Pittsburgh Penguins Schedule October 2026",
+    "url": "https://www.nhl.com/penguins/schedule/2026-10-01",
+    "category": "sports_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_penguins_schedule_november2026",
+    "title": "Pittsburgh Penguins Schedule November 2026",
+    "url": "https://www.nhl.com/penguins/schedule/2026-11-01",
+    "category": "sports_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_penguins_schedule_december2026",
+    "title": "Pittsburgh Penguins Schedule December 2026",
+    "url": "https://www.nhl.com/penguins/schedule/2026-12-01",
+    "category": "sports_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_penguins_schedule_january2027",
+    "title": "Pittsburgh Penguins Schedule January 2027",
+    "url": "https://www.nhl.com/penguins/schedule/2027-01-01",
+    "category": "sports_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_penguins_schedule_february2027",
+    "title": "Pittsburgh Penguins Schedule February 2027",
+    "url": "https://www.nhl.com/penguins/schedule/2027-02-01",
+    "category": "sports_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_penguins_schedule_march2027",
+    "title": "Pittsburgh Penguins Schedule March 2027",
+    "url": "https://www.nhl.com/penguins/schedule/2027-03-01",
+    "category": "sports_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_penguins_schedule_april2027",
+    "title": "Pittsburgh Penguins Schedule April 2027",
+    "url": "https://www.nhl.com/penguins/schedule/2027-04-01",
+    "category": "sports_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "sports_pittsburgh",
+    "title": "Sports Pittsburgh",
+    "url": "https://www.sportspittsburgh.com",
+    "category": "sports",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_penguins_wikipedia",
+    "title": "Pittsburgh Penguins Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pittsburgh_Penguins",
+    "category": "sports",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "cmoa_collection_catalog",
+    "title": "Carnegie Museum of Art Collection Catalog",
+    "url": "data/raw/txt/cmoa_collection_catalog.txt",
+    "category": "culture_museums",
+    "type": "txt",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_culinary_guide",
+    "title": "Pittsburgh Culinary & Dining Guide",
+    "url": "data/raw/txt/pittsburgh_culinary_guide.txt",
+    "category": "restaurants",
+    "type": "txt",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "pittsburgh_events_and_performances_2026",
+    "title": "Pittsburgh Arts, Events & Performance Guide (Fall 2026 Onward)",
+    "url": "data/raw/txt/pittsburgh_events_and_performances_2026.txt",
+    "category": "pittsburgh_events",
+    "type": "txt",
+    "source_authority": "official"
+  },
+  {
+    "id": "cmu_history_and_traditions",
+    "title": "Carnegie Mellon University History, Landmarks & Traditions",
+    "url": "data/raw/txt/cmu_history_and_traditions.txt",
+    "category": "cmu_history",
+    "type": "txt",
+    "source_authority": "official"
+  },
+  {
+    "id": "allegheny_county_taxes_and_budgets",
+    "title": "Allegheny County & Pittsburgh Public Finance, Budgets & Tax Regulations",
+    "url": "data/raw/txt/allegheny_county_taxes_and_budgets.txt",
+    "category": "government",
+    "type": "txt",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_sports_schedules_and_history",
+    "title": "Pittsburgh Sports Schedules, Rosters, History & Collegiate Athletics",
+    "url": "data/raw/txt/pittsburgh_sports_schedules_and_history.txt",
+    "category": "sports",
+    "type": "txt",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_landmarks_and_heritage",
+    "title": "Pittsburgh Bridges, Landmarks, Industrial Heritage & Social Media",
+    "url": "data/raw/txt/pittsburgh_landmarks_and_heritage.txt",
+    "category": "pittsburgh_history",
+    "type": "txt",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "wiki_carnegie_museum_of_art",
+    "title": "Carnegie Museum of Art",
+    "url": "data/raw/wiki/wiki_carnegie_museum_of_art.txt",
+    "category": "culture_museums",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_carnegie_museum_of_natural_history",
+    "title": "Carnegie Museum of Natural History",
+    "url": "data/raw/wiki/wiki_carnegie_museum_of_natural_history.txt",
+    "category": "culture_museums",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_carnegie_science_center",
+    "title": "Carnegie Science Center",
+    "url": "data/raw/wiki/wiki_carnegie_science_center.txt",
+    "category": "culture_museums",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_the_andy_warhol_museum",
+    "title": "The Andy Warhol Museum",
+    "url": "data/raw/wiki/wiki_the_andy_warhol_museum.txt",
+    "category": "culture_museums",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_heinz_history_center",
+    "title": "Senator John Heinz History Center",
+    "url": "data/raw/wiki/wiki_heinz_history_center.txt",
+    "category": "culture_museums",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_the_frick_pittsburgh",
+    "title": "The Frick Pittsburgh",
+    "url": "data/raw/wiki/wiki_the_frick_pittsburgh.txt",
+    "category": "culture_museums",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_mattress_factory",
+    "title": "Mattress Factory Contemporary Art Museum",
+    "url": "data/raw/wiki/wiki_mattress_factory.txt",
+    "category": "culture_museums",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_national_aviary",
+    "title": "National Aviary",
+    "url": "data/raw/wiki/wiki_national_aviary.txt",
+    "category": "culture_museums",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_phipps_conservatory_and_botanical_gardens",
+    "title": "Phipps Conservatory and Botanical Gardens",
+    "url": "data/raw/wiki/wiki_phipps_conservatory_and_botanical_gardens.txt",
+    "category": "culture_museums",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_pittsburgh_symphony_orchestra",
+    "title": "Pittsburgh Symphony Orchestra",
+    "url": "data/raw/wiki/wiki_pittsburgh_symphony_orchestra.txt",
+    "category": "culture_music",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_heinz_hall_for_the_performing_arts",
+    "title": "Heinz Hall for the Performing Arts",
+    "url": "data/raw/wiki/wiki_heinz_hall_for_the_performing_arts.txt",
+    "category": "culture_music",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_pittsburgh_opera",
+    "title": "Pittsburgh Opera",
+    "url": "data/raw/wiki/wiki_pittsburgh_opera.txt",
+    "category": "culture_music",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_benedum_center",
+    "title": "Benedum Center for the Performing Arts",
+    "url": "data/raw/wiki/wiki_benedum_center.txt",
+    "category": "culture_music",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_byham_theater",
+    "title": "Byham Theater",
+    "url": "data/raw/wiki/wiki_byham_theater.txt",
+    "category": "culture_music",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_pittsburgh_cultural_trust",
+    "title": "Pittsburgh Cultural Trust",
+    "url": "data/raw/wiki/wiki_pittsburgh_cultural_trust.txt",
+    "category": "culture_music",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_carnegie_international",
+    "title": "Carnegie International Exhibition",
+    "url": "data/raw/wiki/wiki_carnegie_international.txt",
+    "category": "culture_museums",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_carnegie_mellon_university",
+    "title": "Carnegie Mellon University Overview",
+    "url": "data/raw/wiki/wiki_carnegie_mellon_university.txt",
+    "category": "cmu_history",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_history_of_carnegie_mellon_university",
+    "title": "History of Carnegie Mellon University",
+    "url": "data/raw/wiki/wiki_history_of_carnegie_mellon_university.txt",
+    "category": "cmu_history",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_carnegie_mellon_school_of_computer_science",
+    "title": "CMU School of Computer Science (SCS)",
+    "url": "data/raw/wiki/wiki_carnegie_mellon_school_of_computer_science.txt",
+    "category": "cmu_history",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_robotics_institute",
+    "title": "CMU Robotics Institute",
+    "url": "data/raw/wiki/wiki_robotics_institute.txt",
+    "category": "cmu_history",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_software_engineering_institute",
+    "title": "CMU Software Engineering Institute (SEI)",
+    "url": "data/raw/wiki/wiki_software_engineering_institute.txt",
+    "category": "cmu_history",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_tepper_school_of_business",
+    "title": "CMU Tepper School of Business",
+    "url": "data/raw/wiki/wiki_tepper_school_of_business.txt",
+    "category": "cmu_history",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_heinz_college",
+    "title": "CMU Heinz College of Information Systems and Public Policy",
+    "url": "data/raw/wiki/wiki_heinz_college.txt",
+    "category": "cmu_history",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_carnegie_mellon_college_of_fine_arts",
+    "title": "CMU College of Fine Arts",
+    "url": "data/raw/wiki/wiki_carnegie_mellon_college_of_fine_arts.txt",
+    "category": "cmu_history",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_carnegie_mellon_college_of_engineering",
+    "title": "CMU College of Engineering",
+    "url": "data/raw/wiki/wiki_carnegie_mellon_college_of_engineering.txt",
+    "category": "cmu_history",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_dietrich_college_of_humanities_and_social_sciences",
+    "title": "CMU Dietrich College",
+    "url": "data/raw/wiki/wiki_dietrich_college_of_humanities_and_social_sciences.txt",
+    "category": "cmu_history",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_mellon_college_of_science",
+    "title": "CMU Mellon College of Science",
+    "url": "data/raw/wiki/wiki_mellon_college_of_science.txt",
+    "category": "cmu_history",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_spring_carnival_carnegie_mellon_university",
+    "title": "CMU Spring Carnival",
+    "url": "data/raw/wiki/wiki_spring_carnival_carnegie_mellon_university.txt",
+    "category": "cmu_history",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_buggy_carnegie_mellon_university",
+    "title": "CMU Sweepstakes (Buggy Races)",
+    "url": "data/raw/wiki/wiki_buggy_carnegie_mellon_university.txt",
+    "category": "cmu_history",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_the_fence_carnegie_mellon_university",
+    "title": "The Fence at Carnegie Mellon University",
+    "url": "data/raw/wiki/wiki_the_fence_carnegie_mellon_university.txt",
+    "category": "cmu_history",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_navlab",
+    "title": "NavLab Autonomous Vehicles at CMU",
+    "url": "data/raw/wiki/wiki_navlab.txt",
+    "category": "cmu_history",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_andrew_carnegie",
+    "title": "Andrew Carnegie Biography & Philanthropy",
+    "url": "data/raw/wiki/wiki_andrew_carnegie.txt",
+    "category": "cmu_history",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_andrew_mellon",
+    "title": "Andrew W. Mellon Biography & Industrialist",
+    "url": "data/raw/wiki/wiki_andrew_mellon.txt",
+    "category": "cmu_history",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_history_of_pittsburgh",
+    "title": "History of Pittsburgh Comprehensive",
+    "url": "data/raw/wiki/wiki_history_of_pittsburgh.txt",
+    "category": "pittsburgh_history",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_list_of_bridges_in_pittsburgh",
+    "title": "Bridges of Pittsburgh (Three Rivers Crossings)",
+    "url": "data/raw/wiki/wiki_list_of_bridges_in_pittsburgh.txt",
+    "category": "pittsburgh_history",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_list_of_mayors_of_pittsburgh",
+    "title": "Mayors of Pittsburgh",
+    "url": "data/raw/wiki/wiki_list_of_mayors_of_pittsburgh.txt",
+    "category": "government",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_pittsburgh_city_council",
+    "title": "Pittsburgh City Council & Municipal Governance",
+    "url": "data/raw/wiki/wiki_pittsburgh_city_council.txt",
+    "category": "government",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_point_state_park",
+    "title": "Point State Park & The Golden Triangle",
+    "url": "data/raw/wiki/wiki_point_state_park.txt",
+    "category": "pittsburgh_history",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_fort_pitt_pennsylvania",
+    "title": "Fort Pitt & Blockhouse History",
+    "url": "data/raw/wiki/wiki_fort_pitt_pennsylvania.txt",
+    "category": "pittsburgh_history",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_fort_duquesne",
+    "title": "Fort Duquesne Colonial History",
+    "url": "data/raw/wiki/wiki_fort_duquesne.txt",
+    "category": "pittsburgh_history",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_duquesne_incline",
+    "title": "Duquesne Incline History & Operation",
+    "url": "data/raw/wiki/wiki_duquesne_incline.txt",
+    "category": "pittsburgh_history",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_monongahela_incline",
+    "title": "Monongahela Incline History & Operation",
+    "url": "data/raw/wiki/wiki_monongahela_incline.txt",
+    "category": "pittsburgh_history",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_allegheny_county_pennsylvania",
+    "title": "Allegheny County Government & Geography",
+    "url": "data/raw/wiki/wiki_allegheny_county_pennsylvania.txt",
+    "category": "government",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_smithfield_street_bridge",
+    "title": "Smithfield Street Bridge National Historic Landmark",
+    "url": "data/raw/wiki/wiki_smithfield_street_bridge.txt",
+    "category": "pittsburgh_history",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_oakland_pittsburgh",
+    "title": "Oakland Neighborhood (Academic & Cultural Center)",
+    "url": "data/raw/wiki/wiki_oakland_pittsburgh.txt",
+    "category": "neighborhoods",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_squirrel_hill_pittsburgh",
+    "title": "Squirrel Hill Neighborhood",
+    "url": "data/raw/wiki/wiki_squirrel_hill_pittsburgh.txt",
+    "category": "neighborhoods",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_shadyside_pittsburgh",
+    "title": "Shadyside Neighborhood",
+    "url": "data/raw/wiki/wiki_shadyside_pittsburgh.txt",
+    "category": "neighborhoods",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_strip_district_pittsburgh",
+    "title": "Strip District Market & Culinary District",
+    "url": "data/raw/wiki/wiki_strip_district_pittsburgh.txt",
+    "category": "neighborhoods",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_lawrenceville_pittsburgh",
+    "title": "Lawrenceville Neighborhood & Arts District",
+    "url": "data/raw/wiki/wiki_lawrenceville_pittsburgh.txt",
+    "category": "neighborhoods",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_south_side_pittsburgh",
+    "title": "South Side & East Carson Street Historic District",
+    "url": "data/raw/wiki/wiki_south_side_pittsburgh.txt",
+    "category": "neighborhoods",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_north_shore_pittsburgh",
+    "title": "North Shore Stadiums & Cultural Attractions",
+    "url": "data/raw/wiki/wiki_north_shore_pittsburgh.txt",
+    "category": "neighborhoods",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_bloomfield_pittsburgh",
+    "title": "Bloomfield (Pittsburgh's Little Italy)",
+    "url": "data/raw/wiki/wiki_bloomfield_pittsburgh.txt",
+    "category": "neighborhoods",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_east_liberty_pittsburgh",
+    "title": "East Liberty Neighborhood",
+    "url": "data/raw/wiki/wiki_east_liberty_pittsburgh.txt",
+    "category": "neighborhoods",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_primanti_brothers",
+    "title": "Primanti Brothers History & Sandwiches",
+    "url": "data/raw/wiki/wiki_primanti_brothers.txt",
+    "category": "restaurants",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_pittsburgh_salad",
+    "title": "Pittsburgh Salad Tradition (French Fries)",
+    "url": "data/raw/wiki/wiki_pittsburgh_salad.txt",
+    "category": "restaurants",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_cookie_table",
+    "title": "Pittsburgh Wedding Cookie Table Tradition",
+    "url": "data/raw/wiki/wiki_cookie_table.txt",
+    "category": "restaurants",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_klondike_bar",
+    "title": "Klondike Bar Invention in Pittsburgh (Isaly's)",
+    "url": "data/raw/wiki/wiki_klondike_bar.txt",
+    "category": "restaurants",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_isalys",
+    "title": "Isaly's Dairy & Chipped Chopped Ham",
+    "url": "data/raw/wiki/wiki_isalys.txt",
+    "category": "restaurants",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_clark_bar",
+    "title": "Clark Bar Candy History (D.L. Clark Company)",
+    "url": "data/raw/wiki/wiki_clark_bar.txt",
+    "category": "restaurants",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_h._j._heinz_company",
+    "title": "H. J. Heinz Company Food Heritage",
+    "url": "data/raw/wiki/wiki_h._j._heinz_company.txt",
+    "category": "restaurants",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_pierogi",
+    "title": "Pittsburgh Pierogi Heritage & Culture",
+    "url": "data/raw/wiki/wiki_pierogi.txt",
+    "category": "restaurants",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_picklesburgh",
+    "title": "Picklesburgh Annual Culinary Festival",
+    "url": "data/raw/wiki/wiki_picklesburgh.txt",
+    "category": "restaurants",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_pittsburgh_steelers",
+    "title": "Pittsburgh Steelers History & Super Bowls",
+    "url": "data/raw/wiki/wiki_pittsburgh_steelers.txt",
+    "category": "sports",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_pittsburgh_penguins",
+    "title": "Pittsburgh Penguins History & Stanley Cups",
+    "url": "data/raw/wiki/wiki_pittsburgh_penguins.txt",
+    "category": "sports",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_pittsburgh_pirates",
+    "title": "Pittsburgh Pirates History & World Series",
+    "url": "data/raw/wiki/wiki_pittsburgh_pirates.txt",
+    "category": "sports",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_duquesne_dukes",
+    "title": "Duquesne University Athletics (Dukes)",
+    "url": "data/raw/wiki/wiki_duquesne_dukes.txt",
+    "category": "sports",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_duquesne_dukes_football",
+    "title": "Duquesne Dukes Football Program & History",
+    "url": "data/raw/wiki/wiki_duquesne_dukes_football.txt",
+    "category": "sports",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_duquesne_dukes_mens_basketball",
+    "title": "Duquesne Dukes Men's Basketball History",
+    "url": "data/raw/wiki/wiki_duquesne_dukes_mens_basketball.txt",
+    "category": "sports",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_robert_morris_colonials_mens_basketball",
+    "title": "Robert Morris Colonials Men's Basketball",
+    "url": "data/raw/wiki/wiki_robert_morris_colonials_mens_basketball.txt",
+    "category": "sports",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_acrisure_stadium",
+    "title": "Acrisure Stadium (formerly Heinz Field)",
+    "url": "data/raw/wiki/wiki_acrisure_stadium.txt",
+    "category": "sports",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_pnc_park",
+    "title": "PNC Park Ballpark History & Architecture",
+    "url": "data/raw/wiki/wiki_pnc_park.txt",
+    "category": "sports",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wiki_ppg_paints_arena",
+    "title": "PPG Paints Arena Multi-Purpose Arena",
+    "url": "data/raw/wiki/wiki_ppg_paints_arena.txt",
+    "category": "sports",
+    "type": "txt",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "cmoa_online_collection",
+    "title": "Carnegie Museum of Art Online Collection",
+    "url": "https://collection.carnegieart.org/",
+    "category": "culture_museums",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cmoa_visit",
+    "title": "Carnegie Museum of Art Visit & Admission",
+    "url": "https://carnegieart.org/visit/come-visit/",
+    "category": "culture_museums",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "steelers_roster",
+    "title": "Pittsburgh Steelers Roster",
+    "url": "https://www.steelers.com/team/players-roster/",
+    "category": "sports",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "nfl_steelers_schedule",
+    "title": "NFL.com Steelers Schedule",
+    "url": "https://www.steelers.com/schedule/",
+    "category": "sports_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "wiki_2026_steelers_season",
+    "title": "2026 Pittsburgh Steelers Season",
+    "url": "https://en.wikipedia.org/wiki/2026_Pittsburgh_Steelers_season",
+    "category": "sports_events",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "pittsburgh_improv",
+    "title": "Pittsburgh Improv Shows",
+    "url": "https://improv.com/pittsburgh/",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "mr_smalls_calendar",
+    "title": "Mr. Smalls Theatre & Funhouse Calendar",
+    "url": "https://mrsmalls.com/calendar/",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "arcade_comedy_theater",
+    "title": "Arcade Comedy Theater",
+    "url": "https://www.arcadecomedytheater.com/",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "penguins_promotions",
+    "title": "Pittsburgh Penguins Promotions & Theme Nights",
+    "url": "https://www.nhl.com/penguins/tickets/single-game-tickets",
+    "category": "sports_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "wbs_penguins",
+    "title": "Wilkes-Barre/Scranton Penguins (AHL)",
+    "url": "https://www.wbspenguins.com/",
+    "category": "sports",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pirates_city_connect",
+    "title": "Pirates City Connect Uniform",
+    "url": "https://www.mlb.com/pirates/fans/city-connect",
+    "category": "sports",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pirates_ballpark",
+    "title": "PNC Park Info",
+    "url": "https://www.mlb.com/pirates/ballpark",
+    "category": "sports",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "bbref_clemente",
+    "title": "Roberto Clemente - Baseball Reference",
+    "url": "https://www.baseball-reference.com/players/c/clemero01.shtml",
+    "category": "sports",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "sabr_clemente",
+    "title": "Roberto Clemente - SABR Biography",
+    "url": "https://sabr.org/bioproj/person/roberto-clemente/",
+    "category": "sports",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "wiki_roberto_clemente",
+    "title": "Roberto Clemente",
+    "url": "https://en.wikipedia.org/wiki/Roberto_Clemente",
+    "category": "sports",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "wiki_forbes_field",
+    "title": "Forbes Field",
+    "url": "https://en.wikipedia.org/wiki/Forbes_Field",
+    "category": "sports",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "wiki_highmark_stadium",
+    "title": "Highmark Stadium (Pittsburgh)",
+    "url": "https://en.wikipedia.org/wiki/Highmark_Stadium_(Pennsylvania)",
+    "category": "sports",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "pittsburgh_riverhounds",
+    "title": "Pittsburgh Riverhounds SC",
+    "url": "https://www.riverhounds.com/",
+    "category": "sports",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "goduquesne",
+    "title": "Duquesne Athletics",
+    "url": "https://goduquesne.com/",
+    "category": "sports_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "heinz_history_center_about",
+    "title": "Heinz History Center About / History",
+    "url": "https://www.heinzhistorycenter.org/about/",
+    "category": "pittsburgh_history",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "duquesne_incline_history",
+    "title": "Duquesne Incline History",
+    "url": "http://www.duquesneincline.org/",
+    "category": "pittsburgh_history",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "phipps_about",
+    "title": "Phipps Conservatory About / History",
+    "url": "https://www.phipps.conservatory.org/",
+    "category": "culture_museums",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "powdermill_nature_reserve",
+    "title": "Powdermill Nature Reserve (Carnegie Museum of Natural History)",
+    "url": "https://carnegiemnh.org/visit-powdermill/",
+    "category": "culture_museums",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "wiki_powdermill_nature_reserve",
+    "title": "Powdermill Nature Reserve",
+    "url": "https://en.wikipedia.org/wiki/Powdermill_Nature_Reserve",
+    "category": "culture_museums",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "westmoreland_museum",
+    "title": "The Westmoreland Museum of American Art",
+    "url": "https://www.thewestmoreland.org/",
+    "category": "culture_museums",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "wiki_westmoreland_museum",
+    "title": "Westmoreland Museum of American Art",
+    "url": "https://en.wikipedia.org/wiki/Westmoreland_Museum_of_American_Art",
+    "category": "culture_museums",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "hunt_institute",
+    "title": "Hunt Institute for Botanical Documentation",
+    "url": "https://www.huntbotanical.org/",
+    "category": "cmu_history",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "wiki_hunt_institute",
+    "title": "Hunt Institute for Botanical Documentation",
+    "url": "https://en.wikipedia.org/wiki/Hunt_Institute_for_Botanical_Documentation",
+    "category": "cmu_history",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "primanti_bros",
+    "title": "Primanti Bros. Official Site",
+    "url": "https://primantibros.com/",
+    "category": "restaurants",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_vintage_grand_prix",
+    "title": "Pittsburgh Vintage Grand Prix",
+    "url": "https://pvgp.org/",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "quantum_theatre",
+    "title": "Quantum Theatre",
+    "url": "https://www.quantumtheatre.com/",
+    "category": "culture_music",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "wiki_quantum_theatre",
+    "title": "Quantum Theatre",
+    "url": "https://en.wikipedia.org/wiki/Quantum_Theatre",
+    "category": "culture_music",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "pitt_library_events",
+    "title": "University Library System Events (Hillman)",
+    "url": "https://pitt.libcal.com/",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_registrar",
+    "title": "University of Pittsburgh Registrar / Academic Calendar",
+    "url": "https://www.registrar.pitt.edu/",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_music_dept",
+    "title": "Pitt Department of Music (Ensembles & Auditions)",
+    "url": "https://www.music.pitt.edu/",
+    "category": "culture_music",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "wiki_cathedral_of_learning",
+    "title": "Cathedral of Learning",
+    "url": "https://en.wikipedia.org/wiki/Cathedral_of_Learning",
+    "category": "pittsburgh_history",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "wiki_george_westinghouse",
+    "title": "George Westinghouse",
+    "url": "https://en.wikipedia.org/wiki/George_Westinghouse",
+    "category": "pittsburgh_history",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "wiki_boulevard_of_the_allies",
+    "title": "Boulevard of the Allies",
+    "url": "https://en.wikipedia.org/wiki/Boulevard_of_the_Allies",
+    "category": "pittsburgh_history",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "wiki_tallest_buildings_pittsburgh",
+    "title": "List of Tallest Buildings in Pittsburgh",
+    "url": "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Pittsburgh",
+    "category": "pittsburgh_history",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "point_park_about",
+    "title": "Point Park University About",
+    "url": "https://www.pointpark.edu/about/index",
+    "category": "pittsburgh_general",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_budget_landing",
+    "title": "City of Pittsburgh Budget (current and prior years)",
+    "url": "https://www.pittsburghpa.gov/City-Government/Finance-Budget/Budget",
+    "category": "government",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "rmu_athletics",
+    "title": "Robert Morris Colonials Athletics (Men's Basketball)",
+    "url": "https://rmucolonials.com/sports/mens-basketball",
+    "category": "sports",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "hockey_reference_penguins",
+    "title": "Pittsburgh Penguins Franchise Leaders (Hockey-Reference)",
+    "url": "https://www.hockey-reference.com/teams/PIT/leaders_career.html",
+    "category": "sports",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "wiki_list_penguins_players",
+    "title": "List of Pittsburgh Penguins players",
+    "url": "https://en.wikipedia.org/wiki/List_of_Pittsburgh_Penguins_players",
+    "category": "sports",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "chatham_athletics",
+    "title": "Chatham Cougars Athletics",
+    "url": "https://gochathamcougars.com/",
+    "category": "sports_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "chatham_womens_soccer",
+    "title": "Chatham Women's Soccer Schedule",
+    "url": "https://gochathamcougars.com/sports/womens-soccer/schedule",
+    "category": "sports_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "chatham_mens_hockey",
+    "title": "Chatham Men's Ice Hockey Schedule",
+    "url": "https://gochathamcougars.com/sports/mens-ice-hockey/schedule",
+    "category": "sports_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "chatham_mens_basketball",
+    "title": "Chatham Men's Basketball Schedule",
+    "url": "https://gochathamcougars.com/sports/mens-basketball/schedule",
+    "category": "sports_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "wiki_market_square_pittsburgh",
+    "title": "Market Square (Pittsburgh)",
+    "url": "https://en.wikipedia.org/wiki/Market_Square_(Pittsburgh)",
+    "category": "pittsburgh_history",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "wiki_whiskey_rebellion",
+    "title": "Whiskey Rebellion",
+    "url": "https://en.wikipedia.org/wiki/Whiskey_Rebellion",
+    "category": "pittsburgh_history",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "photo_antiquities",
+    "title": "Photo Antiquities Museum",
+    "url": "https://photoantiquities.org/",
+    "category": "culture_museums",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_thunderbirds",
+    "title": "Pittsburgh Thunderbirds (UFA)",
+    "url": "https://watchufa.com/thunderbirds",
+    "category": "sports",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "ufa_thunderbirds",
+    "title": "UFA Pittsburgh Thunderbirds Team Page",
+    "url": "https://watchufa.com/thunderbirds",
+    "category": "sports",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "wiki_downtown_pittsburgh",
+    "title": "Downtown Pittsburgh",
+    "url": "https://en.wikipedia.org/wiki/Downtown_Pittsburgh",
+    "category": "pittsburgh_history",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "pittsburgh_zoo",
+    "title": "Pittsburgh Zoo & Aquarium Tickets & Hours",
+    "url": "https://www.pittsburghzoo.org/",
+    "category": "culture_museums",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "liberty_magic",
+    "title": "Liberty Magic",
+    "url": "https://trustarts.org/pct_home/events/series/liberty-magic",
+    "category": "culture_music",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "clemente_museum",
+    "title": "Clemente Museum",
+    "url": "https://clementemuseum.com/",
+    "category": "culture_museums",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "uss_requin",
+    "title": "USS Requin - Carnegie Science Center",
+    "url": "https://kaminsciencecenter.org/events/uss-requin-in-depth-tour/",
+    "category": "culture_museums",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pirates_coaches",
+    "title": "Pittsburgh Pirates Coaches",
+    "url": "https://www.mlb.com/pirates/roster/coaches",
+    "category": "sports",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pirates_broadcasters",
+    "title": "Pittsburgh Pirates Broadcasters",
+    "url": "https://www.mlb.com/pirates/team/broadcasters",
+    "category": "sports",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_athletics",
+    "title": "Pitt Panthers Athletics",
+    "url": "https://pittsburghpanthers.com/",
+    "category": "sports_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_womens_volleyball",
+    "title": "Pitt Women's Volleyball Schedule",
+    "url": "https://pittsburghpanthers.com/sports/womens-volleyball/schedule",
+    "category": "sports_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "wiki_pitt_panthers_football",
+    "title": "Pittsburgh Panthers football",
+    "url": "https://en.wikipedia.org/wiki/Pittsburgh_Panthers_football",
+    "category": "sports",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "wiki_frick_park",
+    "title": "Frick Park",
+    "url": "https://en.wikipedia.org/wiki/Frick_Park",
+    "category": "pittsburgh_history",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "wiki_frick_environmental_center",
+    "title": "Frick Environmental Center",
+    "url": "https://en.wikipedia.org/wiki/Frick_Park#Frick_Environmental_Center",
+    "category": "pittsburgh_history",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "pittsburgh_parks_conservancy",
+    "title": "Pittsburgh Parks Conservancy - Frick Park",
+    "url": "https://pittsburghparks.org/",
+    "category": "pittsburgh_general",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "wiki_pittsburgh_renaissance",
+    "title": "Pittsburgh Renaissance Historic District",
+    "url": "https://en.wikipedia.org/wiki/Pittsburgh_Renaissance_Historic_District",
+    "category": "pittsburgh_history",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "wiki_city_county_building",
+    "title": "Pittsburgh City-County Building",
+    "url": "https://en.wikipedia.org/wiki/Pittsburgh_City-County_Building",
+    "category": "pittsburgh_history",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "pittsburgh_filmmakers",
+    "title": "Pittsburgh Filmmakers / Three Rivers Film Festival",
+    "url": "https://filmpittsburgh.org/",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "wiki_main_line_public_works",
+    "title": "Main Line of Public Works (Pennsylvania Canal & Portage Railroad)",
+    "url": "https://en.wikipedia.org/wiki/Main_Line_of_Public_Works",
+    "category": "pittsburgh_history",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "straight_no_chaser_tour",
+    "title": "Straight No Chaser Tour Dates",
+    "url": "https://sncmusic.com/tour",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "wiki_great_fire_pittsburgh",
+    "title": "Great Fire of Pittsburgh",
+    "url": "https://en.wikipedia.org/wiki/Great_Fire_of_Pittsburgh",
+    "category": "pittsburgh_history",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "stage_ae",
+    "title": "Stage AE Events",
+    "url": "https://promowestlive.com/pittsburgh/stage-ae",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "wiki_greg_brown_pirates",
+    "title": "Greg Brown (broadcaster)",
+    "url": "https://en.wikipedia.org/wiki/Greg_Brown_(sportscaster)",
+    "category": "sports",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "wiki_roberto_clemente_bridge",
+    "title": "Roberto Clemente Bridge",
+    "url": "https://en.wikipedia.org/wiki/Roberto_Clemente_Bridge",
+    "category": "pittsburgh_history",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "wiki_fruit_auction_building",
+    "title": "Pennsylvania Railroad Fruit Auction & Sales Building",
+    "url": "https://en.wikipedia.org/wiki/Pittsburgh_Produce_Terminal",
+    "category": "pittsburgh_history",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "wiki_strip_district",
+    "title": "Strip District",
+    "url": "https://en.wikipedia.org/wiki/Strip_District",
+    "category": "pittsburgh_history",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "ppg_paints_arena_site",
+    "title": "PPG Paints Arena",
+    "url": "https://www.ppgpaintsarena.com/",
+    "category": "sports",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_clo",
+    "title": "Pittsburgh CLO (Greer Cabaret Theater)",
+    "url": "https://www.pittsburghclo.org/",
+    "category": "culture_music",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cmu_school_of_music",
+    "title": "CMU School of Music (Concerts & Ensembles)",
+    "url": "https://www.cmu.edu/cfa/music/",
+    "category": "cmu_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "bach_choir_pittsburgh",
+    "title": "Bach Choir of Pittsburgh",
+    "url": "https://www.bachchoirpittsburgh.org/",
+    "category": "culture_music",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "wiki_terrible_towel",
+    "title": "Terrible Towel",
+    "url": "https://en.wikipedia.org/wiki/Terrible_Towel",
+    "category": "sports",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "millvale_music_festival",
+    "title": "Millvale Music Festival",
+    "url": "https://www.millvalemusic.org/",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "frick_about_staff",
+    "title": "The Frick Pittsburgh Staff & About",
+    "url": "https://www.thefrickpittsburgh.org/mission",
+    "category": "culture_museums",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "trustarts_about",
+    "title": "Pittsburgh Cultural Trust About, Board & Careers",
+    "url": "https://trustarts.org/about",
+    "category": "culture_music",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_steelers_hall_of_honor",
+    "title": "Steelers Hall of Honor Museum",
+    "url": "https://www.steelers.com/history/hall-of-honor/",
+    "category": "sports",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "nhl_penguins_theme_nights_2026_27",
+    "title": "Penguins 2026-27 Theme Nights and Special Ticket Packages",
+    "url": "https://www.nhl.com/penguins/news/penguins-announce-2026-27-theme-nights-and-special-ticket-packages",
+    "category": "sports_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "carnegie_museums_history",
+    "title": "Carnegie Museums Our History",
+    "url": "https://carnegiemuseums.org/about-us/our-history/",
+    "category": "culture_museums",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "positively_pittsburgh_duquesne_incline",
+    "title": "The Rise and Fall of the Duquesne Incline",
+    "url": "https://positivelypittsburgh.com/the-rise-and-fall-of-the-duquesne-incline/",
+    "category": "pittsburgh_history",
+    "type": "html",
+    "source_authority": "publisher"
+  },
+  {
+    "id": "pitt_calendar_page_1",
+    "title": "Pitt Calendar - Page 1",
+    "url": "https://calendar.pitt.edu/calendar",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_2",
+    "title": "Pitt Calendar - Page 2",
+    "url": "https://calendar.pitt.edu/calendar/2",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_3",
+    "title": "Pitt Calendar - Page 3",
+    "url": "https://calendar.pitt.edu/calendar/3",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_4",
+    "title": "Pitt Calendar - Page 4",
+    "url": "https://calendar.pitt.edu/calendar/4",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_5",
+    "title": "Pitt Calendar - Page 5",
+    "url": "https://calendar.pitt.edu/calendar/5",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_6",
+    "title": "Pitt Calendar - Page 6",
+    "url": "https://calendar.pitt.edu/calendar/6",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_7",
+    "title": "Pitt Calendar - Page 7",
+    "url": "https://calendar.pitt.edu/calendar/7",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_8",
+    "title": "Pitt Calendar - Page 8",
+    "url": "https://calendar.pitt.edu/calendar/8",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_9",
+    "title": "Pitt Calendar - Page 9",
+    "url": "https://calendar.pitt.edu/calendar/9",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_10",
+    "title": "Pitt Calendar - Page 10",
+    "url": "https://calendar.pitt.edu/calendar/10",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_11",
+    "title": "Pitt Calendar - Page 11",
+    "url": "https://calendar.pitt.edu/calendar/11",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_12",
+    "title": "Pitt Calendar - Page 12",
+    "url": "https://calendar.pitt.edu/calendar/12",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_13",
+    "title": "Pitt Calendar - Page 13",
+    "url": "https://calendar.pitt.edu/calendar/13",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_14",
+    "title": "Pitt Calendar - Page 14",
+    "url": "https://calendar.pitt.edu/calendar/14",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_15",
+    "title": "Pitt Calendar - Page 15",
+    "url": "https://calendar.pitt.edu/calendar/15",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_16",
+    "title": "Pitt Calendar - Page 16",
+    "url": "https://calendar.pitt.edu/calendar/16",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_17",
+    "title": "Pitt Calendar - Page 17",
+    "url": "https://calendar.pitt.edu/calendar/17",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_18",
+    "title": "Pitt Calendar - Page 18",
+    "url": "https://calendar.pitt.edu/calendar/18",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_19",
+    "title": "Pitt Calendar - Page 19",
+    "url": "https://calendar.pitt.edu/calendar/19",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_20",
+    "title": "Pitt Calendar - Page 20",
+    "url": "https://calendar.pitt.edu/calendar/20",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_21",
+    "title": "Pitt Calendar - Page 21",
+    "url": "https://calendar.pitt.edu/calendar/21",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_22",
+    "title": "Pitt Calendar - Page 22",
+    "url": "https://calendar.pitt.edu/calendar/22",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_23",
+    "title": "Pitt Calendar - Page 23",
+    "url": "https://calendar.pitt.edu/calendar/23",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_24",
+    "title": "Pitt Calendar - Page 24",
+    "url": "https://calendar.pitt.edu/calendar/24",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_25",
+    "title": "Pitt Calendar - Page 25",
+    "url": "https://calendar.pitt.edu/calendar/25",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_26",
+    "title": "Pitt Calendar - Page 26",
+    "url": "https://calendar.pitt.edu/calendar/26",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_27",
+    "title": "Pitt Calendar - Page 27",
+    "url": "https://calendar.pitt.edu/calendar/27",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_28",
+    "title": "Pitt Calendar - Page 28",
+    "url": "https://calendar.pitt.edu/calendar/28",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_29",
+    "title": "Pitt Calendar - Page 29",
+    "url": "https://calendar.pitt.edu/calendar/29",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_30",
+    "title": "Pitt Calendar - Page 30",
+    "url": "https://calendar.pitt.edu/calendar/30",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_31",
+    "title": "Pitt Calendar - Page 31",
+    "url": "https://calendar.pitt.edu/calendar/31",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_32",
+    "title": "Pitt Calendar - Page 32",
+    "url": "https://calendar.pitt.edu/calendar/32",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_33",
+    "title": "Pitt Calendar - Page 33",
+    "url": "https://calendar.pitt.edu/calendar/33",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_34",
+    "title": "Pitt Calendar - Page 34",
+    "url": "https://calendar.pitt.edu/calendar/34",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_35",
+    "title": "Pitt Calendar - Page 35",
+    "url": "https://calendar.pitt.edu/calendar/35",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_36",
+    "title": "Pitt Calendar - Page 36",
+    "url": "https://calendar.pitt.edu/calendar/36",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_37",
+    "title": "Pitt Calendar - Page 37",
+    "url": "https://calendar.pitt.edu/calendar/37",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_38",
+    "title": "Pitt Calendar - Page 38",
+    "url": "https://calendar.pitt.edu/calendar/38",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_39",
+    "title": "Pitt Calendar - Page 39",
+    "url": "https://calendar.pitt.edu/calendar/39",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_40",
+    "title": "Pitt Calendar - Page 40",
+    "url": "https://calendar.pitt.edu/calendar/40",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_41",
+    "title": "Pitt Calendar - Page 41",
+    "url": "https://calendar.pitt.edu/calendar/41",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_42",
+    "title": "Pitt Calendar - Page 42",
+    "url": "https://calendar.pitt.edu/calendar/42",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_43",
+    "title": "Pitt Calendar - Page 43",
+    "url": "https://calendar.pitt.edu/calendar/43",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_44",
+    "title": "Pitt Calendar - Page 44",
+    "url": "https://calendar.pitt.edu/calendar/44",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_45",
+    "title": "Pitt Calendar - Page 45",
+    "url": "https://calendar.pitt.edu/calendar/45",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_46",
+    "title": "Pitt Calendar - Page 46",
+    "url": "https://calendar.pitt.edu/calendar/46",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_47",
+    "title": "Pitt Calendar - Page 47",
+    "url": "https://calendar.pitt.edu/calendar/47",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_48",
+    "title": "Pitt Calendar - Page 48",
+    "url": "https://calendar.pitt.edu/calendar/48",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_49",
+    "title": "Pitt Calendar - Page 49",
+    "url": "https://calendar.pitt.edu/calendar/49",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_50",
+    "title": "Pitt Calendar - Page 50",
+    "url": "https://calendar.pitt.edu/calendar/50",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_51",
+    "title": "Pitt Calendar - Page 51",
+    "url": "https://calendar.pitt.edu/calendar/51",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_52",
+    "title": "Pitt Calendar - Page 52",
+    "url": "https://calendar.pitt.edu/calendar/52",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_53",
+    "title": "Pitt Calendar - Page 53",
+    "url": "https://calendar.pitt.edu/calendar/53",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_calendar_page_54",
+    "title": "Pitt Calendar - Page 54",
+    "url": "https://calendar.pitt.edu/calendar/54",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "arcane_city_mr_smalls",
+    "title": "Mr. Smalls Theatre (Arcane City)",
+    "url": "https://arcane.city/entities/mr-smalls",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "duquesne_hockey_schedule",
+    "title": "Duquesne Hockey Upcoming Schedule",
+    "url": "https://www.duquesnehockey.com/schedule/upcoming",
+    "category": "sports_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "next_pittsburgh_news",
+    "title": "NEXTpittsburgh News",
+    "url": "https://nextpittsburgh.com/news_/",
+    "category": "pittsburgh_news",
+    "type": "html",
+    "source_authority": "publisher"
+  },
+  {
+    "id": "chatham_womens_soccer_2026",
+    "title": "Chatham Women's Soccer Schedule 2026",
+    "url": "https://gochathamcougars.com/sports/womens-soccer/schedule/2026",
+    "category": "sports_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_zoo_plan_your_visit",
+    "title": "Pittsburgh Zoo & Aquarium - Plan Your Visit",
+    "url": "https://www.pittsburghzoo.org/plan-your-visit/",
+    "category": "culture_museums",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pvgp_spectator_viewing_areas",
+    "title": "Pittsburgh Vintage Grand Prix - Spectator Viewing Areas",
+    "url": "https://pvgp.org/spectator-viewing-areas/",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "trustarts_employment",
+    "title": "Pittsburgh Cultural Trust Employment",
+    "url": "https://trustarts.org/pct_home/about/employment",
+    "category": "culture_music",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "chatham_mens_hockey_2025_26",
+    "title": "Chatham Men's Ice Hockey Schedule 2025-26",
+    "url": "https://gochathamcougars.com/sports/mens-ice-hockey/schedule/2025-2026",
+    "category": "sports_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "ticketmaster_penguins",
+    "title": "Ticketmaster - Pittsburgh Penguins Tickets",
+    "url": "https://www.ticketmaster.com/pittsburgh-penguins-tickets/artist/806005",
+    "category": "sports_events",
+    "type": "html",
+    "source_authority": "reseller"
+  },
+  {
+    "id": "tickets_center_pittsburgh_improv",
+    "title": "Tickets Center - Pittsburgh Improv",
+    "url": "https://tickets-center.com/pittsburgh-improv",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "reseller"
+  },
+  {
+    "id": "chatham_mens_basketball_2026_27",
+    "title": "Chatham Men's Basketball Schedule 2026-27",
+    "url": "https://gochathamcougars.com/sports/mens-basketball/schedule/2026-27",
+    "category": "sports_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "tickets_center_penguins_schedule",
+    "title": "Tickets Center - Pittsburgh Penguins Schedule",
+    "url": "https://tickets-center.com/pittsburgh-penguins-schedule",
+    "category": "sports_events",
+    "type": "html",
+    "source_authority": "reseller"
+  },
+  {
+    "id": "trustarts_board_of_trustees",
+    "title": "Pittsburgh Cultural Trust Board of Trustees",
+    "url": "https://trustarts.org/pct_home/about/organization/board/pittsburgh-cultural-trust-board-of-trustees",
+    "category": "culture_music",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "trustarts_byham_theater",
+    "title": "Byham Theater (Cultural Trust)",
+    "url": "https://trustarts.org/pct_home/visit/facilities/byham",
+    "category": "culture_music",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pvgp_schenley_park_race_circuit",
+    "title": "Schenley Park Race Circuit (PVGP)",
+    "url": "https://pvgp.org/schenley-park-race-circuit/",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "visit_pittsburgh_ppg_penguins_guide",
+    "title": "Visit Pittsburgh - PPG Paints Arena Penguins Guide",
+    "url": "https://www.visitpittsburgh.com/blog/ppg-paints-arena-penguins-guide/",
+    "category": "sports",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "strip_district_terminal_history",
+    "title": "Strip District Terminal - History",
+    "url": "https://www.stripdistrictterminal.com/about/history",
+    "category": "pittsburgh_history",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cmoa_collection",
+    "title": "Carnegie Museum of Art Collection",
+    "url": "data/raw/txt/cmoa_formatted.txt",
+    "type": "txt",
+    "category": "museum",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_brittanica",
+    "title": "Encyclopedia Britannica - Pittsburgh",
+    "url": "data/raw/txt/britannica_pittsburgh.txt",
+    "type": "txt",
+    "category": "pittsburgh",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "2025_operating_budget",
+    "title": "Pittsburgh 2025 Operating budget",
+    "url": "data/raw/pdf/2025-operating-budget.pdf",
+    "type": "pdf",
+    "category": "2025_budget",
+    "source_authority": "primary"
+  },
+  {
+    "id": "amusement_tax",
+    "title": "Amusement tax regulations",
+    "url": "data/raw/pdf/9622_amusement_tax_regulations.pdf",
+    "type": "pdf",
+    "category": "tax",
+    "source_authority": "primary"
+  },
+  {
+    "id": "isp_tax",
+    "title": "ISP tax regulations",
+    "url": "data/raw/pdf/9623_isp_tax_regulations.pdf",
+    "type": "pdf",
+    "category": "tax",
+    "source_authority": "primary"
+  },
+  {
+    "id": "ls_tax",
+    "title": "Local Serve tax regulations",
+    "url": "data/raw/pdf/9624_local_services_tax_regulations.pdf",
+    "type": "pdf",
+    "category": "tax",
+    "source_authority": "primary"
+  },
+  {
+    "id": "parking_tax",
+    "title": "Parking tax regulations",
+    "url": "data/raw/pdf/9625_parking_tax_regulations.pdf",
+    "type": "pdf",
+    "category": "tax",
+    "source_authority": "primary"
+  },
+  {
+    "id": "payroll_tax",
+    "title": "Payrol tax regulations",
+    "url": "data/raw/pdf/9626_payroll_tax_regulations.pdf",
+    "type": "pdf",
+    "category": "tax",
+    "source_authority": "primary"
+  },
+  {
+    "id": "cmu_philharmonic",
+    "title": "CMU Philhamronic",
+    "url": "data/raw/pdf/cmuphilharmonic2026-27concertseason.pdf",
+    "type": "pdf",
+    "category": "cmu_music",
+    "source_authority": "primary"
+  },
+  {
+    "id": "pittsburgh_city",
+    "title": "City of Pittsburgh",
+    "url": "data/raw/txt/city_of_pittsburgh.txt",
+    "type": "txt",
+    "category": "pittsburgh",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "pitt_txt",
+    "title": "City of Pittsburgh Tax Regulations",
+    "url": "data/raw/txt/pittsburgh_tax_regulations.txt",
+    "type": "txt",
+    "category": "tax",
+    "source_authority": "official"
+  },
+  {
+    "id": "thunderbird_music_hall",
+    "title": "Thunderbird Music Hall",
+    "url": "https://www.thunderbirdmusichall.com/",
+    "category": "culture_music_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cmoa_emuseum_collection",
+    "title": "Carnegie Museum of Art Online Collection (eMuseum)",
+    "url": "https://collection.carnegiemuseums.org/",
+    "category": "culture_museums",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "periphery_roxian_ticketsmarter",
+    "title": "Periphery Pittsburgh 10/29/2026 Tickets - Roxian Theatre",
+    "url": "https://www.ticketsmarter.com/e/periphery-tickets-pittsburgh-10-29-2026-roxian-theatre/3391050",
+    "category": "culture_music_events",
+    "type": "html",
+    "source_authority": "reseller"
+  },
+  {
+    "id": "periphery_tour_live_metal",
+    "title": "Periphery sets fall 2026 North American tour",
+    "url": "https://live-metal.com/2026/05/26/periphery-sets-fall-2026-north-american-tour-with-ne-obliviscaris-greyhaven-and-ando-san/",
+    "category": "culture_music_events",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "pittsburgh_city_taxes",
+    "title": "City of Pittsburgh Taxes",
+    "url": "https://www.pittsburghpa.gov/City-Government/Finances/Taxes",
+    "category": "tax",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pitt_library_nesbitt",
+    "title": "University Library System, University of Pittsburgh",
+    "url": "https://www.library.pitt.edu/",
+    "category": "culture_museums",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "heinz_history_center_instagram",
+    "title": "Heinz History Center Instagram",
+    "url": "https://www.instagram.com/heinzhistorycenter/",
+    "category": "culture_museums",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "rmu_colonials_athletics",
+    "title": "Robert Morris University Athletics",
+    "url": "https://www.rmucolonials.com/",
+    "category": "sports_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "heinz_history_center_research",
+    "title": "Heinz History Center - Research / Detre Library & Archives",
+    "url": "https://www.heinzhistorycenter.org/research/",
+    "category": "culture_museums",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "mr_smalls_theatre",
+    "title": "Mr. Smalls Theatre",
+    "url": "https://www.mrsmalls.com/",
+    "category": "culture_music_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "rmu_mens_soccer",
+    "title": "Robert Morris Men's Soccer",
+    "url": "https://www.rmucolonials.com/sports/mens-soccer",
+    "category": "sports",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "jordan_tax_service",
+    "title": "Jordan Tax Service",
+    "url": "https://www.jordantax.com/",
+    "category": "tax",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "demographics_of_pittsburgh_wikipedia",
+    "title": "Demographics of Pittsburgh",
+    "url": "https://en.wikipedia.org/wiki/Demographics_of_Pittsburgh",
+    "category": "pittsburgh_general",
+    "type": "html",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "wj_presidents_athletics",
+    "title": "Washington & Jefferson College Athletics",
+    "url": "https://www.wjpresidents.com/",
+    "category": "sports_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_maulers_1984_wikipedia",
+    "title": "Pittsburgh Maulers (1984)",
+    "url": "https://en.wikipedia.org/wiki/Pittsburgh_Maulers_(1984)",
+    "category": "sports",
+    "type": "html",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "kelly_strayhorn_theater",
+    "title": "Kelly-Strayhorn Theater",
+    "url": "https://kelly-strayhorn.org/",
+    "category": "culture_music_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "cmu_cfa_events",
+    "title": "CMU College of Fine Arts Events",
+    "url": "https://www.cmu.edu/cfa/events/",
+    "category": "cmu_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "ross_township",
+    "title": "Ross Township",
+    "url": "https://www.ross.pa.us/",
+    "category": "government",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "anthrocon_wikipedia",
+    "title": "Anthrocon",
+    "url": "https://en.wikipedia.org/wiki/Anthrocon",
+    "category": "pittsburgh_history",
+    "type": "html",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "kamin_science_center_cmp",
+    "title": "Kamin Science Center (Carnegie Museums)",
+    "url": "https://carnegiemuseums.org/our-museums/kamin-science-center/",
+    "category": "culture_museums",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "kamin_hours_closures",
+    "title": "Kamin Science Center Hours and Closures",
+    "url": "https://kaminsciencecenter.org/visit/hours-and-closures/",
+    "category": "culture_museums",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_glass_center_about",
+    "title": "Pittsburgh Glass Center - About",
+    "url": "https://pittsburghglasscenter.org/about/",
+    "category": "culture_museums",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_city_budget",
+    "title": "City of Pittsburgh Budget",
+    "url": "https://www.pittsburghpa.gov/City-Government/Finances/Budget",
+    "category": "government",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "little_lake_theatre",
+    "title": "Little Lake Theatre",
+    "url": "https://www.littlelaketheatre.org/",
+    "category": "culture_music_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "pittsburgh_zoo_about",
+    "title": "Pittsburgh Zoo & Aquarium - About",
+    "url": "https://www.pittsburghzoo.org/about/",
+    "category": "culture_museums",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "washington_wild_things_wikipedia",
+    "title": "Washington Wild Things",
+    "url": "https://en.wikipedia.org/wiki/Washington_Wild_Things",
+    "category": "sports",
+    "type": "html",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "pirate_parrot_wikipedia",
+    "title": "Pirate Parrot",
+    "url": "https://en.wikipedia.org/wiki/Pirate_Parrot",
+    "category": "sports",
+    "type": "html",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "pirates_mascots_mlb",
+    "title": "Pittsburgh Pirates Mascots",
+    "url": "https://www.mlb.com/pirates/fans/mascots",
+    "category": "sports",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "carnegie_museums_about",
+    "title": "Carnegie Museums of Pittsburgh - About / Leadership",
+    "url": "https://carnegiemuseums.org/about/",
+    "category": "culture_museums",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "meadowcroft",
+    "title": "Meadowcroft Rockshelter and Historic Village",
+    "url": "https://www.meadowcroft.org/",
+    "category": "culture_museums",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "heinz_hall_wikipedia",
+    "title": "Heinz Hall",
+    "url": "https://en.wikipedia.org/wiki/Heinz_Hall",
+    "category": "culture_music",
+    "type": "html",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "idlewild_wikipedia",
+    "title": "Idlewild and Soak Zone",
+    "url": "https://en.wikipedia.org/wiki/Idlewild_and_Soak_Zone",
+    "category": "pittsburgh_history",
+    "type": "html",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "monongahela_river_wikipedia",
+    "title": "Monongahela River",
+    "url": "https://en.wikipedia.org/wiki/Monongahela_River",
+    "category": "pittsburgh_general",
+    "type": "html",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "guidestar",
+    "title": "GuideStar (Pittsburgh Opera profile)",
+    "url": "https://www.guidestar.org/",
+    "category": "culture_music",
+    "type": "html",
+    "source_authority": "secondary"
+  },
+  {
+    "id": "cmoa_wikipedia",
+    "title": "Carnegie Museum of Art",
+    "url": "https://en.wikipedia.org/wiki/Carnegie_Museum_of_Art",
+    "category": "culture_museums",
+    "type": "html",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "cmu_buggy_wikipedia",
+    "title": "Buggy (Carnegie Mellon University)",
+    "url": "https://en.wikipedia.org/wiki/Buggy_(Carnegie_Mellon_University)",
+    "category": "cmu_tradition",
+    "type": "html",
+    "source_authority": "encyclopedic_wikipedia"
+  },
+  {
+    "id": "point_park_academic_calendar",
+    "title": "Point Park University Academic Calendar",
+    "url": "https://www.pointpark.edu/academics/academic-calendar",
+    "category": "pittsburgh_events",
+    "type": "html",
+    "source_authority": "official"
+  },
+  {
+    "id": "randyland_wikipedia",
+    "title": "Randyland",
+    "url": "https://en.wikipedia.org/wiki/Randyland",
+    "category": "neighborhoods",
+    "type": "html",
+    "source_authority": "encyclopedic_wikipedia"
+  }
+]

@@ -1,0 +1,1520 @@
+<!DOCTYPE html>
+<!--[if IE 6]>
+<html id="ie6" lang="en-US">
+<![endif]-->
+<!--[if IE 7]>
+<html id="ie7" lang="en-US">
+<![endif]-->
+<!--[if IE 8]>
+<html id="ie8" lang="en-US">
+<![endif]-->
+<!--[if !(IE 6) | !(IE 7) | !(IE 8)  ]><!-->
+<html lang="en-US">
+<!--<![endif]-->
+<head>
+
+	
+
+	<meta charset="UTF-8" />
+<script>
+var gform;gform||(document.addEventListener("gform_main_scripts_loaded",function(){gform.scriptsLoaded=!0}),document.addEventListener("gform/theme/scripts_loaded",function(){gform.themeScriptsLoaded=!0}),window.addEventListener("DOMContentLoaded",function(){gform.domLoaded=!0}),gform={domLoaded:!1,scriptsLoaded:!1,themeScriptsLoaded:!1,isFormEditor:()=>"function"==typeof InitializeEditor,callIfLoaded:function(o){return!(!gform.domLoaded||!gform.scriptsLoaded||!gform.themeScriptsLoaded&&!gform.isFormEditor()||(gform.isFormEditor()&&console.warn("The use of gform.initializeOnLoaded() is deprecated in the form editor context and will be removed in Gravity Forms 3.1."),o(),0))},initializeOnLoaded:function(o){gform.callIfLoaded(o)||(document.addEventListener("gform_main_scripts_loaded",()=>{gform.scriptsLoaded=!0,gform.callIfLoaded(o)}),document.addEventListener("gform/theme/scripts_loaded",()=>{gform.themeScriptsLoaded=!0,gform.callIfLoaded(o)}),window.addEventListener("DOMContentLoaded",()=>{gform.domLoaded=!0,gform.callIfLoaded(o)}))},hooks:{action:{},filter:{}},addAction:function(o,r,e,t){gform.addHook("action",o,r,e,t)},addFilter:function(o,r,e,t){gform.addHook("filter",o,r,e,t)},doAction:function(o){gform.doHook("action",o,arguments)},applyFilters:function(o){return gform.doHook("filter",o,arguments)},removeAction:function(o,r){gform.removeHook("action",o,r)},removeFilter:function(o,r,e){gform.removeHook("filter",o,r,e)},addHook:function(o,r,e,t,n){null==gform.hooks[o][r]&&(gform.hooks[o][r]=[]);var d=gform.hooks[o][r];null==n&&(n=r+"_"+d.length),gform.hooks[o][r].push({tag:n,callable:e,priority:t=null==t?10:t})},doHook:function(r,o,e){var t;if(e=Array.prototype.slice.call(e,1),null!=gform.hooks[r][o]&&((o=gform.hooks[r][o]).sort(function(o,r){return o.priority-r.priority}),o.forEach(function(o){"function"!=typeof(t=o.callable)&&(t=window[t]),"action"==r?t.apply(null,e):e[0]=t.apply(null,e)})),"filter"==r)return e[0]},removeHook:function(o,r,t,n){var e;null!=gform.hooks[o][r]&&(e=(e=gform.hooks[o][r]).filter(function(o,r,e){return!!(null!=n&&n!=o.tag||null!=t&&t!=o.priority)}),gform.hooks[o][r]=e)}});
+</script>
+
+			
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<link rel="pingback" href="https://clementemuseum.com/xmlrpc.php" />
+
+		<!--[if lt IE 9]>
+	<script src="https://clementemuseum.com/wp-content/themes/Divi/js/html5.js" type="text/javascript"></script>
+	<![endif]-->
+
+	<script type="text/javascript">
+		document.documentElement.className = 'js';
+	</script>
+
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /><style id="et-builder-googlefonts-cached-inline">/* Original: https://fonts.googleapis.com/css?family=Montserrat:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic&#038;subset=latin,latin-ext&#038;display=swap *//* User Agent: Mozilla/5.0 (Unknown; Linux x86_64) AppleWebKit/538.1 (KHTML, like Gecko) Safari/538.1 Daum/4.1 */@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 100;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq6R8WXZ0ow.ttf) format('truetype');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 200;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jqyR9WXZ0ow.ttf) format('truetype');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 300;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq_p9WXZ0ow.ttf) format('truetype');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 400;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq6R9WXZ0ow.ttf) format('truetype');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 500;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq5Z9WXZ0ow.ttf) format('truetype');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 600;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq3p6WXZ0ow.ttf) format('truetype');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 700;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq0N6WXZ0ow.ttf) format('truetype');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 800;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jqyR6WXZ0ow.ttf) format('truetype');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 900;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jqw16WXZ0ow.ttf) format('truetype');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 100;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Xw3aX8.ttf) format('truetype');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 200;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr6Hw3aX8.ttf) format('truetype');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 300;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCs16Hw3aX8.ttf) format('truetype');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 400;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Hw3aX8.ttf) format('truetype');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 500;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtZ6Hw3aX8.ttf) format('truetype');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 600;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCu173w3aX8.ttf) format('truetype');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 700;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCuM73w3aX8.ttf) format('truetype');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 800;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr73w3aX8.ttf) format('truetype');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 900;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvC73w3aX8.ttf) format('truetype');}/* User Agent: Mozilla/5.0 (Windows NT 6.1; WOW64; rv:27.0) Gecko/20100101 Firefox/27.0 */@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 100;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq6R8WXZ0oA.woff) format('woff');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 200;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jqyR9WXZ0oA.woff) format('woff');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 300;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq_p9WXZ0oA.woff) format('woff');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 400;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq6R9WXZ0oA.woff) format('woff');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 500;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq5Z9WXZ0oA.woff) format('woff');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 600;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq3p6WXZ0oA.woff) format('woff');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 700;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq0N6WXZ0oA.woff) format('woff');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 800;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jqyR6WXZ0oA.woff) format('woff');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 900;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jqw16WXZ0oA.woff) format('woff');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 100;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Xw3aXw.woff) format('woff');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 200;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr6Hw3aXw.woff) format('woff');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 300;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCs16Hw3aXw.woff) format('woff');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 400;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Hw3aXw.woff) format('woff');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 500;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtZ6Hw3aXw.woff) format('woff');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 600;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCu173w3aXw.woff) format('woff');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 700;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCuM73w3aXw.woff) format('woff');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 800;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr73w3aXw.woff) format('woff');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 900;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvC73w3aXw.woff) format('woff');}/* User Agent: Mozilla/5.0 (Windows NT 6.3; rv:39.0) Gecko/20100101 Firefox/39.0 */@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 100;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq6R8WXZ0pg.woff2) format('woff2');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 200;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jqyR9WXZ0pg.woff2) format('woff2');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 300;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq_p9WXZ0pg.woff2) format('woff2');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 400;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq6R9WXZ0pg.woff2) format('woff2');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 500;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq5Z9WXZ0pg.woff2) format('woff2');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 600;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq3p6WXZ0pg.woff2) format('woff2');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 700;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq0N6WXZ0pg.woff2) format('woff2');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 800;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jqyR6WXZ0pg.woff2) format('woff2');}@font-face {font-family: 'Montserrat';font-style: italic;font-weight: 900;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jqw16WXZ0pg.woff2) format('woff2');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 100;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Xw3aXo.woff2) format('woff2');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 200;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr6Hw3aXo.woff2) format('woff2');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 300;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCs16Hw3aXo.woff2) format('woff2');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 400;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Hw3aXo.woff2) format('woff2');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 500;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtZ6Hw3aXo.woff2) format('woff2');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 600;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCu173w3aXo.woff2) format('woff2');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 700;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCuM73w3aXo.woff2) format('woff2');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 800;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr73w3aXo.woff2) format('woff2');}@font-face {font-family: 'Montserrat';font-style: normal;font-weight: 900;font-display: swap;src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvC73w3aXo.woff2) format('woff2');}</style><meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+<script>window._wca = window._wca || [];</script>
+<script type="text/javascript">
+			let jqueryParams=[],jQuery=function(r){return jqueryParams=[...jqueryParams,r],jQuery},$=function(r){return jqueryParams=[...jqueryParams,r],$};window.jQuery=jQuery,window.$=jQuery;let customHeadScripts=!1;jQuery.fn=jQuery.prototype={},$.fn=jQuery.prototype={},jQuery.noConflict=function(r){if(window.jQuery)return jQuery=window.jQuery,$=window.jQuery,customHeadScripts=!0,jQuery.noConflict},jQuery.ready=function(r){jqueryParams=[...jqueryParams,r]},$.ready=function(r){jqueryParams=[...jqueryParams,r]},jQuery.load=function(r){jqueryParams=[...jqueryParams,r]},$.load=function(r){jqueryParams=[...jqueryParams,r]},jQuery.fn.ready=function(r){jqueryParams=[...jqueryParams,r]},$.fn.ready=function(r){jqueryParams=[...jqueryParams,r]};</script>
+	<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<title>Clemente Museum - Pittsburgh, PA - Roberto Clemente</title>
+	<meta name="description" content="The Clemente Museum features the world’s largest exhibited collection of Roberto Clemente baseball artifacts, works of art, photographs and memorabilia of his teammates, his personal life, and his humanitarian causes." />
+	<link rel="canonical" href="https://clementemuseum.com/" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="Clemente Museum - Pittsburgh, PA - Roberto Clemente" />
+	<meta property="og:description" content="The Clemente Museum features the world’s largest exhibited collection of Roberto Clemente baseball artifacts, works of art, photographs and memorabilia of his teammates, his personal life, and his humanitarian causes." />
+	<meta property="og:url" content="https://clementemuseum.com/" />
+	<meta property="og:site_name" content="Clemente Museum" />
+	<meta property="article:publisher" content="https://www.facebook.com/The-Roberto-Clemente-Museum-47106323819/" />
+	<meta property="article:modified_time" content="2026-10-06T19:24:31+00:00" />
+	<meta property="og:image" content="https://clementemuseum.com/wp-content/uploads/2019/07/Clemente-SocialShare.jpg" />
+	<meta property="og:image:width" content="1920" />
+	<meta property="og:image:height" content="1008" />
+	<meta property="og:image:type" content="image/jpeg" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:site" content="@ClementeMuseum" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"WebPage","@id":"https:\/\/clementemuseum.com\/","url":"https:\/\/clementemuseum.com\/","name":"Clemente Museum - Pittsburgh, PA - Roberto Clemente","isPartOf":{"@id":"https:\/\/clementemuseum.com\/#website"},"about":{"@id":"https:\/\/clementemuseum.com\/#organization"},"primaryImageOfPage":{"@id":"https:\/\/clementemuseum.com\/#primaryimage"},"image":{"@id":"https:\/\/clementemuseum.com\/#primaryimage"},"thumbnailUrl":"https:\/\/i0.wp.com\/clementemuseum.com\/wp-content\/uploads\/2019\/07\/Clemente-SocialShare.jpg?fit=1920%2C1008&ssl=1","datePublished":"2019-04-11T12:55:43+00:00","dateModified":"2026-10-06T19:24:31+00:00","description":"The Clemente Museum features the world’s largest exhibited collection of Roberto Clemente baseball artifacts, works of art, photographs and memorabilia of his teammates, his personal life, and his humanitarian causes.","breadcrumb":{"@id":"https:\/\/clementemuseum.com\/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https:\/\/clementemuseum.com\/"]}]},{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/clementemuseum.com\/#primaryimage","url":"https:\/\/i0.wp.com\/clementemuseum.com\/wp-content\/uploads\/2019\/07\/Clemente-SocialShare.jpg?fit=1920%2C1008&ssl=1","contentUrl":"https:\/\/i0.wp.com\/clementemuseum.com\/wp-content\/uploads\/2019\/07\/Clemente-SocialShare.jpg?fit=1920%2C1008&ssl=1","width":1920,"height":1008,"caption":"The Clemente Museum features the world’s largest exhibited collection of Roberto Clemente baseball artifacts, works of art, photographs and memorabilia of his teammates, his personal life, and his humanitarian causes."},{"@type":"BreadcrumbList","@id":"https:\/\/clementemuseum.com\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home"}]},{"@type":"WebSite","@id":"https:\/\/clementemuseum.com\/#website","url":"https:\/\/clementemuseum.com\/","name":"Clemente Museum","description":"Pittsburgh Pirate Roberto Clemente, The Great One, PA","publisher":{"@id":"https:\/\/clementemuseum.com\/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/clementemuseum.com\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"},{"@type":"Organization","@id":"https:\/\/clementemuseum.com\/#organization","name":"Clemente Museum","url":"https:\/\/clementemuseum.com\/","logo":{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/clementemuseum.com\/#\/schema\/logo\/image\/","url":"https:\/\/clementemuseum.com\/wp-content\/uploads\/2019\/04\/Clemente-Museum-Black.png","contentUrl":"https:\/\/clementemuseum.com\/wp-content\/uploads\/2019\/04\/Clemente-Museum-Black.png","width":1020,"height":368,"caption":"Clemente Museum"},"image":{"@id":"https:\/\/clementemuseum.com\/#\/schema\/logo\/image\/"},"sameAs":["https:\/\/www.facebook.com\/The-Roberto-Clemente-Museum-47106323819\/","https:\/\/x.com\/ClementeMuseum"]}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//secure.gravatar.com' />
+<link rel='dns-prefetch' href='//www.googletagmanager.com' />
+<link rel='dns-prefetch' href='//v0.wordpress.com' />
+<link rel='preconnect' href='//i0.wp.com' />
+<link rel='preconnect' href='//c0.wp.com' />
+<link rel="alternate" type="application/rss+xml" title="Clemente Museum &raquo; Feed" href="https://clementemuseum.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Clemente Museum &raquo; Comments Feed" href="https://clementemuseum.com/comments/feed/" />
+<link rel="alternate" type="text/calendar" title="Clemente Museum &raquo; iCal Feed" href="https://clementemuseum.com/events/?ical=1" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://clementemuseum.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fclementemuseum.com%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://clementemuseum.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fclementemuseum.com%2F&#038;format=xml" />
+<meta content="Divi Child v.1.0.0" name="generator"/><link rel='stylesheet' id='tribe-events-pro-mini-calendar-block-styles-css' href='https://clementemuseum.com/wp-content/plugins/events-calendar-pro/build/css/tribe-events-pro-mini-calendar-block.css?ver=7.8.2' media='all' />
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:root { --wp--style--global--content-size: 823px;--wp--style--global--wide-size: 1080px; }:where(body) { margin: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}.is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='woocommerce-layout-css' href='https://c0.wp.com/p/woocommerce/11.1.0/assets/css/woocommerce-layout.css' media='all' />
+<style id="woocommerce-layout-inline-css">
+
+	.infinite-scroll .woocommerce-pagination {
+		display: none;
+	}
+/*# sourceURL=woocommerce-layout-inline-css */
+</style>
+<link rel='stylesheet' id='woocommerce-smallscreen-css' href='https://c0.wp.com/p/woocommerce/11.1.0/assets/css/woocommerce-smallscreen.css' media='only screen and (max-width: 768px)' />
+<link rel='stylesheet' id='woocommerce-general-css' href='https://c0.wp.com/p/woocommerce/11.1.0/assets/css/woocommerce.css' media='all' />
+<style id="woocommerce-inline-inline-css">
+.woocommerce form .form-row .required { visibility: visible; }
+/*# sourceURL=woocommerce-inline-inline-css */
+</style>
+<style id="jetpack-stats-inline-css">
+img#wpstats{display:none}
+/*# sourceURL=jetpack-stats-inline-css */
+</style>
+<link rel='stylesheet' id='divilife-wsc-css' href='https://clementemuseum.com/wp-content/plugins/divi-side-cart-for-woocommerce/public/css/divilife-wsc-public.css?ver=1.2' media='all' />
+<style id="divilife-wsc-inline-css">
+
+			.divilife-wsc-ctxt{
+				font-size: 20px;
+			}
+
+			.divilife-wsc-container{
+				width: 300px;
+			}
+			.divilife-wsc-body{
+				font-size: 14px;
+			}
+			.divilife-wsc-img-col{
+				width: 35%;
+			}
+			.divilife-wsc-sum-col{
+				width: 60%;
+			}
+			.divilife-wsc-basket{
+				background-color: #ffffff;
+				bottom: 12px;
+				position: fixed;
+				height: 65px;
+				width: 65px;
+			}
+			
+			.divilife-wsc-bki{
+				color: #000000;
+				font-size: 35px;
+			}
+			.divilife-wsc-items-count{
+				background-color: #000000;
+				color: #ffffff;
+			}
+			.divilife-wsc-footer a.button{
+				margin: 4px 0;
+			}
+		.divilife-wsc-footer{
+				position: absolute;
+			}
+			.divilife-wsc-container{
+				top: 0;
+				bottom: 0;
+			}
+				.divilife-wsc-basket{
+					right: 0;
+				}
+				.divilife-wsc-basket, .divilife-wsc-container{
+					transition-property: right;
+				}
+				.divilife-wsc-items-count{
+					left: -10px;
+				}
+				.divilife-wsc-container{
+					right: -300px;
+				}
+				.divilife-wsc-modal.divilife-wsc-active .divilife-wsc-basket{
+					right: 300px;
+				}
+				.divilife-wsc-modal.divilife-wsc-active .divilife-wsc-container{
+					right: 0;
+				}
+			@font-face{font-family:ETmodules;font-display:block;src:url(//clementemuseum.com/wp-content/themes/Divi/core/admin/fonts/modules/all/modules.eot);src:url(//clementemuseum.com/wp-content/themes/Divi/core/admin/fonts/modules/all/modules.eot?#iefix) format("embedded-opentype"),url(//clementemuseum.com/wp-content/themes/Divi/core/admin/fonts/modules/all/modules.woff) format("woff"),url(//clementemuseum.com/wp-content/themes/Divi/core/admin/fonts/modules/all/modules.ttf) format("truetype"),url(//clementemuseum.com/wp-content/themes/Divi/core/admin/fonts/modules/all/modules.svg#ETmodules) format("svg");font-weight:400;font-style:normal}
+/*# sourceURL=divilife-wsc-inline-css */
+</style>
+<link rel='stylesheet' id='swatches-and-photos-css' href='https://clementemuseum.com/wp-content/plugins/woocommerce-variation-swatches-and-photos/assets/css/swatches-and-photos.css?ver=3.0.6' media='all' />
+<link rel='stylesheet' id='wc-memberships-frontend-css' href='https://clementemuseum.com/wp-content/plugins/woocommerce-memberships/assets/css/frontend/wc-memberships-frontend.min.css?ver=1.30.0' media='all' />
+<link rel='stylesheet' id='wcsatt-css-css' href='https://clementemuseum.com/wp-content/plugins/woocommerce-subscriptions/build/apfs-frontend.css?ver=9.2.0' media='all' />
+<link rel='stylesheet' id='dashicons-css' href='https://c0.wp.com/c/7.1.3/wp-includes/css/dashicons.min.css' media='all' />
+<link rel='stylesheet' id='simple-auction-css' href='https://clementemuseum.com/wp-content/plugins/woocommerce-simple-auctions/css/frontend.css?ver=7.1.3' media='all' />
+<link rel='stylesheet' id='gforms_reset_css-css' href='https://clementemuseum.com/wp-content/plugins/gravityforms/legacy/css/formreset.min.css?ver=3.2.0' media='all' />
+<link rel='stylesheet' id='gforms_formsmain_css-css' href='https://clementemuseum.com/wp-content/plugins/gravityforms/legacy/css/formsmain.min.css?ver=3.2.0' media='all' />
+<link rel='stylesheet' id='gforms_ready_class_css-css' href='https://clementemuseum.com/wp-content/plugins/gravityforms/legacy/css/readyclass.min.css?ver=3.2.0' media='all' />
+<link rel='stylesheet' id='gforms_browsers_css-css' href='https://clementemuseum.com/wp-content/plugins/gravityforms/legacy/css/browsers.min.css?ver=3.2.0' media='all' />
+<link rel='stylesheet' id='popup-maker-site-css' href='//clementemuseum.com/wp-content/uploads/pum/pum-site-styles.css?generated=1789500914&#038;ver=1.25.0' media='all' />
+<link rel='stylesheet' id='divi-style-parent-css' href='https://clementemuseum.com/wp-content/themes/Divi/style-static.min.css?ver=4.27.8' media='all' />
+<link rel='stylesheet' id='divi-style-pum-css' href='https://clementemuseum.com/wp-content/themes/Divi-child/style.css?ver=4.27.8' media='all' />
+<link rel='stylesheet' id='child-theme-css' href='https://clementemuseum.com/wp-content/themes/Divi-child/style.css?ver=4.27.8' media='all' />
+<link rel='stylesheet' id='gf-theme-css' href='https://clementemuseum.com/wp-content/themes/Divi-child/style-gf-blb.css?ver=7.1.3' media='all' />
+<script data-wp-strategy="defer" defer id="woocommerce-analytics-js" src="https://stats.wp.com/s-202643.js"></script>
+<script id="gform_gravityforms_utils-js" defer='defer' src="https://clementemuseum.com/wp-content/plugins/gravityforms/assets/js/dist/utils.min.js?ver=d7e103405223e60d2719f4c330fd11cf"></script>
+
+<!-- Google tag (gtag.js) snippet added by Site Kit -->
+<!-- Google Analytics snippet added by Site Kit -->
+<script id="google_gtagjs-js" src="https://www.googletagmanager.com/gtag/js?id=GT-MB8GCNXH" async></script>
+<script id="google_gtagjs-js-after">
+window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}
+gtag("set","linker",{"domains":["clementemuseum.com"]});
+gtag("js", new Date());
+gtag("set", "developer_id.dZTNiMT", true);
+gtag("config", "GT-MB8GCNXH", {"googlesitekit_post_type":"page"});
+ window._googlesitekit = window._googlesitekit || {}; window._googlesitekit.throttledEvents = []; window._googlesitekit.gtagEvent = (name, data) => { var key = JSON.stringify( { name, data } ); if ( !! window._googlesitekit.throttledEvents[ key ] ) { return; } window._googlesitekit.throttledEvents[ key ] = true; setTimeout( () => { delete window._googlesitekit.throttledEvents[ key ]; }, 5 ); gtag( "event", name, { ...data, event_source: "site-kit" } ); }; 
+//# sourceURL=google_gtagjs-js-after
+</script>
+<link rel="https://api.w.org/" href="https://clementemuseum.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://clementemuseum.com/wp-json/wp/v2/pages/166" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://clementemuseum.com/xmlrpc.php?rsd" />
+
+<link rel='shortlink' href='https://wp.me/PaP007-2G' />
+<meta name="generator" content="Site Kit by Google 1.187.0" /><!-- Google Analytics - Global site tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-143956280-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-143956280-1');
+</script>
+
+<!-- Google Ads - Google tag (gtag.js) --> 
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-16576632132"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'AW-16576632132'); </script>
+
+
+<meta name="google-site-verification" content="HaQ8buv2tIBEeTGBpp8GJkCKkzgm78sfyEr0IeEHkWw" /><meta name="et-api-version" content="v1"><meta name="et-api-origin" content="https://clementemuseum.com"><link rel="https://theeventscalendar.com/" href="https://clementemuseum.com/wp-json/tribe/tickets/v1/" /><meta name="tec-api-version" content="v1"><meta name="tec-api-origin" content="https://clementemuseum.com"><link rel="alternate" href="https://clementemuseum.com/wp-json/tribe/events/v1/" /><style type="text/css">dd ul.bulleted {  float:none;clear:both; }</style><meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=1" />	<noscript><style>.woocommerce-product-gallery{ opacity: 1 !important; }</style></noscript>
+	<style id="custom-background-css">
+body.custom-background { background-color: #f9f6ee; }
+</style>
+<link rel="icon" href="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2019/05/cropped-21-Black-Badge-filled.png?resize=32%2C32&#038;ssl=1" sizes="32x32" />
+<link rel="icon" href="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2019/05/cropped-21-Black-Badge-filled.png?fit=192%2C192&#038;ssl=1" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2019/05/cropped-21-Black-Badge-filled.png?fit=180%2C180&#038;ssl=1" />
+<meta name="msapplication-TileImage" content="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2019/05/cropped-21-Black-Badge-filled.png?fit=270%2C270&#038;ssl=1" />
+<link rel="stylesheet" id="et-core-unified-166-cached-inline-styles" href="https://clementemuseum.com/wp-content/et-cache/166/et-core-unified-166.min.css?ver=1791314754" /><link rel="stylesheet" id="et-core-unified-deferred-166-cached-inline-styles" href="https://clementemuseum.com/wp-content/et-cache/166/et-core-unified-deferred-166.min.css?ver=1791314754" /><link rel='stylesheet' id='wc-square-cart-checkout-block-css' href='https://clementemuseum.com/wp-content/plugins/woocommerce-square/build/assets/frontend/wc-square-cart-checkout-blocks.css?ver=5.5.0' media='all' />
+<link rel='stylesheet' id='jetpack-swiper-library-css' href='https://clementemuseum.com/wp-content/plugins/jetpack/_inc/blocks/swiper.css?ver=16.4-a.3' media='all' />
+<link rel='stylesheet' id='jetpack-carousel-css' href='https://clementemuseum.com/wp-content/plugins/jetpack/modules/carousel/jetpack-carousel.css?ver=16.4-a.3' media='all' />
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+/*wp_block_styles_on_demand_placeholder:6ade56e6cdf68*/
+/*# sourceURL=wp-block-library-inline-css */
+</style>
+
+</head>
+<body class="home wp-singular page-template-default page page-id-166 custom-background wp-theme-Divi wp-child-theme-Divi-child theme-Divi woocommerce-no-js tribe-no-js page-template-divi-child tec-no-tickets-on-recurring tec-no-rsvp-on-recurring et_button_no_icon et_pb_button_helper_class et_fullwidth_nav et_fullwidth_secondary_nav et_fixed_nav et_show_nav et_hide_primary_logo et_hide_fixed_logo et_primary_nav_dropdown_animation_fade et_secondary_nav_dropdown_animation_fade et_header_style_left et_pb_footer_columns4 et_cover_background et_pb_gutter osx et_pb_gutters3 et_pb_pagebuilder_layout et_no_sidebar et_divi_theme et-db woocommerce woocommerce-page tribe-theme-Divi">
+	
+
+			 	<div id="BLB-SiteMenu"><a href="http://eh25.com/" target="_blank" id="SiteMenu-EHW" aria-label="Visit the Engine House 25 Wines website" name="Engine House 25"></a><a href="http://www.clementemuseum.com/" id="SiteMenu-CM" aria-label="Stay on the Clemente Museum website" name="Clemente Museum"></a></div>
+	 	
+	
+
+	<div id="page-container">
+		
+	
+		<header id="main-header" data-height-onload="30">
+			<div class="container clearfix et_menu_container">
+							
+				<div id="et-top-navigation" data-height="30" data-fixed-height="30">
+											<nav id="top-menu-nav">
+						<ul id="top-menu" class="nav"><li id="menu-item-611" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-611"><a href="https://clementemuseum.com/plan-your-visit/">Plan Your Visit</a></li>
+<li id="menu-item-185" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-185"><a href="https://clementemuseum.com/museum/">The Museum</a>
+<ul class="sub-menu">
+	<li id="menu-item-49506" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-49506"><a href="https://clementemuseum.com/museum/">About</a></li>
+	<li id="menu-item-90611" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-90611"><a href="https://clementemuseum.com/membership/">Membership</a></li>
+	<li id="menu-item-49154" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-49154"><a href="https://clementemuseum.com/board/">Board of Directors</a></li>
+</ul>
+</li>
+<li id="menu-item-41844" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-41844"><a href="https://clementemuseum.com/roberto-clemente-the-man/">The Man</a>
+<ul class="sub-menu">
+	<li id="menu-item-42944" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-42944"><a href="https://clementemuseum.com/puerto-rico-from-rookie-to-manager/">Puerto Rico from Rookie to Manager</a></li>
+	<li id="menu-item-32216" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-32216"><a href="https://clementemuseum.com/1950s/">1950s Santurce to Pittsburgh</a></li>
+	<li id="menu-item-32215" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-32215"><a href="https://clementemuseum.com/1960s/">1960s Creating a Legacy</a></li>
+	<li id="menu-item-36311" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-36311"><a href="https://clementemuseum.com/1970s/">1970s A Legacy Defined</a></li>
+	<li id="menu-item-36310" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-36310"><a href="https://clementemuseum.com/1972-the-final-months/">1972 The Final Months</a></li>
+</ul>
+</li>
+<li id="menu-item-64765" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-64765"><a href="https://clementemuseum.com/gallery/">Gallery</a></li>
+<li id="menu-item-59464" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-59464"><a href="https://clementemuseum.com/education/">Education</a></li>
+<li id="menu-item-36537" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-36537"><a href="https://clementemuseum.com/store/">Store</a></li>
+<li id="menu-item-930" class="blb-mobileonly menu-item menu-item-type-post_type menu-item-object-page menu-item-930"><a href="https://clementemuseum.com/donate/">Donate</a></li>
+<li id="menu-item-931" class="blb-mobileonly menu-item menu-item-type-post_type menu-item-object-page menu-item-931"><a href="https://clementemuseum.com/cart/">Cart</a></li>
+</ul>						</nav>
+					
+
+					
+					
+										    <a href="https://clementemuseum.com/cart/"
+					       class="et-cart-info"
+					       aria-label="0 items in shopping cart">
+
+					        <span class="cart-icon"></span>
+
+					        <span class="cart-count">
+					            0					        </span>
+
+					    </a>
+					    					
+					
+
+
+										
+										<div id="blb-topnavR">
+							<div class="miniheaderrightcontainer">
+							<ul id="top-menu" class="navR"><li id="menu-item-845" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-845"><a href="https://clementemuseum.com/book-a-tour/">Tour Schedule</a>
+<ul class="sub-menu">
+	<li id="menu-item-31219" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-31219"><a href="https://clementemuseum.com/tour/">Purchase Tickets</a></li>
+	<li id="menu-item-81003" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-81003"><a href="https://clementemuseum.com/product/clemente-tour-gift-certificate/">Tour Gift Certificates</a></li>
+	<li id="menu-item-29125" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-29125"><a href="https://clementemuseum.com/plan-your-visit/">Plan Your Visit</a></li>
+	<li id="menu-item-12007" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-12007"><a href="https://artsandculture.google.com/streetview/clemente-museum/JQEjJedXau6o4A?sv_lng=-79.9679367770411&#038;sv_lat=40.4624289931662&#038;sv_h=52.7&#038;sv_p=-13.299999999999997&#038;sv_pid=uyZLUszSlWkAAARMAwXofw&#038;sv_z=1">Virtual Tour</a></li>
+</ul>
+</li>
+<li id="menu-item-13649" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-13649"><a href="https://clementemuseum.com/donate/">Donate</a>
+<ul class="sub-menu">
+	<li id="menu-item-57575" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-57575"><a href="https://clementemuseum.com/team21/">TEAM 21</a></li>
+</ul>
+</li>
+<li id="menu-item-96193" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-96193"><a href="https://clementemuseum.com/2026bridgefest/">2026 Bridge Fest</a></li>
+<li id="menu-item-97336" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-97336"><a href="https://clementemuseum.com/auction/">Auction</a></li>
+</ul>							</div>
+					</div><!-- .blb-topnavR -->
+										
+
+
+
+					
+
+					
+
+					<div id="et_mobile_nav_menu">
+				<div class="mobile_nav closed">
+					<span class="select_page">Select Page</span>
+					<span class="mobile_menu_bar mobile_menu_bar_toggle"></span>
+				</div>
+			</div>				</div> <!-- #et-top-navigation -->
+			</div> <!-- .container -->
+			<div class="et_search_outer">
+				<div class="container et_search_form_container">
+					<form role="search" method="get" class="et-search-form" action="https://clementemuseum.com/">
+					<input type="search" class="et-search-field" placeholder="Search &hellip;" value="" name="s" title="Search for:" />					</form>
+					<span class="et_close_search_field"></span>
+				</div>
+			</div>
+		</header> <!-- #main-header -->
+
+		<div id="et-main-area">
+<div id="main-content">
+
+
+			
+				<article id="post-166" class="post-166 page type-page status-publish has-post-thumbnail hentry">
+
+				
+					<div class="entry-content">
+					<div class="et-l et-l--post">
+			<div class="et_builder_inner_content et_pb_gutters3">
+		<div class="et_pb_section et_pb_section_2 et_pb_fullwidth_section et_section_regular" >
+				
+				
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_fullwidth_slider_0 et_pb_slider et_pb_slider_no_pagination">
+				<div class="et_pb_slides">
+					<div class="et_pb_slide et_pb_slide_0 et_pb_bg_layout_dark et_pb_media_alignment_center et-pb-active-slide" data-slide-id="et_pb_slide_0">
+				
+				
+				<div class="et_pb_container clearfix">
+					<div class="et_pb_slider_container_inner">
+						
+						<div class="et_pb_slide_description">
+							<div class="et_pb_slide_content"><img loading="lazy" decoding="async" data-attachment-id="203" data-permalink="https://clementemuseum.com/clemente-museum/attachment/clemente-museum-white/" data-orig-file="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2019/04/Clemente-Museum-White.png?fit=1020%2C368&amp;ssl=1" data-orig-size="1020,368" data-comments-opened="1" data-image-title="Clemente-Museum-White" data-image-description="&lt;p&gt;The Clemente Museum features the world’s largest exhibited collection of Roberto Clemente baseball artifacts, works of art, photographs and memorabilia of his teammates, his personal life, and his humanitarian causes.&lt;/p&gt;
+" data-image-caption="&lt;p&gt;The Clemente Museum features the world’s largest exhibited collection of Roberto Clemente baseball artifacts, works of art, photographs and memorabilia of his teammates, his personal life, and his humanitarian causes.&lt;/p&gt;
+" data-large-file="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2019/04/Clemente-Museum-White.png?fit=1020%2C368&amp;ssl=1" class="size-medium wp-image-203 aligncenter" src="https://clementemuseum.com/wp-content/uploads/2024/04/Clemente-Museum-White.svg" alt="Clemente Museum" width="300" height="109" /></p>
+<p>&nbsp;</p>
+<p><a class="et_pb_button et_pb_more_button" href="/product/clemente-tour-gift-certificate/">Gift Tickets</a></div>
+							<div class="et_pb_button_wrapper"><a class="et_pb_button et_pb_more_button" href="/book-a-tour">Purchase Tickets</a></div>
+						</div>
+					</div>
+				</div>
+				
+				
+				
+			</div>
+			
+				</div>
+				
+			</div>
+			
+				
+				
+			</div><div class="et_pb_section et_pb_section_4 et_section_regular et_section_transparent" >
+				
+				
+				
+				
+				
+				
+				<div class="et_pb_row et_pb_row_2">
+				<div class="et_pb_column et_pb_column_4_4 et_pb_column_2  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_text et_pb_text_2  et_pb_text_align_center et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><h2>About the Museum</h2></div>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div><div id="RCaboutmuseumcolumn" class="et_pb_row et_pb_row_3 et_pb_equal_columns">
+				<div class="et_pb_column et_pb_column_3_5 et_pb_column_3  et_pb_css_mix_blend_mode_passthrough et_pb_column_empty">
+				
+				
+				
+				
+				
+			</div><div class="et_pb_column et_pb_column_2_5 et_pb_column_4  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_text et_pb_text_3  et_pb_text_align_left et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><p><strong>The Clemente Museum does not facilitate walk-in hours but operates guided tours only. You can find the full schedule as well as purchase tickets on our <a href="https://clementemuseum.com/book-a-tour/">Book a Tour page</a>.</strong></p>
+<p>The Clemente Museum is housed in a historic firehouse in the revitalized Lawrenceville section of Pittsburgh. Executive Director and Curator, Duane Rieder, has meticulously renovated Engine House 25 into a Pittsburgh museum to showcase the world’s largest exhibited collection of baseball artifacts, works of art, literature, photographs, memorabilia, and related materials which focus on Roberto Clemente, his teammates, his personal life, and his humanitarian causes.</p>
+<p>A hidden gem with a renowned collection The Clemente Museum is a must see on any trip to Pittsburgh, PA.</p>
+<p>&#8220;The Clemente Museum is a go-to spot for the out of towners looking to score cool points&#8230;&#8221;  &#8211; Howard Bryant ESPN </p>
+<p>&#8220;Any time you come to Pittsburgh, you should visit the Clemente Museum. Any time I go in there, it’s full of joy and memories. It’s a special place for me.&#8221; &#8211; Astros Manager Joe Espada</p>
+<p>“This place (The Clemente Museum), for those of you who don’t know, is heaven on earth, especially if you love Roberto Clemente, which I do, and if you love baseball, which I do. One of my top five places on the whole planet Earth.” &#8211; Eddie Vedder of Pearl Jam</p>
+<p>“There’s some magic in that museum that you can’t explain.” &#8211; Kyle Higashioka</p>
+<p>“I was so happy in that museum.” &#8211; Oswaldo Cabrera</p></div>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div>
+				
+				
+			</div><div class="et_pb_section et_pb_section_5 RCBadge-section et_pb_with_background et_section_regular" >
+				
+				
+				
+				
+				
+				
+				<div class="et_pb_row et_pb_row_4">
+				<div class="et_pb_column et_pb_column_2_3 et_pb_column_5  et_pb_css_mix_blend_mode_passthrough">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_text et_pb_text_4  et_pb_text_align_left et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><h2>About the Man</h2></div>
+			</div><div class="et_pb_module et_pb_text et_pb_text_5  et_pb_text_align_left et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><p>Roberto Clemente was drafted by the Pittsburgh Pirates in 1954 and rose to become the greatest baseball player of his time. During this period, the struggle for social justice had reached every part of our country, and every ballpark. He and many other athletes had to bear the burdens of racial and cultural prejudices, no matter what their abilities were on the field. He faced those burdens with dignity, pride and an empathy for those less fortunate. As for his critics, he silenced them with his amazing bat and miraculous arm. In his 18-year career, he received every possible award given in Major League Baseball. Off the field, he built a reputation as a humanitarian, with a passion to help children through sports. Today he is as well known for his passion for helping others as he is for his passion for baseball.</p></div>
+			</div><div class="et_pb_module et_pb_text et_pb_text_6  et_pb_text_align_left et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><a href="/1950s/" class="link-dark-BG">1950s</a>&nbsp;&nbsp;<span style="color=#999999;">//</span>&nbsp;&nbsp;<a href="/1960s/" class="link-dark-BG">1960s</a>&nbsp;&nbsp;<span style="color=#999999;">//</span>&nbsp;&nbsp;<a href="/1970s/" class="link-dark-BG">1970s</a>&nbsp;&nbsp;<span style="color=#999999;">//</span>&nbsp;&nbsp;<a href="/1972-the-final-months/" class="link-dark-BG">The Final Months</a></div>
+			</div>
+			</div><div class="et_pb_column et_pb_column_1_3 et_pb_column_6  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_code et_pb_code_2">
+				
+				
+				
+				
+				<div class="et_pb_code_inner"><img data-recalc-dims="1" decoding="async" id="RCbadge" src="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2023/05/21-badge-150.webp?w=1080&#038;ssl=1" alt="#21"  ></div>
+			</div><div class="et_pb_module et_pb_code et_pb_code_3">
+				
+				
+				
+				
+				<div class="et_pb_code_inner"><img data-recalc-dims="1" decoding="async" id="RCbadge" src="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2023/05/21-badge-square-150.webp?w=1080&#038;ssl=1" alt="#21"  ></div>
+			</div><div class="et_pb_module et_pb_blurb et_pb_blurb_0  et_pb_text_align_left  et_pb_blurb_position_top et_pb_bg_layout_dark">
+				
+				
+				
+				
+				<div class="et_pb_blurb_content">
+					
+					<div class="et_pb_blurb_container">
+						<h4 class="et_pb_module_header"><span>"I am convinced that God wanted me to be a baseball player. I was born to play baseball."</span></h4>
+						
+					</div>
+				</div>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div>
+				
+				
+			</div><div class="et_pb_section et_pb_section_6 et_pb_with_background et_section_regular" >
+				
+				
+				
+				
+				
+				
+				<div class="et_pb_row et_pb_row_5">
+				<div class="et_pb_column et_pb_column_4_4 et_pb_column_7  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_text et_pb_text_7  et_pb_text_align_left et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><h2>Explore Roberto Clemente’s Story</h2></div>
+			</div><div class="et_pb_module et_pb_text et_pb_text_8  et_pb_text_align_left et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><p>Walk through Roberto Clemente’s early life, career, and final months with our 5 timeline vignettes.</p></div>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div><div class="et_pb_row et_pb_row_6">
+				<div class="et_pb_column et_pb_column_1_5 et_pb_column_8  et_pb_css_mix_blend_mode_passthrough">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_image et_pb_image_0">
+				
+				
+				
+				
+				<a href="/puerto-rico-from-rookie-to-manager/"><span class="et_pb_image_wrap "><img data-recalc-dims="1" fetchpriority="high" decoding="async" width="500" height="281" src="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2026/02/Clemente-PR-A-SM-500.webp?resize=500%2C281&#038;ssl=1" alt="Puerto Rico" title="Clemente-PR-A-SM-500" srcset="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2026/02/Clemente-PR-A-SM-500.webp?w=500&ssl=1 500w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2026/02/Clemente-PR-A-SM-500.webp?resize=300%2C169&ssl=1 300w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2026/02/Clemente-PR-A-SM-500.webp?resize=480%2C270&ssl=1 480w" sizes="(max-width: 767px) 92vw, (max-width: 980px) 80vw, (max-width: 1400px) 60vw, 1200px" class="wp-image-82370" /></span></a>
+			</div>
+			</div><div class="et_pb_column et_pb_column_1_5 et_pb_column_9  et_pb_css_mix_blend_mode_passthrough">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_image et_pb_image_1">
+				
+				
+				
+				
+				<a href="/1950s/"><span class="et_pb_image_wrap "><img data-recalc-dims="1" loading="lazy" decoding="async" width="500" height="281" src="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2026/02/Clemente-1950-SM-500.webp?resize=500%2C281&#038;ssl=1" alt="1950s Santurce to Pittsburgh" title="Clemente-1950-SM-500" srcset="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2026/02/Clemente-1950-SM-500.webp?w=500&ssl=1 500w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2026/02/Clemente-1950-SM-500.webp?resize=300%2C169&ssl=1 300w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2026/02/Clemente-1950-SM-500.webp?resize=480%2C270&ssl=1 480w" sizes="(max-width: 767px) 92vw, (max-width: 980px) 80vw, (max-width: 1400px) 60vw, 1200px" class="wp-image-82383" /></span></a>
+			</div>
+			</div><div class="et_pb_column et_pb_column_1_5 et_pb_column_10  et_pb_css_mix_blend_mode_passthrough">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_image et_pb_image_2">
+				
+				
+				
+				
+				<a href="/1960s/"><span class="et_pb_image_wrap "><img data-recalc-dims="1" loading="lazy" decoding="async" width="500" height="281" src="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2026/02/Clemente-1960s-SM-500.webp?resize=500%2C281&#038;ssl=1" alt="1960s Creating a Legacy" title="Clemente-1960s-SM-500" srcset="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2026/02/Clemente-1960s-SM-500.webp?w=500&ssl=1 500w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2026/02/Clemente-1960s-SM-500.webp?resize=300%2C169&ssl=1 300w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2026/02/Clemente-1960s-SM-500.webp?resize=480%2C270&ssl=1 480w" sizes="(max-width: 767px) 92vw, (max-width: 980px) 80vw, (max-width: 1400px) 60vw, 1200px" class="wp-image-82386" /></span></a>
+			</div>
+			</div><div class="et_pb_column et_pb_column_1_5 et_pb_column_11  et_pb_css_mix_blend_mode_passthrough">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_image et_pb_image_3">
+				
+				
+				
+				
+				<a href="/1970s/"><span class="et_pb_image_wrap "><img data-recalc-dims="1" loading="lazy" decoding="async" width="500" height="281" src="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2026/02/Clemente-1970s-SM-500.webp?resize=500%2C281&#038;ssl=1" alt="1970s A Legacy Defined" title="Clemente-1970s-SM-500" srcset="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2026/02/Clemente-1970s-SM-500.webp?w=500&ssl=1 500w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2026/02/Clemente-1970s-SM-500.webp?resize=300%2C169&ssl=1 300w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2026/02/Clemente-1970s-SM-500.webp?resize=480%2C270&ssl=1 480w" sizes="(max-width: 767px) 92vw, (max-width: 980px) 80vw, (max-width: 1400px) 60vw, 1200px" class="wp-image-82385" /></span></a>
+			</div>
+			</div><div class="et_pb_column et_pb_column_1_5 et_pb_column_12  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_image et_pb_image_4">
+				
+				
+				
+				
+				<a href="/1972-the-final-months/"><span class="et_pb_image_wrap "><img data-recalc-dims="1" loading="lazy" decoding="async" width="500" height="246" src="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2026/02/1972-SM-500.webp?resize=500%2C246&#038;ssl=1" alt="1972" title="1972-SM-500" srcset="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2026/02/1972-SM-500.webp?w=500&ssl=1 500w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2026/02/1972-SM-500.webp?resize=300%2C148&ssl=1 300w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2026/02/1972-SM-500.webp?resize=480%2C236&ssl=1 480w" sizes="(max-width: 767px) 92vw, (max-width: 980px) 80vw, (max-width: 1400px) 60vw, 1200px" class="wp-image-82384" /></span></a>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div>
+				
+				
+			</div><div class="et_pb_section et_pb_section_7 et_pb_fullwidth_section et_section_regular" >
+				
+				
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_fullwidth_image et_pb_fullwidth_image_0">
+				
+				
+				
+				
+				<img data-recalc-dims="1" loading="lazy" decoding="async" width="1080" height="367" src="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2023/05/Roberto-Clemente-Eyes.webp?resize=1080%2C367&#038;ssl=1" alt="Clemente eyes" title="Clemente eyes" srcset="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2023/05/Roberto-Clemente-Eyes.webp?w=1920&ssl=1 1920w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2023/05/Roberto-Clemente-Eyes.webp?resize=300%2C102&ssl=1 300w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2023/05/Roberto-Clemente-Eyes.webp?resize=1024%2C348&ssl=1 1024w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2023/05/Roberto-Clemente-Eyes.webp?resize=768%2C261&ssl=1 768w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2023/05/Roberto-Clemente-Eyes.webp?resize=1536%2C522&ssl=1 1536w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2023/05/Roberto-Clemente-Eyes.webp?resize=1080%2C367&ssl=1 1080w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2023/05/Roberto-Clemente-Eyes.webp?resize=1280%2C435&ssl=1 1280w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2023/05/Roberto-Clemente-Eyes.webp?resize=980%2C333&ssl=1 980w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2023/05/Roberto-Clemente-Eyes.webp?resize=480%2C163&ssl=1 480w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2023/05/Roberto-Clemente-Eyes.webp?resize=600%2C204&ssl=1 600w" sizes="(max-width: 767px) 92vw, (max-width: 980px) 80vw, (max-width: 1400px) 60vw, 1200px" class="wp-image-35968" data-et-multi-view="{&quot;schema&quot;:{&quot;attrs&quot;:{&quot;desktop&quot;:{&quot;src&quot;:&quot;https:\/\/clementemuseum.com\/wp-content\/uploads\/2023\/05\/Roberto-Clemente-Eyes.webp&quot;,&quot;alt&quot;:&quot;Clemente eyes&quot;,&quot;title&quot;:&quot;Clemente eyes&quot;,&quot;class&quot;:&quot;wp-image-35968&quot;,&quot;srcset&quot;:&quot;https:\/\/i0.wp.com\/clementemuseum.com\/wp-content\/uploads\/2023\/05\/Roberto-Clemente-Eyes.webp?w=1920&amp;ssl=1 1920w, https:\/\/i0.wp.com\/clementemuseum.com\/wp-content\/uploads\/2023\/05\/Roberto-Clemente-Eyes.webp?resize=300%2C102&amp;ssl=1 300w, https:\/\/i0.wp.com\/clementemuseum.com\/wp-content\/uploads\/2023\/05\/Roberto-Clemente-Eyes.webp?resize=1024%2C348&amp;ssl=1 1024w, https:\/\/i0.wp.com\/clementemuseum.com\/wp-content\/uploads\/2023\/05\/Roberto-Clemente-Eyes.webp?resize=768%2C261&amp;ssl=1 768w, https:\/\/i0.wp.com\/clementemuseum.com\/wp-content\/uploads\/2023\/05\/Roberto-Clemente-Eyes.webp?resize=1536%2C522&amp;ssl=1 1536w, https:\/\/i0.wp.com\/clementemuseum.com\/wp-content\/uploads\/2023\/05\/Roberto-Clemente-Eyes.webp?resize=1080%2C367&amp;ssl=1 1080w, https:\/\/i0.wp.com\/clementemuseum.com\/wp-content\/uploads\/2023\/05\/Roberto-Clemente-Eyes.webp?resize=1280%2C435&amp;ssl=1 1280w, https:\/\/i0.wp.com\/clementemuseum.com\/wp-content\/uploads\/2023\/05\/Roberto-Clemente-Eyes.webp?resize=980%2C333&amp;ssl=1 980w, https:\/\/i0.wp.com\/clementemuseum.com\/wp-content\/uploads\/2023\/05\/Roberto-Clemente-Eyes.webp?resize=480%2C163&amp;ssl=1 480w, https:\/\/i0.wp.com\/clementemuseum.com\/wp-content\/uploads\/2023\/05\/Roberto-Clemente-Eyes.webp?resize=600%2C204&amp;ssl=1 600w&quot;,&quot;sizes&quot;:&quot;(max-width: 767px) 92vw, (max-width: 980px) 80vw, (max-width: 1400px) 60vw, 1200px&quot;},&quot;phone&quot;:{&quot;src&quot;:&quot;https:\/\/clementemuseum.com\/wp-content\/uploads\/2023\/05\/Roberto-Clemente-Eyes-480.webp&quot;,&quot;srcset&quot;:&quot;https:\/\/i0.wp.com\/clementemuseum.com\/wp-content\/uploads\/2023\/05\/Roberto-Clemente-Eyes-480.webp?w=480&amp;ssl=1 480w, https:\/\/i0.wp.com\/clementemuseum.com\/wp-content\/uploads\/2023\/05\/Roberto-Clemente-Eyes-480.webp?resize=300%2C102&amp;ssl=1 300w&quot;,&quot;sizes&quot;:&quot;(max-width: 767px) 92vw, (max-width: 980px) 80vw, (max-width: 1400px) 60vw, 1200px&quot;}}},&quot;slug&quot;:&quot;et_pb_fullwidth_image&quot;}" />
+			
+			</div><div class="et_pb_module et_pb_fullwidth_image et_pb_fullwidth_image_1">
+				
+				
+				
+				
+				<img data-recalc-dims="1" loading="lazy" decoding="async" width="1080" height="251" src="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2023/05/Clemente-PhotoCollage-Strip.webp?resize=1080%2C251&#038;ssl=1" alt="Clemente Collage" title="Clemente Collage" srcset="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2023/05/Clemente-PhotoCollage-Strip.webp?w=1920&ssl=1 1920w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2023/05/Clemente-PhotoCollage-Strip.webp?resize=300%2C70&ssl=1 300w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2023/05/Clemente-PhotoCollage-Strip.webp?resize=1024%2C238&ssl=1 1024w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2023/05/Clemente-PhotoCollage-Strip.webp?resize=768%2C179&ssl=1 768w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2023/05/Clemente-PhotoCollage-Strip.webp?resize=1536%2C358&ssl=1 1536w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2023/05/Clemente-PhotoCollage-Strip.webp?resize=1080%2C251&ssl=1 1080w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2023/05/Clemente-PhotoCollage-Strip.webp?resize=1280%2C298&ssl=1 1280w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2023/05/Clemente-PhotoCollage-Strip.webp?resize=980%2C228&ssl=1 980w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2023/05/Clemente-PhotoCollage-Strip.webp?resize=480%2C112&ssl=1 480w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2023/05/Clemente-PhotoCollage-Strip.webp?resize=600%2C140&ssl=1 600w" sizes="(max-width: 767px) 92vw, (max-width: 980px) 80vw, (max-width: 1400px) 60vw, 1200px" class="wp-image-35964" data-et-multi-view="{&quot;schema&quot;:{&quot;attrs&quot;:{&quot;desktop&quot;:{&quot;src&quot;:&quot;https:\/\/clementemuseum.com\/wp-content\/uploads\/2023\/05\/Clemente-PhotoCollage-Strip.webp&quot;,&quot;alt&quot;:&quot;Clemente Collage&quot;,&quot;title&quot;:&quot;Clemente Collage&quot;,&quot;class&quot;:&quot;wp-image-35964&quot;,&quot;srcset&quot;:&quot;https:\/\/i0.wp.com\/clementemuseum.com\/wp-content\/uploads\/2023\/05\/Clemente-PhotoCollage-Strip.webp?w=1920&amp;ssl=1 1920w, https:\/\/i0.wp.com\/clementemuseum.com\/wp-content\/uploads\/2023\/05\/Clemente-PhotoCollage-Strip.webp?resize=300%2C70&amp;ssl=1 300w, https:\/\/i0.wp.com\/clementemuseum.com\/wp-content\/uploads\/2023\/05\/Clemente-PhotoCollage-Strip.webp?resize=1024%2C238&amp;ssl=1 1024w, https:\/\/i0.wp.com\/clementemuseum.com\/wp-content\/uploads\/2023\/05\/Clemente-PhotoCollage-Strip.webp?resize=768%2C179&amp;ssl=1 768w, https:\/\/i0.wp.com\/clementemuseum.com\/wp-content\/uploads\/2023\/05\/Clemente-PhotoCollage-Strip.webp?resize=1536%2C358&amp;ssl=1 1536w, https:\/\/i0.wp.com\/clementemuseum.com\/wp-content\/uploads\/2023\/05\/Clemente-PhotoCollage-Strip.webp?resize=1080%2C251&amp;ssl=1 1080w, https:\/\/i0.wp.com\/clementemuseum.com\/wp-content\/uploads\/2023\/05\/Clemente-PhotoCollage-Strip.webp?resize=1280%2C298&amp;ssl=1 1280w, https:\/\/i0.wp.com\/clementemuseum.com\/wp-content\/uploads\/2023\/05\/Clemente-PhotoCollage-Strip.webp?resize=980%2C228&amp;ssl=1 980w, https:\/\/i0.wp.com\/clementemuseum.com\/wp-content\/uploads\/2023\/05\/Clemente-PhotoCollage-Strip.webp?resize=480%2C112&amp;ssl=1 480w, https:\/\/i0.wp.com\/clementemuseum.com\/wp-content\/uploads\/2023\/05\/Clemente-PhotoCollage-Strip.webp?resize=600%2C140&amp;ssl=1 600w&quot;,&quot;sizes&quot;:&quot;(max-width: 767px) 92vw, (max-width: 980px) 80vw, (max-width: 1400px) 60vw, 1200px&quot;},&quot;phone&quot;:{&quot;src&quot;:&quot;https:\/\/clementemuseum.com\/wp-content\/uploads\/2023\/05\/Clemente-PhotoCollage-Strip-480.webp&quot;,&quot;srcset&quot;:&quot;https:\/\/i0.wp.com\/clementemuseum.com\/wp-content\/uploads\/2023\/05\/Clemente-PhotoCollage-Strip-480.webp?w=480&amp;ssl=1 480w, https:\/\/i0.wp.com\/clementemuseum.com\/wp-content\/uploads\/2023\/05\/Clemente-PhotoCollage-Strip-480.webp?resize=300%2C70&amp;ssl=1 300w&quot;,&quot;sizes&quot;:&quot;(max-width: 767px) 92vw, (max-width: 980px) 80vw, (max-width: 1400px) 60vw, 1200px&quot;}}},&quot;slug&quot;:&quot;et_pb_fullwidth_image&quot;}" />
+			
+			</div>
+				
+				
+			</div><div class="et_pb_section et_pb_section_8 et_pb_with_background et_section_regular" >
+				
+				
+				
+				
+				
+				
+				<div class="et_pb_row et_pb_row_7">
+				<div class="et_pb_column et_pb_column_4_4 et_pb_column_13  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_text et_pb_text_10  et_pb_text_align_center et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><h2>Clemente Museum Store</h2></div>
+			</div><div class="et_pb_module et_pb_code et_pb_code_4">
+				
+				
+				
+				
+				<div class="et_pb_code_inner"><div class="woocommerce columns-3 "><ul class="products columns-3">
+<li class="product type-product post-45961 status-publish first instock product_cat-featured product_cat-tees has-post-thumbnail purchasable product-type-variable">
+	<a href="https://clementemuseum.com/product/cm-head-shirt/" class="woocommerce-LoopProduct-link woocommerce-loop-product__link"><span class="et_shop_image"><img loading="lazy" decoding="async" width="300" height="300" src="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/03/RIED5890.webp?resize=300%2C300&amp;ssl=1" class="attachment-woocommerce_thumbnail size-woocommerce_thumbnail" alt="Clemente Head Shirt" srcset="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/03/RIED5890.webp?w=2400&amp;ssl=1 2400w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/03/RIED5890.webp?resize=300%2C300&amp;ssl=1 300w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/03/RIED5890.webp?resize=1024%2C1024&amp;ssl=1 1024w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/03/RIED5890.webp?resize=150%2C150&amp;ssl=1 150w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/03/RIED5890.webp?resize=768%2C768&amp;ssl=1 768w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/03/RIED5890.webp?resize=1536%2C1536&amp;ssl=1 1536w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/03/RIED5890.webp?resize=2048%2C2048&amp;ssl=1 2048w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/03/RIED5890.webp?resize=1080%2C1080&amp;ssl=1 1080w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/03/RIED5890.webp?resize=1280%2C1280&amp;ssl=1 1280w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/03/RIED5890.webp?resize=980%2C980&amp;ssl=1 980w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/03/RIED5890.webp?resize=480%2C480&amp;ssl=1 480w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/03/RIED5890.webp?resize=600%2C600&amp;ssl=1 600w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/03/RIED5890.webp?resize=100%2C100&amp;ssl=1 100w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/03/RIED5890.webp?w=2160&amp;ssl=1 2160w" sizes="(max-width: 767px) 92vw, (max-width: 980px) 80vw, (max-width: 1400px) 60vw, 1200px" data-attachment-id="48849" data-permalink="https://clementemuseum.com/?attachment_id=48849" data-orig-file="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/03/RIED5890.webp?fit=2400%2C2400&amp;ssl=1" data-orig-size="2400,2400" data-comments-opened="0" data-image-title="RIED5890" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/03/RIED5890.webp?fit=1024%2C1024&amp;ssl=1" /><span class="et_overlay"></span></span>		
+<h2 class="woocommerce-loop-product__title">Clemente Head Shirt</h2>
+	<span class="price"><span class="woocommerce-Price-amount amount"><bdi><span class="woocommerce-Price-currencySymbol" translate="no">&#36;</span>40.00</bdi></span></span>
+</a></li>
+<li class="product type-product post-22464 status-publish instock product_cat-featured product_cat-merch has-post-thumbnail featured taxable shipping-taxable purchasable product-type-simple">
+	<a href="https://clementemuseum.com/product/museum-baseball/" class="woocommerce-LoopProduct-link woocommerce-loop-product__link"><span class="et_shop_image"><img loading="lazy" decoding="async" width="300" height="300" src="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2022/04/RIED9314-scaled-1.webp?resize=300%2C300&amp;ssl=1" class="attachment-woocommerce_thumbnail size-woocommerce_thumbnail" alt="Clemente Museum Baseball" srcset="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2022/04/RIED9314-scaled-1.webp?resize=150%2C150&amp;ssl=1 150w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2022/04/RIED9314-scaled-1.webp?resize=300%2C300&amp;ssl=1 300w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2022/04/RIED9314-scaled-1.webp?resize=100%2C100&amp;ssl=1 100w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2022/04/RIED9314-scaled-1.webp?zoom=2&amp;resize=300%2C300&amp;ssl=1 600w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2022/04/RIED9314-scaled-1.webp?zoom=3&amp;resize=300%2C300&amp;ssl=1 900w" sizes="(max-width: 767px) 92vw, (max-width: 980px) 80vw, (max-width: 1400px) 60vw, 1200px" data-attachment-id="36627" data-permalink="https://clementemuseum.com/?attachment_id=36627" data-orig-file="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2022/04/RIED9314-scaled-1.webp?fit=2560%2C1707&amp;ssl=1" data-orig-size="2560,1707" data-comments-opened="0" data-image-title="RIED9314-scaled" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2022/04/RIED9314-scaled-1.webp?fit=1024%2C683&amp;ssl=1" /><span class="et_overlay"></span></span>		
+<h2 class="woocommerce-loop-product__title">Clemente Museum Baseball</h2>
+	<span class="price"><span class="woocommerce-Price-amount amount"><bdi><span class="woocommerce-Price-currencySymbol" translate="no">&#36;</span>8.00</bdi></span></span>
+</a></li>
+<li class="product type-product post-49646 status-publish last instock product_cat-featured product_cat-merch has-post-thumbnail taxable shipping-taxable purchasable product-type-variable">
+	<a href="https://clementemuseum.com/product/puzzle/" class="woocommerce-LoopProduct-link woocommerce-loop-product__link"><span class="et_shop_image"><img loading="lazy" decoding="async" width="300" height="300" src="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/04/Puzzle-scaled.webp?resize=300%2C300&amp;ssl=1" class="attachment-woocommerce_thumbnail size-woocommerce_thumbnail" alt="Clemente Museum Puzzle" srcset="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/04/Puzzle-scaled.webp?resize=150%2C150&amp;ssl=1 150w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/04/Puzzle-scaled.webp?resize=300%2C300&amp;ssl=1 300w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/04/Puzzle-scaled.webp?resize=100%2C100&amp;ssl=1 100w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/04/Puzzle-scaled.webp?zoom=2&amp;resize=300%2C300&amp;ssl=1 600w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/04/Puzzle-scaled.webp?zoom=3&amp;resize=300%2C300&amp;ssl=1 900w" sizes="(max-width: 767px) 92vw, (max-width: 980px) 80vw, (max-width: 1400px) 60vw, 1200px" data-attachment-id="49648" data-permalink="https://clementemuseum.com/?attachment_id=49648" data-orig-file="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/04/Puzzle-scaled.webp?fit=2560%2C2048&amp;ssl=1" data-orig-size="2560,2048" data-comments-opened="0" data-image-title="Puzzle" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/04/Puzzle-scaled.webp?fit=1024%2C819&amp;ssl=1" /><span class="et_overlay"></span></span>		
+<h2 class="woocommerce-loop-product__title">Clemente Museum Puzzle</h2>
+	<span class="price"><span class="woocommerce-Price-amount amount"><bdi><span class="woocommerce-Price-currencySymbol" translate="no">&#36;</span>30.00</bdi></span></span>
+</a></li>
+<li class="product type-product post-61986 status-publish first outofstock product_cat-featured product_cat-gift-certificate product_cat-merch has-post-thumbnail purchasable product-type-simple">
+	<a href="https://clementemuseum.com/product/holiday-gift-package/" class="woocommerce-LoopProduct-link woocommerce-loop-product__link"><span class="et_shop_image"><img loading="lazy" decoding="async" width="300" height="300" src="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/12/unnamed-scaled.jpg?resize=300%2C300&amp;ssl=1" class="attachment-woocommerce_thumbnail size-woocommerce_thumbnail" alt="Gift Package" srcset="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/12/unnamed-scaled.jpg?w=2560&amp;ssl=1 2560w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/12/unnamed-scaled.jpg?resize=300%2C300&amp;ssl=1 300w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/12/unnamed-scaled.jpg?resize=1024%2C1024&amp;ssl=1 1024w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/12/unnamed-scaled.jpg?resize=150%2C150&amp;ssl=1 150w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/12/unnamed-scaled.jpg?resize=768%2C768&amp;ssl=1 768w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/12/unnamed-scaled.jpg?resize=1536%2C1536&amp;ssl=1 1536w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/12/unnamed-scaled.jpg?resize=2048%2C2048&amp;ssl=1 2048w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/12/unnamed-scaled.jpg?resize=1080%2C1080&amp;ssl=1 1080w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/12/unnamed-scaled.jpg?resize=1280%2C1280&amp;ssl=1 1280w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/12/unnamed-scaled.jpg?resize=980%2C980&amp;ssl=1 980w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/12/unnamed-scaled.jpg?resize=480%2C480&amp;ssl=1 480w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/12/unnamed-scaled.jpg?resize=400%2C400&amp;ssl=1 400w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/12/unnamed-scaled.jpg?resize=600%2C600&amp;ssl=1 600w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/12/unnamed-scaled.jpg?resize=100%2C100&amp;ssl=1 100w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/12/unnamed-scaled.jpg?resize=32%2C32&amp;ssl=1 32w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/12/unnamed-scaled.jpg?w=2160&amp;ssl=1 2160w" sizes="(max-width: 767px) 92vw, (max-width: 980px) 80vw, (max-width: 1400px) 60vw, 1200px" data-attachment-id="61987" data-permalink="https://clementemuseum.com/?attachment_id=61987" data-orig-file="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/12/unnamed-scaled.jpg?fit=2560%2C2560&amp;ssl=1" data-orig-size="2560,2560" data-comments-opened="0" data-image-title="unnamed" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2024/12/unnamed-scaled.jpg?fit=1024%2C1024&amp;ssl=1" /><span class="et_overlay"></span></span><span class="soldoutbadge">Sold Out</span>		
+<h2 class="woocommerce-loop-product__title">Gift Package</h2>
+	<span class="price"><span class="woocommerce-Price-amount amount"><bdi><span class="woocommerce-Price-currencySymbol" translate="no">&#36;</span>60.00</bdi></span></span>
+</a></li>
+<li class="product type-product post-18848 status-publish instock product_cat-featured product_cat-other product_cat-prints has-post-thumbnail taxable shipping-taxable purchasable product-type-simple">
+	<a href="https://clementemuseum.com/product/angel-wings-poster/" class="woocommerce-LoopProduct-link woocommerce-loop-product__link"><span class="et_shop_image"><img loading="lazy" decoding="async" width="300" height="300" src="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2021/11/RIED6942-scaled-1.webp?resize=300%2C300&amp;ssl=1" class="attachment-woocommerce_thumbnail size-woocommerce_thumbnail" alt="Angel Wings Poster" srcset="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2021/11/RIED6942-scaled-1.webp?resize=150%2C150&amp;ssl=1 150w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2021/11/RIED6942-scaled-1.webp?resize=300%2C300&amp;ssl=1 300w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2021/11/RIED6942-scaled-1.webp?resize=100%2C100&amp;ssl=1 100w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2021/11/RIED6942-scaled-1.webp?zoom=2&amp;resize=300%2C300&amp;ssl=1 600w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2021/11/RIED6942-scaled-1.webp?zoom=3&amp;resize=300%2C300&amp;ssl=1 900w" sizes="(max-width: 767px) 92vw, (max-width: 980px) 80vw, (max-width: 1400px) 60vw, 1200px" data-attachment-id="36868" data-permalink="https://clementemuseum.com/?attachment_id=36868" data-orig-file="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2021/11/RIED6942-scaled-1.webp?fit=1707%2C2560&amp;ssl=1" data-orig-size="1707,2560" data-comments-opened="0" data-image-title="RIED6942-scaled" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2021/11/RIED6942-scaled-1.webp?fit=683%2C1024&amp;ssl=1" /><span class="et_overlay"></span></span>		
+<h2 class="woocommerce-loop-product__title">Angel Wings Poster</h2>
+	<span class="price"><span class="woocommerce-Price-amount amount"><bdi><span class="woocommerce-Price-currencySymbol" translate="no">&#36;</span>21.00</bdi></span></span>
+</a></li>
+<li class="product type-product post-84773 status-publish last instock product_cat-featured product_cat-le product_cat-tees has-post-thumbnail purchasable product-type-variable">
+	<a href="https://clementemuseum.com/product/2026-nfl-draft-week-special-black-gold-21/" class="woocommerce-LoopProduct-link woocommerce-loop-product__link"><span class="et_shop_image"><img loading="lazy" decoding="async" width="300" height="300" src="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2026/04/0.jpg?resize=300%2C300&amp;ssl=1" class="attachment-woocommerce_thumbnail size-woocommerce_thumbnail" alt="2026 NFL Draft Week Special! Black/Gold 21" srcset="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2026/04/0.jpg?w=1280&amp;ssl=1 1280w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2026/04/0.jpg?resize=300%2C300&amp;ssl=1 300w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2026/04/0.jpg?resize=1024%2C1024&amp;ssl=1 1024w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2026/04/0.jpg?resize=150%2C150&amp;ssl=1 150w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2026/04/0.jpg?resize=768%2C768&amp;ssl=1 768w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2026/04/0.jpg?resize=1080%2C1080&amp;ssl=1 1080w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2026/04/0.jpg?resize=980%2C980&amp;ssl=1 980w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2026/04/0.jpg?resize=480%2C480&amp;ssl=1 480w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2026/04/0.jpg?resize=600%2C600&amp;ssl=1 600w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2026/04/0.jpg?resize=100%2C100&amp;ssl=1 100w, https://i0.wp.com/clementemuseum.com/wp-content/uploads/2026/04/0.jpg?resize=32%2C32&amp;ssl=1 32w" sizes="(max-width: 767px) 92vw, (max-width: 980px) 80vw, (max-width: 1400px) 60vw, 1200px" data-attachment-id="84780" data-permalink="https://clementemuseum.com/?attachment_id=84780" data-orig-file="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2026/04/0.jpg?fit=1280%2C1280&amp;ssl=1" data-orig-size="1280,1280" data-comments-opened="0" data-image-title="0" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/clementemuseum.com/wp-content/uploads/2026/04/0.jpg?fit=1024%2C1024&amp;ssl=1" /><span class="et_overlay"></span></span>		
+<h2 class="woocommerce-loop-product__title">2026 NFL Draft Week Special! Black/Gold 21</h2>
+	<span class="price"><span class="woocommerce-Price-amount amount"><bdi><span class="woocommerce-Price-currencySymbol" translate="no">&#36;</span>30.00</bdi></span></span>
+</a></li>
+</ul>
+</div></div>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div><div class="et_pb_row et_pb_row_8">
+				<div class="et_pb_column et_pb_column_4_4 et_pb_column_14  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_button_module_wrapper et_pb_button_0_wrapper et_pb_button_alignment_center et_pb_module ">
+				<a class="et_pb_button et_pb_button_0 et_pb_bg_layout_light" href="/store">Store</a>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div>
+				
+				
+			</div><div class="et_pb_section et_pb_section_9 et_section_regular" >
+				
+				
+				
+				
+				
+				
+				<div class="et_pb_row et_pb_row_9">
+				<div class="et_pb_column et_pb_column_4_4 et_pb_column_15  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_image et_pb_image_6">
+				
+				
+				
+				
+				<a href="https://www.visitpa.com" target="_blank"><span class="et_pb_image_wrap "><img decoding="async" src="https://clementemuseum.com/wp-content/uploads/2025/02/Flag-Icon-Full-Color-Variation-2.svg" alt="visitPA" title="visitPA" class="wp-image-64083" /></span></a>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div>
+				
+				
+			</div>		</div>
+	</div>
+						</div>
+
+				
+				</article>
+
+			
+
+</div>
+
+
+			<footer id="main-footer">
+				
+
+		
+				<div id="footer-bottom">
+					<div class="container clearfix">
+
+						<div id="blb-footerL">
+														<div id='minifooterleft-menu'>
+								<div class="minifooterleftcontainer">
+								<ul id="menu-footer-left" class="bottom-nav"><li id="menu-item-367" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-367"><a href="https://clementemuseum.com/contact/">Contact</a></li>
+<li id="menu-item-26086" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-26086"><a href="https://enginehouse25.com">Rent The Space</a></li>
+<li id="menu-item-613" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-613"><a href="https://clementemuseum.com/faqs/">FAQs</a></li>
+<li id="menu-item-12536" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-privacy-policy menu-item-12536"><a rel="privacy-policy" href="https://clementemuseum.com/privacy-policy/">Privacy Policy</a></li>
+<li id="menu-item-12537" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-12537"><a href="https://clementemuseum.com/terms/">Terms &#038; Conditions</a></li>
+<li id="menu-item-19710" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-19710"><a href="https://clementemuseum.com/shipping-and-returns/">Shipping &#038; Returns</a></li>
+<li id="menu-item-59463" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-59463"><a href="https://clementemuseum.com/auction/">Auction</a></li>
+<li id="menu-item-830" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-830"><a href="https://clementemuseum.com/my-account/">My account</a></li>
+<li><a rel="nofollow" href="https://clementemuseum.com/wp-login.php?redirect_to=index.php">Log in</a></li></ul>								</div>
+							</div>
+							
+							<div id="footercreditsdesktop"><div id="footer-info">©2025 The Clemente Museum</div></div>
+						</div><!-- .blb-footerL -->
+
+						<div id="blb-footerR">
+							
+							<ul class="et-social-icons">
+
+	<li class="et-social-icon et-social-facebook">
+		<a href="https://www.facebook.com/The-Roberto-Clemente-Museum-47106323819/" target="_blank" class="icon" aria-label="Facebook">
+			<span>Facebook</span>
+		</a>
+	</li>
+	<li class="et-social-icon et-social-twitter">
+		<a href="https://twitter.com/ClementeMuseum" target="_blank" class="icon" aria-label="Twitter">
+			<span>Twitter</span>
+		</a>
+	</li>
+	
+
+	<li class="et-social-icon et-social-instagram">
+		<a href="https://www.instagram.com/theclementemuseum/" target="_blank" class="icon" aria-label="Instagram">
+			<span>Instagram</span>
+		</a>
+	</li>
+	
+	
+
+</ul>
+							<div id="footercreditsmobile"><div id="footer-info">©2025 The Clemente Museum</div></div>
+						</div><!-- .blb-footerR -->
+
+					</div>	<!-- .container -->
+				</div>
+			</footer> <!-- #main-footer -->
+		</div> <!-- #et-main-area -->
+
+
+	</div> <!-- #page-container -->
+
+	<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/Divi-child/*","/wp-content/themes/Divi/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+		<script>
+		( function ( body ) {
+			'use strict';
+			body.className = body.className.replace( /\btribe-no-js\b/, 'tribe-js' );
+		} )( document.body );
+		</script>
+		<div 
+	id="pum-58780" 
+	role="dialog" 
+	aria-modal="false"
+	aria-labelledby="pum_popup_title_58780"
+	class="pum pum-overlay pum-theme-326 pum-theme-default-theme popmake-overlay pum-click-to-close click_open" 
+	data-popmake="{&quot;id&quot;:58780,&quot;slug&quot;:&quot;classroom-visit&quot;,&quot;theme_id&quot;:326,&quot;cookies&quot;:[],&quot;triggers&quot;:[{&quot;type&quot;:&quot;click_open&quot;,&quot;settings&quot;:{&quot;cookie_name&quot;:&quot;&quot;,&quot;extra_selectors&quot;:&quot;.classroom-visit-popup&quot;}},{&quot;type&quot;:&quot;click_open&quot;,&quot;settings&quot;:{&quot;cookie_name&quot;:&quot;&quot;,&quot;extra_selectors&quot;:&quot;a[href*=\&quot;classroom-visit-popup\&quot;]&quot;}}],&quot;mobile_disabled&quot;:null,&quot;tablet_disabled&quot;:null,&quot;meta&quot;:{&quot;display&quot;:{&quot;stackable&quot;:false,&quot;overlay_disabled&quot;:false,&quot;scrollable_content&quot;:false,&quot;disable_reposition&quot;:false,&quot;size&quot;:&quot;normal&quot;,&quot;responsive_min_width&quot;:&quot;0%&quot;,&quot;responsive_min_width_unit&quot;:false,&quot;responsive_max_width&quot;:&quot;100%&quot;,&quot;responsive_max_width_unit&quot;:false,&quot;custom_width&quot;:&quot;640px&quot;,&quot;custom_width_unit&quot;:false,&quot;custom_height&quot;:&quot;380px&quot;,&quot;custom_height_unit&quot;:false,&quot;custom_height_auto&quot;:false,&quot;location&quot;:&quot;center top&quot;,&quot;position_from_trigger&quot;:false,&quot;position_top&quot;:&quot;100&quot;,&quot;position_left&quot;:&quot;0&quot;,&quot;position_bottom&quot;:&quot;0&quot;,&quot;position_right&quot;:&quot;0&quot;,&quot;position_fixed&quot;:false,&quot;animation_type&quot;:&quot;fade&quot;,&quot;animation_speed&quot;:&quot;350&quot;,&quot;animation_origin&quot;:&quot;center top&quot;,&quot;overlay_zindex&quot;:false,&quot;zindex&quot;:&quot;1999999999&quot;},&quot;close&quot;:{&quot;text&quot;:&quot;&quot;,&quot;button_delay&quot;:&quot;0&quot;,&quot;overlay_click&quot;:&quot;1&quot;,&quot;esc_press&quot;:&quot;1&quot;,&quot;f4_press&quot;:&quot;1&quot;},&quot;click_open&quot;:[]}}">
+
+	<div id="popmake-58780" class="pum-container popmake theme-326 pum-responsive pum-responsive-normal responsive size-normal">
+
+				
+							<div id="pum_popup_title_58780" class="pum-title popmake-title">
+				Classroom Visit			</div>
+		
+		
+				<div class="pum-content popmake-content" tabindex="0">
+			<div class="et_pb_section et_pb_section_0 et_section_regular" >
+				
+				
+				
+				
+				
+				
+				<div class="et_pb_row et_pb_row_0">
+				<div class="et_pb_column et_pb_column_4_4 et_pb_column_0  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_text et_pb_text_0  et_pb_text_align_left et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner"><p>Fill out the form below and we will get back to you! Please include a preferred date and time as well as any additional requests.</p></div>
+			</div><div class="et_pb_module et_pb_code et_pb_code_0">
+				
+				
+				
+				
+				<div class="et_pb_code_inner">
+                <div class='gf_browser_chrome gform_wrapper gform_legacy_markup_wrapper gform-theme--no-framework' data-form-theme='legacy' data-form-index='0' id='gform_wrapper_8' >
+                        <div class='gform_heading'>
+                            <p class='gform_description'></p>
+                        </div><form method='post' enctype='multipart/form-data'  id='gform_8'  action='/' data-formid='8' novalidate>
+                        <div class='gform-body gform_body'><ul id='gform_fields_8' class='gform_fields top_label form_sublabel_below description_below validation_below' data-column-layout='fill'><li id="field_8_1" class="gfield gfield--type-name gfield--input-type-name gfield_contains_required field_sublabel_hidden_label gfield--no-description field_description_below field_validation_below gfield_visibility_visible" data-group-id="00f91f75" data-field-span="12"><label id='gfield_label_8_1' class='gfield_label gform-field-label gfield_label_before_complex' ><span class='gform-field-label__text'>Name</span><span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_complex ginput_container ginput_container--name no_prefix has_first_name no_middle_name has_last_name no_suffix gf_name_has_2 ginput_container_name gform-grid-row' id='input_8_1'>
+                            
+                            <span id='input_8_1_3_container' class='name_first gform-grid-col gform-grid-col--size-auto' >
+                                                    <input type='text' name='input_1.3' id='input_8_1_3' value=''   aria-required='true'   placeholder='First'  aria-labelledby="input_8_1_3_label gfield_label_8_1"/>
+                                                    <label for='input_8_1_3' id='input_8_1_3_label' class='gform-field-label gform-field-label--type-sub hidden_sub_label screen-reader-text'>First</label>
+                                                </span>
+                            
+                            <span id='input_8_1_6_container' class='name_last gform-grid-col gform-grid-col--size-auto' >
+                                                    <input type='text' name='input_1.6' id='input_8_1_6' value=''   aria-required='true'   placeholder='Last'  />
+                                                    <label for='input_8_1_6' id='input_8_1_6_label' class='gform-field-label gform-field-label--type-sub hidden_sub_label screen-reader-text'>Last</label>
+                                                </span>
+                            
+                        </div></li><li id="field_8_2" class="gfield gfield--type-email gfield--input-type-email gfield--width-full gfield_contains_required field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible" data-group-id="d2714e1b" data-field-span="12"><label id='gfield_label_8_2' class='gfield_label gform-field-label' for='input_8_2'><span class='gform-field-label__text'>Email</span><span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_email'>
+                            <input name='input_2' id='input_8_2' type='email' value='' class='large'    aria-required="true" aria-invalid="false"  />
+                        </div></li><li id="field_8_6" class="gfield gfield--type-text gfield--input-type-text gfield--width-full gfield_contains_required field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible" data-group-id="003401e0" data-field-span="12"><label id='gfield_label_8_6' class='gfield_label gform-field-label' for='input_8_6'><span class='gform-field-label__text'>School/Organization Name</span><span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_text'><input name='input_6' id='input_8_6' type='text' value='' class='large'     aria-required="true" aria-invalid="false"   /></div></li><li id="field_8_8" class="gfield gfield--type-number gfield--input-type-number gfield--width-full gf_left_third gfield_contains_required field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible" data-group-id="b99cd092" data-field-span="12"><label id='gfield_label_8_8' class='gfield_label gform-field-label' for='input_8_8'><span class='gform-field-label__text'>Classroom size (# of students)</span><span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_number'><input name='input_8' id='input_8_8' type='number' step='any'   value='' class='large'     aria-required="true" aria-invalid="false"  /></div></li><li id="field_8_12" class="gfield gfield--type-text gfield--input-type-text gfield--width-full gf_middle_third gfield_contains_required field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible" data-group-id="03235dd4" data-field-span="12"><label id='gfield_label_8_12' class='gfield_label gform-field-label' for='input_8_12'><span class='gform-field-label__text'>Grade Level</span><span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_text'><input name='input_12' id='input_8_12' type='text' value='' class='large'     aria-required="true" aria-invalid="false"   /></div></li><li id="field_8_10" class="gfield gfield--type-date gfield--input-type-date gfield--input-type-datepicker gfield--datepicker-default-icon gfield--width-full gf_left_third gfield_contains_required field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible" data-group-id="2b6f8a85" data-field-span="12"><label id='gfield_label_8_10' class='gfield_label gform-field-label' for='input_8_10'><span class='gform-field-label__text'>Desired Date</span><span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_date'>
+					<input
+					placeholder='mm/dd/yyyy'
+					id='input_8_10'
+					class='datepicker gform-datepicker mdy datepicker_with_icon gdatepicker_with_icon'
+					type='text'
+					name='input_10'
+					value=''
+					 
+					aria-invalid="false" 
+					aria-required="true"
+					 
+					
+					data-mask="99/99/9999"
+					/>
+				<kbd id='keyboardHint_input_8_10' hidden class='down'></kbd>
+				<button type='button' id='datepicker_toggle_input_8_10' class='gform-datepicker-toggle gform-datepicker-toggle--default accCalendar aria-date-picker gform-button gform-theme-button gform-theme-button--simple gform-theme-button--simple-in-ctrl' aria-expanded='false' aria-controls='input_8_10' aria-label='Desired Date: Choose date on calendar' >
+							<span class="gform-calendar-icon gform-datepicker-toggle-icon gform-datepicker-toggle-icon--default dashicons dashicons-calendar-alt" aria-hidden="true"></span>
+						</button>
+			</div></li><li id="field_8_11" class="gfield gfield--type-time gfield--input-type-time gfield--width-full gf_middle_third gfield_contains_required field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible" data-group-id="dcfc0a01" data-field-span="12"><label id='gfield_label_8_11' class='gfield_label gform-field-label gfield_label_before_complex' ><span class='gform-field-label__text'>Desired Time</span><span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class="ginput_container ginput_complex gform-grid-row"><div class="clear-multi">
+                        <div class='gfield_time_hour ginput_container ginput_container_time gform-grid-col' id='input_8_11'>
+                            <input type='number' name='input_11[]' id='input_8_11_1' value=''  min='0' max='12' step='1'  placeholder='HH' aria-required='true'    aria-labelledby="input_8_11_1_label gfield_label_8_11"/> <i>:</i>
+                            <label class='gform-field-label gform-field-label--type-sub hour_label screen-reader-text' for='input_8_11_1' id='input_8_11_1_label'>Hours</label>
+                        </div>
+                        
+                        <div class='gfield_time_minute ginput_container ginput_container_time gform-grid-col'>
+                            <input type='number' name='input_11[]' id='input_8_11_2' value=''  min='0' max='59' step='1'  placeholder='MM' aria-required='true'  />
+                            <label class='gform-field-label gform-field-label--type-sub minute_label screen-reader-text' for='input_8_11_2' id='input_8_11_2_label'>Minutes</label>
+                        </div>
+                        <div class='gfield_time_ampm ginput_container ginput_container_time above gform-grid-col' >
+                                
+                                <select name='input_11[]' id='input_8_11_3'  >
+                                    <option value='am' >AM</option>
+                                    <option value='pm' >PM</option>
+                                </select>
+                                <label class='gform-field-label gform-field-label--type-sub am_pm_label screen-reader-text' for='input_8_11_3'>AM/PM</label>
+                           </div>
+                    </div></div></li><li id="field_8_3" class="gfield gfield--type-textarea gfield--input-type-textarea field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible" data-group-id="bfc77f1f" data-field-span="12"><label id='gfield_label_8_3' class='gfield_label gform-field-label' for='input_8_3'><span class='gform-field-label__text'>Additional info</span></label><div class='ginput_container ginput_container_textarea'><textarea name='input_3' id='input_8_3' class='textarea large'      aria-invalid="false"   rows='10' cols='50'></textarea></div></li><li id="field_8_4" class="gfield gfield--type-checkbox gfield--type-choice gfield--input-type-checkbox field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible gfield--choice-align-vertical" data-group-id="2365cae9" data-field-span="12"><label id='gfield_label_8_4' class='gfield_label gform-field-label gfield_label_before_complex' ><span class='gform-field-label__text'>Mailing List</span></label><div class='ginput_container ginput_container_checkbox'><ul class='gfield_checkbox' id='input_8_4'><li class='gchoice gchoice_8_4_1'>
+								<input class='gfield-choice-input' name='input_4.1' type='checkbox'  value='Please add me to the Clemente Museum mailing list' checked='checked' id='choice_8_4_1'    aria-labelledby="label_8_4_1 gfield_label_8_4"/>
+								<label for='choice_8_4_1' id='label_8_4_1' class='gform-field-label gform-field-label--type-inline'>Please add me to the Clemente Museum mailing list</label>
+							</li></ul></div></li></ul></div>
+        <div class='gform-footer gform_footer top_label'> <button type='submit' id='gform_submit_button_8' class='gform_button button' onclick='gform.submission.handleButtonClick(this);' data-submission-type='submit' >Submit</button> 
+            <input type='hidden' class='gform_hidden' name='gform_submission_method' data-js='gform_submission_method_8' value='postback' />
+            <input type='hidden' class='gform_hidden' name='gform_theme' data-js='gform_theme_8' id='gform_theme_8' value='legacy' />
+            <input type='hidden' class='gform_hidden' name='gform_style_settings' data-js='gform_style_settings_8' id='gform_style_settings_8' value='[]' />
+            <input type='hidden' class='gform_hidden' name='is_submit_8' value='1' />
+            <input type='hidden' class='gform_hidden' name='gform_submit' value='8' />
+            
+            <input type='hidden' class='gform_hidden' name='gform_currency' data-currency='USD' value='nBoIPp8rSTlLmT9bvhmoyYU0NNIHGpLiuGf/lW6tz6jDYYGKnxhm8ACj+ygAX3bQYVTXa7um8cr+X5uNxkTmSWqltMPk7FfP1ror6cmnCRjNi0A=' />
+            <input type='hidden' class='gform_hidden' name='gform_unique_id' value='' />
+            <input type='hidden' class='gform_hidden' name='state_8' value='WyJ7XCJnZm9ybV9zdWJtaXNzaW9uX21ldGhvZFwiOltcIjA1OWJjMzliZTcxZWVjYWNmMDQwMzZiZGMyYWViYjY2XCIsXCIzYzBjMDBjODEzNDIyNzE0MTE1MDMxYmJiNDVmMzA3YlwiXSxcImdmb3JtX3RoZW1lXCI6XCJkMmNhYmJmMzgxNDhlOTI3ZDA0YTdkYTExZTM4NjA1MlwiLFwiZ2Zvcm1fc3R5bGVfc2V0dGluZ3NcIjpcImY3ZmI1NWZlYTUzZDVhNDk0OGUwNzViMGExMzM3MjA2XCIsXCJmb3JtX2lkXCI6XCIxMThiOWJkOGQyMTY1MGE4NDAwM2U0YjE0NGVhYTdkNVwiLFwidXJsXCI6XCJmNzU2NmYwZWE1ZDlkYzhlYTFhMmI3MGFlYWFlYmQwMlwiLFwic3RhdGVfdGltZXN0YW1wXCI6XCI5ZWU5Y2NiZWFhZTA3Njc5ODliMWVhYzEwNTdkN2ZjNVwifSIsIjk0ZmI5ZTUwNWVjNjU2MjQ0ZmI2NmRkM2IwZmZlNzUxIiwxNzkyOTU2MTM1XQ==' />
+            <input type='hidden' autocomplete='off' class='gform_hidden' name='gform_target_page_number_8' id='gform_target_page_number_8' value='0' />
+            <input type='hidden' autocomplete='off' class='gform_hidden' name='gform_source_page_number_8' id='gform_source_page_number_8' value='1' />
+            <input type='hidden' name='gform_field_values' value='' />
+            
+        </div>
+                        <p style="display: none !important;" class="akismet-fields-container" data-prefix="ak_"><label>&#916;<textarea name="ak_hp_textarea" cols="45" rows="8" maxlength="100"></textarea></label><input type="hidden" id="ak_js_1" name="ak_js" value="97"/><script>
+document.getElementById( "ak_js_1" ).setAttribute( "value", ( new Date() ).getTime() );
+</script>
+</p></form>
+                        </div></div>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div>
+				
+				
+			</div>
+		</div>
+
+				
+							<button type="button" class="pum-close popmake-close" aria-label="Close">
+			CLOSE			</button>
+		
+	</div>
+
+</div>
+<div 
+	id="pum-58690" 
+	role="dialog" 
+	aria-modal="false"
+	aria-labelledby="pum_popup_title_58690"
+	class="pum pum-overlay pum-theme-326 pum-theme-default-theme popmake-overlay pum-click-to-close click_open" 
+	data-popmake="{&quot;id&quot;:58690,&quot;slug&quot;:&quot;education-tour&quot;,&quot;theme_id&quot;:326,&quot;cookies&quot;:[],&quot;triggers&quot;:[{&quot;type&quot;:&quot;click_open&quot;,&quot;settings&quot;:{&quot;cookie_name&quot;:&quot;&quot;,&quot;extra_selectors&quot;:&quot;.education-popup&quot;}},{&quot;type&quot;:&quot;click_open&quot;,&quot;settings&quot;:{&quot;cookie_name&quot;:&quot;&quot;,&quot;extra_selectors&quot;:&quot;a[href*=\&quot;education-popup\&quot;]&quot;}}],&quot;mobile_disabled&quot;:null,&quot;tablet_disabled&quot;:null,&quot;meta&quot;:{&quot;display&quot;:{&quot;stackable&quot;:false,&quot;overlay_disabled&quot;:false,&quot;scrollable_content&quot;:false,&quot;disable_reposition&quot;:false,&quot;size&quot;:&quot;normal&quot;,&quot;responsive_min_width&quot;:&quot;0%&quot;,&quot;responsive_min_width_unit&quot;:false,&quot;responsive_max_width&quot;:&quot;100%&quot;,&quot;responsive_max_width_unit&quot;:false,&quot;custom_width&quot;:&quot;640px&quot;,&quot;custom_width_unit&quot;:false,&quot;custom_height&quot;:&quot;380px&quot;,&quot;custom_height_unit&quot;:false,&quot;custom_height_auto&quot;:false,&quot;location&quot;:&quot;center top&quot;,&quot;position_from_trigger&quot;:false,&quot;position_top&quot;:&quot;100&quot;,&quot;position_left&quot;:&quot;0&quot;,&quot;position_bottom&quot;:&quot;0&quot;,&quot;position_right&quot;:&quot;0&quot;,&quot;position_fixed&quot;:false,&quot;animation_type&quot;:&quot;fade&quot;,&quot;animation_speed&quot;:&quot;350&quot;,&quot;animation_origin&quot;:&quot;center top&quot;,&quot;overlay_zindex&quot;:false,&quot;zindex&quot;:&quot;1999999999&quot;},&quot;close&quot;:{&quot;text&quot;:&quot;&quot;,&quot;button_delay&quot;:&quot;0&quot;,&quot;overlay_click&quot;:&quot;1&quot;,&quot;esc_press&quot;:&quot;1&quot;,&quot;f4_press&quot;:&quot;1&quot;},&quot;click_open&quot;:[]}}">
+
+	<div id="popmake-58690" class="pum-container popmake theme-326 pum-responsive pum-responsive-normal responsive size-normal">
+
+				
+							<div id="pum_popup_title_58690" class="pum-title popmake-title">
+				School and community youth organization tours			</div>
+		
+		
+				<div class="pum-content popmake-content" tabindex="0">
+			<div class="et_pb_section et_pb_section_1 et_section_regular" >
+				
+				
+				
+				
+				
+				
+				<div class="et_pb_row et_pb_row_1">
+				<div class="et_pb_column et_pb_column_4_4 et_pb_column_1  et_pb_css_mix_blend_mode_passthrough et-last-child">
+				
+				
+				
+				
+				<div class="et_pb_module et_pb_text et_pb_text_1  et_pb_text_align_left et_pb_bg_layout_light">
+				
+				
+				
+				
+				<div class="et_pb_text_inner">Fill out the form below and we will get back to you! Please include a preferred date and time as well as any additional requests.</div>
+			</div><div class="et_pb_module et_pb_code et_pb_code_1">
+				
+				
+				
+				
+				<div class="et_pb_code_inner">
+                <div class='gf_browser_chrome gform_wrapper gform_legacy_markup_wrapper gform-theme--no-framework' data-form-theme='legacy' data-form-index='0' id='gform_wrapper_7' >
+                        <div class='gform_heading'>
+                            <p class='gform_description'></p>
+                        </div><form method='post' enctype='multipart/form-data'  id='gform_7'  action='/' data-formid='7' novalidate>
+                        <div class='gform-body gform_body'><ul id='gform_fields_7' class='gform_fields top_label form_sublabel_below description_below validation_below' data-column-layout='fill'><li id="field_7_1" class="gfield gfield--type-name gfield--input-type-name gfield_contains_required field_sublabel_hidden_label gfield--no-description field_description_below field_validation_below gfield_visibility_visible" data-group-id="c08d5077" data-field-span="12"><label id='gfield_label_7_1' class='gfield_label gform-field-label gfield_label_before_complex' ><span class='gform-field-label__text'>Name</span><span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_complex ginput_container ginput_container--name no_prefix has_first_name no_middle_name has_last_name no_suffix gf_name_has_2 ginput_container_name gform-grid-row' id='input_7_1'>
+                            
+                            <span id='input_7_1_3_container' class='name_first gform-grid-col gform-grid-col--size-auto' >
+                                                    <input type='text' name='input_1.3' id='input_7_1_3' value=''   aria-required='true'   placeholder='First'  aria-labelledby="input_7_1_3_label gfield_label_7_1"/>
+                                                    <label for='input_7_1_3' id='input_7_1_3_label' class='gform-field-label gform-field-label--type-sub hidden_sub_label screen-reader-text'>First</label>
+                                                </span>
+                            
+                            <span id='input_7_1_6_container' class='name_last gform-grid-col gform-grid-col--size-auto' >
+                                                    <input type='text' name='input_1.6' id='input_7_1_6' value=''   aria-required='true'   placeholder='Last'  />
+                                                    <label for='input_7_1_6' id='input_7_1_6_label' class='gform-field-label gform-field-label--type-sub hidden_sub_label screen-reader-text'>Last</label>
+                                                </span>
+                            
+                        </div></li><li id="field_7_2" class="gfield gfield--type-email gfield--input-type-email gfield--width-full gfield_contains_required field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible" data-group-id="9d40114b" data-field-span="12"><label id='gfield_label_7_2' class='gfield_label gform-field-label' for='input_7_2'><span class='gform-field-label__text'>Email</span><span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_email'>
+                            <input name='input_2' id='input_7_2' type='email' value='' class='large'    aria-required="true" aria-invalid="false"  />
+                        </div></li><li id="field_7_7" class="gfield gfield--type-radio gfield--type-choice gfield--input-type-radio gfield--width-full gf_list_inline gfield_contains_required field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible gfield--choice-align-vertical" data-group-id="99f15b72" data-field-span="12"><label id='gfield_label_7_7' class='gfield_label gform-field-label' ><span class='gform-field-label__text'>Type of Organization</span><span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_radio'><ul class='gfield_radio' id='input_7_7'>
+			<li class='gchoice gchoice_7_7_0'>
+				<input name='input_7' type='radio' value='School'  id='choice_7_7_0'    />
+				<label for='choice_7_7_0' id='label_7_7_0' class='gform-field-label gform-field-label--type-inline'>School</label>
+			</li>
+			<li class='gchoice gchoice_7_7_1'>
+				<input name='input_7' type='radio' value='Nonprofit'  id='choice_7_7_1'    />
+				<label for='choice_7_7_1' id='label_7_7_1' class='gform-field-label gform-field-label--type-inline'>Nonprofit</label>
+			</li></ul></div></li><li id="field_7_6" class="gfield gfield--type-text gfield--input-type-text gfield--width-full gfield_contains_required field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible" data-group-id="a36efc02" data-field-span="12"><label id='gfield_label_7_6' class='gfield_label gform-field-label' for='input_7_6'><span class='gform-field-label__text'>Name of Organization</span><span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_text'><input name='input_6' id='input_7_6' type='text' value='' class='large'     aria-required="true" aria-invalid="false"   /></div></li><li id="field_7_8" class="gfield gfield--type-number gfield--input-type-number gfield--width-full gf_left_third gfield_contains_required field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible" data-group-id="22402462" data-field-span="12"><label id='gfield_label_7_8' class='gfield_label gform-field-label' for='input_7_8'><span class='gform-field-label__text'>Number of students/youth</span><span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_number'><input name='input_8' id='input_7_8' type='number' step='any'   value='' class='large'     aria-required="true" aria-invalid="false"  /></div></li><li id="field_7_12" class="gfield gfield--type-text gfield--input-type-text gfield--width-full gf_middle_third gfield_contains_required field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible" data-group-id="2c706f3a" data-field-span="12"><label id='gfield_label_7_12' class='gfield_label gform-field-label' for='input_7_12'><span class='gform-field-label__text'>Age Range</span><span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_text'><input name='input_12' id='input_7_12' type='text' value='' class='large'     aria-required="true" aria-invalid="false"   /></div></li><li id="field_7_9" class="gfield gfield--type-number gfield--input-type-number gfield--width-full gf_right_third gfield_contains_required field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible" data-group-id="319c4aff" data-field-span="12"><label id='gfield_label_7_9' class='gfield_label gform-field-label' for='input_7_9'><span class='gform-field-label__text'>Number of chaperones</span><span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_number'><input name='input_9' id='input_7_9' type='number' step='any'   value='' class='large'     aria-required="true" aria-invalid="false"  /></div></li><li id="field_7_10" class="gfield gfield--type-date gfield--input-type-date gfield--input-type-datepicker gfield--datepicker-default-icon gfield--width-full gf_left_third gfield_contains_required field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible" data-group-id="5be4d4aa" data-field-span="12"><label id='gfield_label_7_10' class='gfield_label gform-field-label' for='input_7_10'><span class='gform-field-label__text'>Desired Date</span><span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_date'>
+					<input
+					placeholder='mm/dd/yyyy'
+					id='input_7_10'
+					class='datepicker gform-datepicker mdy datepicker_with_icon gdatepicker_with_icon'
+					type='text'
+					name='input_10'
+					value=''
+					 
+					aria-invalid="false" 
+					aria-required="true"
+					 
+					
+					data-mask="99/99/9999"
+					/>
+				<kbd id='keyboardHint_input_7_10' hidden class='down'></kbd>
+				<button type='button' id='datepicker_toggle_input_7_10' class='gform-datepicker-toggle gform-datepicker-toggle--default accCalendar aria-date-picker gform-button gform-theme-button gform-theme-button--simple gform-theme-button--simple-in-ctrl' aria-expanded='false' aria-controls='input_7_10' aria-label='Desired Date: Choose date on calendar' >
+							<span class="gform-calendar-icon gform-datepicker-toggle-icon gform-datepicker-toggle-icon--default dashicons dashicons-calendar-alt" aria-hidden="true"></span>
+						</button>
+			</div></li><li id="field_7_11" class="gfield gfield--type-time gfield--input-type-time gfield--width-full gf_middle_third gfield_contains_required field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible" data-group-id="3d291dcf" data-field-span="12"><label id='gfield_label_7_11' class='gfield_label gform-field-label gfield_label_before_complex' ><span class='gform-field-label__text'>Desired Time</span><span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class="ginput_container ginput_complex gform-grid-row"><div class="clear-multi">
+                        <div class='gfield_time_hour ginput_container ginput_container_time gform-grid-col' id='input_7_11'>
+                            <input type='number' name='input_11[]' id='input_7_11_1' value=''  min='0' max='12' step='1'  placeholder='HH' aria-required='true'    aria-labelledby="input_7_11_1_label gfield_label_7_11"/> <i>:</i>
+                            <label class='gform-field-label gform-field-label--type-sub hour_label screen-reader-text' for='input_7_11_1' id='input_7_11_1_label'>Hours</label>
+                        </div>
+                        
+                        <div class='gfield_time_minute ginput_container ginput_container_time gform-grid-col'>
+                            <input type='number' name='input_11[]' id='input_7_11_2' value=''  min='0' max='59' step='1'  placeholder='MM' aria-required='true'  />
+                            <label class='gform-field-label gform-field-label--type-sub minute_label screen-reader-text' for='input_7_11_2' id='input_7_11_2_label'>Minutes</label>
+                        </div>
+                        <div class='gfield_time_ampm ginput_container ginput_container_time above gform-grid-col' >
+                                
+                                <select name='input_11[]' id='input_7_11_3'  >
+                                    <option value='am' >AM</option>
+                                    <option value='pm' >PM</option>
+                                </select>
+                                <label class='gform-field-label gform-field-label--type-sub am_pm_label screen-reader-text' for='input_7_11_3'>AM/PM</label>
+                           </div>
+                    </div></div></li><li id="field_7_3" class="gfield gfield--type-textarea gfield--input-type-textarea field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible" data-group-id="f1890567" data-field-span="12"><label id='gfield_label_7_3' class='gfield_label gform-field-label' for='input_7_3'><span class='gform-field-label__text'>Additional info</span></label><div class='ginput_container ginput_container_textarea'><textarea name='input_3' id='input_7_3' class='textarea large'      aria-invalid="false"   rows='10' cols='50'></textarea></div></li><li id="field_7_4" class="gfield gfield--type-checkbox gfield--type-choice gfield--input-type-checkbox field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible gfield--choice-align-vertical" data-group-id="f9660ee3" data-field-span="12"><label id='gfield_label_7_4' class='gfield_label gform-field-label gfield_label_before_complex' ><span class='gform-field-label__text'>Mailing List</span></label><div class='ginput_container ginput_container_checkbox'><ul class='gfield_checkbox' id='input_7_4'><li class='gchoice gchoice_7_4_1'>
+								<input class='gfield-choice-input' name='input_4.1' type='checkbox'  value='Please add me to the Clemente Museum mailing list' checked='checked' id='choice_7_4_1'    aria-labelledby="label_7_4_1 gfield_label_7_4"/>
+								<label for='choice_7_4_1' id='label_7_4_1' class='gform-field-label gform-field-label--type-inline'>Please add me to the Clemente Museum mailing list</label>
+							</li></ul></div></li></ul></div>
+        <div class='gform-footer gform_footer top_label'> <button type='submit' id='gform_submit_button_7' class='gform_button button' onclick='gform.submission.handleButtonClick(this);' data-submission-type='submit' >Submit</button> 
+            <input type='hidden' class='gform_hidden' name='gform_submission_method' data-js='gform_submission_method_7' value='postback' />
+            <input type='hidden' class='gform_hidden' name='gform_theme' data-js='gform_theme_7' id='gform_theme_7' value='legacy' />
+            <input type='hidden' class='gform_hidden' name='gform_style_settings' data-js='gform_style_settings_7' id='gform_style_settings_7' value='[]' />
+            <input type='hidden' class='gform_hidden' name='is_submit_7' value='1' />
+            <input type='hidden' class='gform_hidden' name='gform_submit' value='7' />
+            
+            <input type='hidden' class='gform_hidden' name='gform_currency' data-currency='USD' value='z6Hakym6QUI7qmiCGMOG3zvnEDRuTiYeIEakqb5KZvJlBnMv8NJbn56UVV64H523QwsaOU9DPJxHEW0GBq7lqnGnryMS8rqzDniS+mO8sPNYtXs=' />
+            <input type='hidden' class='gform_hidden' name='gform_unique_id' value='' />
+            <input type='hidden' class='gform_hidden' name='state_7' value='WyJ7XCI3XCI6W1wiOTdlMTQ2NmMzZjg2MWNiM2Q5NmUyYTA0MTQ4M2NmODVcIixcIjYwOWNkZjI2MDM4NjJiYzNiNDQxZDlmYWE3MTFhYjQwXCJdLFwiZ2Zvcm1fc3VibWlzc2lvbl9tZXRob2RcIjpbXCIwNTliYzM5YmU3MWVlY2FjZjA0MDM2YmRjMmFlYmI2NlwiLFwiM2MwYzAwYzgxMzQyMjcxNDExNTAzMWJiYjQ1ZjMwN2JcIl0sXCJnZm9ybV90aGVtZVwiOlwiZDJjYWJiZjM4MTQ4ZTkyN2QwNGE3ZGExMWUzODYwNTJcIixcImdmb3JtX3N0eWxlX3NldHRpbmdzXCI6XCJmN2ZiNTVmZWE1M2Q1YTQ5NDhlMDc1YjBhMTMzNzIwNlwiLFwiZm9ybV9pZFwiOlwiZmI2ZDE4ZjdlNWNjMGUwZDg1NGViZDAzM2U2ZDc3YjdcIixcInVybFwiOlwiZjc1NjZmMGVhNWQ5ZGM4ZWExYTJiNzBhZWFhZWJkMDJcIixcInN0YXRlX3RpbWVzdGFtcFwiOlwiOWVlOWNjYmVhYWUwNzY3OTg5YjFlYWMxMDU3ZDdmYzVcIn0iLCI5ZjgyOTg1NDM5M2FmOWIzNzFmYTAxMmQyYTEzYTE0MiIsMTc5Mjk1NjEzNV0=' />
+            <input type='hidden' autocomplete='off' class='gform_hidden' name='gform_target_page_number_7' id='gform_target_page_number_7' value='0' />
+            <input type='hidden' autocomplete='off' class='gform_hidden' name='gform_source_page_number_7' id='gform_source_page_number_7' value='1' />
+            <input type='hidden' name='gform_field_values' value='' />
+            
+        </div>
+                        <p style="display: none !important;" class="akismet-fields-container" data-prefix="ak_"><label>&#916;<textarea name="ak_hp_textarea" cols="45" rows="8" maxlength="100"></textarea></label><input type="hidden" id="ak_js_2" name="ak_js" value="174"/><script>
+document.getElementById( "ak_js_2" ).setAttribute( "value", ( new Date() ).getTime() );
+</script>
+</p></form>
+                        </div></div>
+			</div>
+			</div>
+				
+				
+				
+				
+			</div>
+				
+				
+			</div>
+		</div>
+
+				
+							<button type="button" class="pum-close popmake-close" aria-label="Close">
+			CLOSE			</button>
+		
+	</div>
+
+</div>
+
+<div class="divilife-wsc-modal">
+
+					<div class="divilife-wsc-basket" style="">
+							<span class="divilife-wsc-items-count">0</span>
+						<span class="divilife-wsc-icon-basket1 divilife-wsc-bki"></span>
+		</div>
+	
+	<div class="divilife-wsc-opac"></div>
+	<div class="divilife-wsc-container">
+		
+
+<div class="divilife-wsc-header">
+		<span class="divilife-wsc-ctxt">Your Cart</span>
+	<span class="divilife-wsc-icon-cross divilife-wsc-close"></span>
+</div>
+
+<div class="divilife-wsc-body">
+
+	
+	<div class="divilife-wsc-content">
+					<span class="divilife-wsc-ecnt">Your cart is empty.</span>
+		
+		<div class="divilife-wsc-updating">
+			<span class="divilife-wsc-icon-spinner2" aria-hidden="true"></span>
+			<span class="divilife-wsc-uopac"></span>
+		</div>
+	</div>
+
+	
+</div>
+
+	<div class="divilife-wsc-footer">
+
+		
+		<div class="divilife-wsc-footer-a">
+			<div class="divilife-wsc-subtotal">
+				<span>Subtotal:</span> <span class="woocommerce-Price-amount amount"><bdi><span class="woocommerce-Price-currencySymbol" translate="no">&#36;</span>0.00</bdi></span>			</div>
+
+							<span class="divilife-wsc-shiptxt">To find out your shipping cost , Please proceed to checkout.</span>
+					</div>
+
+		<div class="divilife-wsc-footer-b">
+			
+						<a href="https://clementemuseum.com/cart/" class="button divilife-wsc-cart btn" style="display: none;">View Cart</a>
+			
+						<a  href="https://clementemuseum.com/checkout/" class="button divilife-wsc-chkt btn" style="display: none;">Checkout</a>
+			
+						<a  href="# " class="button divilife-wsc-cont btn">Continue Shopping</a>
+					</div>
+
+		
+	</div>
+
+	
+</div>	</div>
+</div>
+
+<div class="divilife-wsc-notice-box" style="display: none;">
+	<div>
+	  <span class="divilife-wsc-notice"></span>
+	</div>
+</div><script id="mcjs">!function(c,h,i,m,p){m=c.createElement(h),p=c.getElementsByTagName(h)[0],m.async=1,m.src=i,p.parentNode.insertBefore(m,p)}(document,"script","https://chimpstatic.com/mcjs-connected/js/users/cac40e3b8b4f84174abacc88a/615ff3359be32933dfe5f16aa.js");</script>        <script type="text/javascript">
+        window.mcPixel = window.mcPixel || {};
+        window.mcPixel._handled = {};
+        window.mcPixel.cartId = 't_855a0d5afc58f731a993090d1d0ca0';
+                </script>
+        <script> /* <![CDATA[ */var tribe_l10n_datatables = {"aria":{"sort_ascending":": activate to sort column ascending","sort_descending":": activate to sort column descending"},"length_menu":"Show _MENU_ entries","empty_table":"No data available in table","info":"Showing _START_ to _END_ of _TOTAL_ entries","info_empty":"Showing 0 to 0 of 0 entries","info_filtered":"(filtered from _MAX_ total entries)","zero_records":"No matching records found","search":"Search:","all_selected_text":"All items on this page were selected. ","select_all_link":"Select all pages","clear_selection":"Clear Selection.","pagination":{"all":"All","next":"Next","previous":"Previous"},"select":{"rows":{"0":"","_":": Selected %d rows","1":": Selected 1 row"}},"datepicker":{"dayNames":["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"dayNamesShort":["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],"dayNamesMin":["S","M","T","W","T","F","S"],"monthNames":["January","February","March","April","May","June","July","August","September","October","November","December"],"monthNamesShort":["January","February","March","April","May","June","July","August","September","October","November","December"],"monthNamesMin":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"nextText":"Next","prevText":"Prev","currentText":"Today","closeText":"Done","today":"Today","clear":"Clear"},"registration_prompt":"There is unsaved attendee information. Are you sure you want to continue?"};/* ]]> */ </script>	<script type='text/javascript'>
+		(function () {
+			var c = document.body.className;
+			c = c.replace(/woocommerce-no-js/, 'woocommerce-js');
+			document.body.className = c;
+		})();
+	</script>
+	<link rel="prefetch" href="https://clementemuseum.com/wp-content/plugins/jetpack/_inc/blocks/swiper.js" as="script" />
+		<div id="jp-carousel-loading-overlay" style="display: none;">
+			<div id="jp-carousel-loading-wrapper">
+				<span id="jp-carousel-library-loading"><svg class="jetpack-spinner" width="40" height="40" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><circle cx="50" cy="50" r="46" fill="none" stroke="#ddd" stroke-width="8"/><path d="M 50 4 A 46 46 0 0 1 96 50" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" dur="1.4s" from="0 50 50" to="360 50 50" repeatCount="indefinite"/></path></svg></span>
+			</div>
+		</div>
+		<div class="jp-carousel-overlay" style="display: none;">
+
+		<div class="jp-carousel-container">
+			<!-- The Carousel Swiper -->
+			<div
+				class="jp-carousel-wrap swiper jp-carousel-swiper-container jp-carousel-transitions"
+				itemscope
+				itemtype="https://schema.org/ImageGallery">
+				<div class="jp-carousel swiper-wrapper"></div>
+				<div class="jp-swiper-button-prev swiper-button-prev">
+					<svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+						<mask id="maskPrev" mask-type="alpha" maskUnits="userSpaceOnUse" x="8" y="6" width="9" height="12">
+							<path d="M16.2072 16.59L11.6496 12L16.2072 7.41L14.8041 6L8.8335 12L14.8041 18L16.2072 16.59Z" fill="white"/>
+						</mask>
+						<g mask="url(#maskPrev)">
+							<rect x="0.579102" width="23.8823" height="24" fill="#FFFFFF"/>
+						</g>
+					</svg>
+				</div>
+				<div class="jp-swiper-button-next swiper-button-next">
+					<svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+						<mask id="maskNext" mask-type="alpha" maskUnits="userSpaceOnUse" x="8" y="6" width="8" height="12">
+							<path d="M8.59814 16.59L13.1557 12L8.59814 7.41L10.0012 6L15.9718 12L10.0012 18L8.59814 16.59Z" fill="white"/>
+						</mask>
+						<g mask="url(#maskNext)">
+							<rect x="0.34375" width="23.8822" height="24" fill="#FFFFFF"/>
+						</g>
+					</svg>
+				</div>
+			</div>
+			<!-- The main close buton -->
+			<div class="jp-carousel-close-hint">
+				<svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+					<mask id="maskClose" mask-type="alpha" maskUnits="userSpaceOnUse" x="5" y="5" width="15" height="14">
+						<path d="M19.3166 6.41L17.9135 5L12.3509 10.59L6.78834 5L5.38525 6.41L10.9478 12L5.38525 17.59L6.78834 19L12.3509 13.41L17.9135 19L19.3166 17.59L13.754 12L19.3166 6.41Z" fill="white"/>
+					</mask>
+					<g mask="url(#maskClose)">
+						<rect x="0.409668" width="23.8823" height="24" fill="#FFFFFF"/>
+					</g>
+				</svg>
+			</div>
+			<!-- Image info, comments and meta -->
+			<div class="jp-carousel-info">
+				<div class="jp-carousel-info-footer">
+					<div class="jp-carousel-pagination-container">
+						<div class="jp-swiper-pagination swiper-pagination"></div>
+						<div class="jp-carousel-pagination"></div>
+					</div>
+					<div class="jp-carousel-photo-title-container">
+						<div class="jp-carousel-photo-caption"></div>
+					</div>
+					<div class="jp-carousel-photo-icons-container">
+						<a href="#" class="jp-carousel-icon-btn jp-carousel-icon-info" aria-label="Toggle photo metadata visibility">
+							<span class="jp-carousel-icon">
+								<svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<mask id="maskInfo" mask-type="alpha" maskUnits="userSpaceOnUse" x="2" y="2" width="21" height="20">
+										<path fill-rule="evenodd" clip-rule="evenodd" d="M12.7537 2C7.26076 2 2.80273 6.48 2.80273 12C2.80273 17.52 7.26076 22 12.7537 22C18.2466 22 22.7046 17.52 22.7046 12C22.7046 6.48 18.2466 2 12.7537 2ZM11.7586 7V9H13.7488V7H11.7586ZM11.7586 11V17H13.7488V11H11.7586ZM4.79292 12C4.79292 16.41 8.36531 20 12.7537 20C17.142 20 20.7144 16.41 20.7144 12C20.7144 7.59 17.142 4 12.7537 4C8.36531 4 4.79292 7.59 4.79292 12Z" fill="white"/>
+									</mask>
+									<g mask="url(#maskInfo)">
+										<rect x="0.8125" width="23.8823" height="24" fill="#FFFFFF"/>
+									</g>
+								</svg>
+							</span>
+						</a>
+												<a href="#" class="jp-carousel-icon-btn jp-carousel-icon-comments" aria-label="Toggle photo comments visibility">
+							<span class="jp-carousel-icon">
+								<svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<mask id="maskComments" mask-type="alpha" maskUnits="userSpaceOnUse" x="2" y="2" width="21" height="20">
+										<path fill-rule="evenodd" clip-rule="evenodd" d="M4.3271 2H20.2486C21.3432 2 22.2388 2.9 22.2388 4V16C22.2388 17.1 21.3432 18 20.2486 18H6.31729L2.33691 22V4C2.33691 2.9 3.2325 2 4.3271 2ZM6.31729 16H20.2486V4H4.3271V18L6.31729 16Z" fill="white"/>
+									</mask>
+									<g mask="url(#maskComments)">
+										<rect x="0.34668" width="23.8823" height="24" fill="#FFFFFF"/>
+									</g>
+								</svg>
+
+								<span class="jp-carousel-has-comments-indicator" aria-label="This image has comments."></span>
+							</span>
+						</a>
+											</div>
+				</div>
+				<div class="jp-carousel-info-extra">
+					<div class="jp-carousel-info-content-wrapper">
+						<div class="jp-carousel-photo-title-container">
+							<div class="jp-carousel-photo-title"></div>
+						</div>
+						<div class="jp-carousel-comments-wrapper">
+															<div id="jp-carousel-comments-loading">
+									<span>Loading Comments...</span>
+								</div>
+								<div class="jp-carousel-comments"></div>
+								<div id="jp-carousel-comment-form-container">
+									<span id="jp-carousel-comment-form-spinner"><svg class="jetpack-spinner" width="20" height="20" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><circle cx="50" cy="50" r="46" fill="none" stroke="#ddd" stroke-width="8"/><path d="M 50 4 A 46 46 0 0 1 96 50" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" dur="1.4s" from="0 50 50" to="360 50 50" repeatCount="indefinite"/></path></svg></span>
+									<div id="jp-carousel-comment-post-results"></div>
+																														<div id="jp-carousel-comment-form-commenting-as">
+												<p id="jp-carousel-commenting-as">
+													You must be <a href="#" class="jp-carousel-comment-login">logged in</a> to post a comment.												</p>
+											</div>
+																											</div>
+													</div>
+						<div class="jp-carousel-image-meta">
+							<div class="jp-carousel-title-and-caption">
+								<div class="jp-carousel-photo-info">
+									<div class="jp-carousel-caption" itemprop="caption description"></div>
+								</div>
+
+								<div class="jp-carousel-photo-description"></div>
+							</div>
+							<a class="jp-carousel-image-download" href="#" aria-label="Download image" target="_blank" style="display: none;">
+								<svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<mask id="mask0" mask-type="alpha" maskUnits="userSpaceOnUse" x="3" y="3" width="19" height="18">
+										<path fill-rule="evenodd" clip-rule="evenodd" d="M5.84615 5V19H19.7775V12H21.7677V19C21.7677 20.1 20.8721 21 19.7775 21H5.84615C4.74159 21 3.85596 20.1 3.85596 19V5C3.85596 3.9 4.74159 3 5.84615 3H12.8118V5H5.84615ZM14.802 5V3H21.7677V10H19.7775V6.41L9.99569 16.24L8.59261 14.83L18.3744 5H14.802Z" fill="white"/>
+									</mask>
+									<g mask="url(#mask0)">
+										<rect x="0.870605" width="23.8823" height="24" fill="#FFFFFF"/>
+									</g>
+								</svg>
+								<span class="jp-carousel-download-text"></span>
+							</a>
+							<div class="jp-carousel-image-map" style="display: none;"></div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		</div>
+		<script id="tec-user-agent-js" src="https://clementemuseum.com/wp-content/plugins/event-tickets/common/build/js/user-agent.js?ver=da75d0bdea6dde3898df"></script>
+<script id="jquery-core-js" src="https://c0.wp.com/c/7.1.3/wp-includes/js/jquery/jquery.min.js"></script>
+<script id="jquery-migrate-js" src="https://c0.wp.com/c/7.1.3/wp-includes/js/jquery/jquery-migrate.min.js"></script>
+<script id="jquery-js-after">
+jqueryParams.length&&$.each(jqueryParams,function(e,r){if("function"==typeof r){var n=String(r);n.replace("$","jQuery");var a=new Function("return "+n)();$(document).ready(a)}});
+//# sourceURL=jquery-js-after
+</script>
+<script data-wp-strategy="defer" id="wc-jquery-blockui-js" src="https://c0.wp.com/p/woocommerce/11.1.0/assets/js/jquery-blockui/jquery.blockUI.min.js"></script>
+<script id="wc-add-to-cart-js-extra">
+var wc_add_to_cart_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/?wc-ajax=%%endpoint%%","i18n_view_cart":"View cart","cart_url":"https://clementemuseum.com/cart/","is_cart":"","cart_redirect_after_add":"no"};
+//# sourceURL=wc-add-to-cart-js-extra
+</script>
+<script data-wp-strategy="defer" defer id="wc-add-to-cart-js" src="https://c0.wp.com/p/woocommerce/11.1.0/assets/js/frontend/add-to-cart.min.js"></script>
+<script data-wp-strategy="defer" id="wc-js-cookie-js" src="https://c0.wp.com/p/woocommerce/11.1.0/assets/js/js-cookie/js.cookie.min.js"></script>
+<script id="woocommerce-js-extra">
+var woocommerce_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/?wc-ajax=%%endpoint%%","i18n_password_show":"Show password","i18n_password_hide":"Hide password"};
+//# sourceURL=woocommerce-js-extra
+</script>
+<script data-wp-strategy="defer" id="woocommerce-js" src="https://c0.wp.com/p/woocommerce/11.1.0/assets/js/frontend/woocommerce.min.js"></script>
+<script id="wc-sc-countdown-js" src="https://clementemuseum.com/wp-content/plugins/woocommerce-smart-coupons/assets/js/sc-countdown.min.js?ver=9.82.0"></script>
+<script id="swatches-and-photos-js-extra">
+var wc_swatches_params = {"ajax_url":"https://clementemuseum.com/wp-admin/admin-ajax.php"};
+//# sourceURL=swatches-and-photos-js-extra
+</script>
+<script id="swatches-and-photos-js" src="https://clementemuseum.com/wp-content/plugins/woocommerce-variation-swatches-and-photos/assets/js/swatches-and-photos.js?ver=3.0.6"></script>
+<script id="mailchimp-woocommerce-js-extra">
+var mailchimp_public_data = {"site_url":"https://clementemuseum.com","ajax_url":"https://clementemuseum.com/wp-admin/admin-ajax.php","disable_carts":"","subscribers_only":"","language":"en","allowed_to_set_cookies":"","sms_allowed_countries":["AU","AT","CA","FR","DE","IE","IT","ES","CH","NL","US","GB","AL","BE","HR","DK","EE","FO","FI","GI","GR","GG","IS","IM","JE","LV","LT","LU","MT","MD","NO","PL","PT","SM","SK","SI","SE"]};
+//# sourceURL=mailchimp-woocommerce-js-extra
+</script>
+<script id="mailchimp-woocommerce-js" src="https://clementemuseum.com/wp-content/plugins/mailchimp-for-woocommerce/public/js/mailchimp-woocommerce-public.min.js?ver=6.2"></script>
+<script id="mailchimp-woocommerce-pixel-tracking-js-extra">
+var mcPixelConfig = {"restBase":"https://clementemuseum.com/wp-json/mailchimp-for-woocommerce/v1/"};
+//# sourceURL=mailchimp-woocommerce-pixel-tracking-js-extra
+</script>
+<script id="mailchimp-woocommerce-pixel-tracking-js" src="https://clementemuseum.com/wp-content/plugins/mailchimp-for-woocommerce/public/js/mailchimp-woocommerce-pixel-tracking.js?ver=1.0.0"></script>
+<script id="wp-hooks-js" src="https://c0.wp.com/c/7.1.3/wp-includes/js/dist/hooks.min.js"></script>
+<script id="wp-polyfill-js" src="https://c0.wp.com/c/7.1.3/wp-includes/js/dist/vendor/wp-polyfill.min.js"></script>
+<script id="mailchimp-woocommerce-pixel-tracking-blocks-js" src="https://clementemuseum.com/wp-content/plugins/mailchimp-for-woocommerce/blocks/build/pixel-tracking.js?ver=e1e1f7312242942b6f0e"></script>
+<script id="divi-custom-script-js-extra">
+var DIVI = {"item_count":"%d Item","items_count":"%d Items"};
+var et_builder_utils_params = {"condition":{"diviTheme":true,"extraTheme":false},"scrollLocations":["app","top"],"builderScrollLocations":{"desktop":"app","tablet":"app","phone":"app"},"onloadScrollLocation":"app","builderType":"fe"};
+var et_frontend_scripts = {"builderCssContainerPrefix":"#et-boc","builderCssLayoutPrefix":"#et-boc .et-l"};
+var et_pb_custom = {"ajaxurl":"https://clementemuseum.com/wp-admin/admin-ajax.php","images_uri":"https://clementemuseum.com/wp-content/themes/Divi/images","builder_images_uri":"https://clementemuseum.com/wp-content/themes/Divi/includes/builder/images","et_frontend_nonce":"6b5c0853c1","subscription_failed":"Please, check the fields below to make sure you entered the correct information.","et_ab_log_nonce":"8431342418","fill_message":"Please, fill in the following fields:","contact_error_message":"Please, fix the following errors:","invalid":"Invalid email","captcha":"Captcha","prev":"Prev","previous":"Previous","next":"Next","wrong_captcha":"You entered the wrong number in captcha.","wrong_checkbox":"Checkbox","ignore_waypoints":"no","is_divi_theme_used":"1","widget_search_selector":".widget_search","ab_tests":[],"is_ab_testing_active":"","page_id":"166","unique_test_id":"","ab_bounce_rate":"5","is_cache_plugin_active":"yes","is_shortcode_tracking":"","tinymce_uri":"https://clementemuseum.com/wp-content/themes/Divi/includes/builder/frontend-builder/assets/vendors","accent_color":"#af8900","waypoints_options":{"context":[".pum-overlay"]}};
+var et_pb_box_shadow_elements = [];
+//# sourceURL=divi-custom-script-js-extra
+</script>
+<script id="divi-custom-script-js" src="https://clementemuseum.com/wp-content/themes/Divi/js/scripts.min.js?ver=4.27.8"></script>
+<script data-wp-strategy="defer" defer id="woocommerce-analytics-client-js" src="https://clementemuseum.com/wp-content/plugins/jetpack/jetpack_vendor/automattic/woocommerce-analytics/build/woocommerce-analytics-client.js?minify=false&#038;ver=c708bfc0e2c15b42ff39"></script>
+<script id="simple-auction-countdown-js" src="https://clementemuseum.com/wp-content/plugins/woocommerce-simple-auctions/js/jquery.countdown.min.js?ver=1.2.37"></script>
+<script id="simple-auction-countdown-language-js-extra">
+var countdown_language_data = {"labels":{"Years":"Years","Months":"Months","Weeks":"Weeks","Days":"Days","Hours":"Hours","Minutes":"Minutes","Seconds":"Seconds"},"labels1":{"Year":"Year","Month":"Month","Week":"Week","Day":"Day","Hour":"Hour","Minute":"Minute","Second":"Second"},"compactLabels":{"y":"y","m":"m","w":"w","d":"d"}};
+//# sourceURL=simple-auction-countdown-language-js-extra
+</script>
+<script id="simple-auction-countdown-language-js" src="https://clementemuseum.com/wp-content/plugins/woocommerce-simple-auctions/js/jquery.countdown.language.js?ver=1.2.37"></script>
+<script id="simple-auction-frontend-js-extra">
+var data = {"finished":"Auction has finished!","checking":"Patience please, we are checking if auction is finished!","gtm_offset":"-4","started":"Auction has started! Please refresh your page.","no_need":"No need to bid. Your bid is winning! ","compact_counter":"yes","outbid_message":"\n\u003Cul class=\"woocommerce-error\" role=\"alert\"\u003E\n\t\t\t\u003Cli\u003E\n\t\t\tYou've been outbid!\t\t\u003C/li\u003E\n\t\u003C/ul\u003E\n","interval":"1"};
+var SA_Ajax = {"ajaxurl":"/?wsa-ajax","najax":"1","last_activity":"1792753523","focus":"yes"};
+//# sourceURL=simple-auction-frontend-js-extra
+</script>
+<script id="simple-auction-frontend-js" src="https://clementemuseum.com/wp-content/plugins/woocommerce-simple-auctions/js/simple-auction-frontend.js?ver=1.2.37"></script>
+<script id="sourcebuster-js-js" src="https://c0.wp.com/p/woocommerce/11.1.0/assets/js/sourcebuster/sourcebuster.min.js"></script>
+<script id="wc-order-attribution-js-extra">
+var wc_order_attribution = {"params":{"lifetime":1.0e-5,"session":30,"base64":false,"ajaxurl":"https://clementemuseum.com/wp-admin/admin-ajax.php","prefix":"wc_order_attribution_","allowTracking":true},"fields":{"source_type":"current.typ","referrer":"current_add.rf","utm_campaign":"current.cmp","utm_source":"current.src","utm_medium":"current.mdm","utm_content":"current.cnt","utm_id":"current.id","utm_term":"current.trm","utm_source_platform":"current.plt","utm_creative_format":"current.fmt","utm_marketing_tactic":"current.tct","session_entry":"current_add.ep","session_start_time":"current_add.fd","session_pages":"session.pgs","session_count":"udata.vst","user_agent":"udata.uag"}};
+//# sourceURL=wc-order-attribution-js-extra
+</script>
+<script id="wc-order-attribution-js" src="https://c0.wp.com/p/woocommerce/11.1.0/assets/js/frontend/order-attribution.min.js"></script>
+<script id="wp-dom-ready-js" src="https://c0.wp.com/c/7.1.3/wp-includes/js/dist/dom-ready.min.js"></script>
+<script id="wp-i18n-js" src="https://c0.wp.com/c/7.1.3/wp-includes/js/dist/i18n.min.js"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script id="wp-a11y-js" src="https://c0.wp.com/c/7.1.3/wp-includes/js/dist/a11y.min.js"></script>
+<script id="gform_json-js" defer='defer' src="https://clementemuseum.com/wp-content/plugins/gravityforms/js/jquery.json.min.js?ver=3.2.0"></script>
+<script id="gform_gravityforms-js-extra">
+var gf_global = {"gf_currency_config":{"name":"U.S. Dollar","symbol_left":"$","symbol_right":"","symbol_padding":"","thousand_separator":",","decimal_separator":".","decimals":2,"code":"USD"},"base_url":"https://clementemuseum.com/wp-content/plugins/gravityforms","number_formats":[],"version_hash":"03f3f71196f0ba309166d8e216a00a16","countries":{"AF":"Afghanistan","AX":"\u00c5land Islands","AL":"Albania","DZ":"Algeria","AS":"American Samoa","AD":"Andorra","AO":"Angola","AI":"Anguilla","AQ":"Antarctica","AG":"Antigua and Barbuda","AR":"Argentina","AM":"Armenia","AW":"Aruba","AU":"Australia","AT":"Austria","AZ":"Azerbaijan","BS":"Bahamas","BH":"Bahrain","BD":"Bangladesh","BB":"Barbados","BY":"Belarus","BE":"Belgium","BZ":"Belize","BJ":"Benin","BM":"Bermuda","BT":"Bhutan","BO":"Bolivia","BQ":"Bonaire, Sint Eustatius and Saba","BA":"Bosnia and Herzegovina","BW":"Botswana","BV":"Bouvet Island","BR":"Brazil","IO":"British Indian Ocean Territory","BN":"Brunei Darussalam","BG":"Bulgaria","BF":"Burkina Faso","BI":"Burundi","CV":"Cabo Verde","KH":"Cambodia","CM":"Cameroon","CA":"Canada","KY":"Cayman Islands","CF":"Central African Republic","TD":"Chad","CL":"Chile","CN":"China","CX":"Christmas Island","CC":"Cocos Islands","CO":"Colombia","KM":"Comoros","CD":"Congo, Democratic Republic of the","CG":"Congo","CK":"Cook Islands","CR":"Costa Rica","CI":"C\u00f4te d'Ivoire","HR":"Croatia","CU":"Cuba","CW":"Cura\u00e7ao","CY":"Cyprus","CZ":"Czechia","DK":"Denmark","DJ":"Djibouti","DM":"Dominica","DO":"Dominican Republic","EC":"Ecuador","EG":"Egypt","SV":"El Salvador","GQ":"Equatorial Guinea","ER":"Eritrea","EE":"Estonia","SZ":"Eswatini","ET":"Ethiopia","FK":"Falkland Islands","FO":"Faroe Islands","FJ":"Fiji","FI":"Finland","FR":"France","GF":"French Guiana","PF":"French Polynesia","TF":"French Southern Territories","GA":"Gabon","GM":"Gambia","GE":"Georgia","DE":"Germany","GH":"Ghana","GI":"Gibraltar","GR":"Greece","GL":"Greenland","GD":"Grenada","GP":"Guadeloupe","GU":"Guam","GT":"Guatemala","GG":"Guernsey","GN":"Guinea","GW":"Guinea-Bissau","GY":"Guyana","HT":"Haiti","HM":"Heard Island and McDonald Islands","VA":"Holy See","HN":"Honduras","HK":"Hong Kong","HU":"Hungary","IS":"Iceland","IN":"India","ID":"Indonesia","IR":"Iran","IQ":"Iraq","IE":"Ireland","IM":"Isle of Man","IL":"Israel","IT":"Italy","JM":"Jamaica","JP":"Japan","JE":"Jersey","JO":"Jordan","KZ":"Kazakhstan","KE":"Kenya","KI":"Kiribati","KP":"Korea, Democratic People's Republic of","KR":"Korea, Republic of","KW":"Kuwait","KG":"Kyrgyzstan","LA":"Lao People's Democratic Republic","LV":"Latvia","LB":"Lebanon","LS":"Lesotho","LR":"Liberia","LY":"Libya","LI":"Liechtenstein","LT":"Lithuania","LU":"Luxembourg","MO":"Macao","MG":"Madagascar","MW":"Malawi","MY":"Malaysia","MV":"Maldives","ML":"Mali","MT":"Malta","MH":"Marshall Islands","MQ":"Martinique","MR":"Mauritania","MU":"Mauritius","YT":"Mayotte","MX":"Mexico","FM":"Micronesia","MD":"Moldova","MC":"Monaco","MN":"Mongolia","ME":"Montenegro","MS":"Montserrat","MA":"Morocco","MZ":"Mozambique","MM":"Myanmar","NA":"Namibia","NR":"Nauru","NP":"Nepal","NL":"Netherlands","NC":"New Caledonia","NZ":"New Zealand","NI":"Nicaragua","NE":"Niger","NG":"Nigeria","NU":"Niue","NF":"Norfolk Island","MK":"North Macedonia","MP":"Northern Mariana Islands","NO":"Norway","OM":"Oman","PK":"Pakistan","PW":"Palau","PS":"Palestine, State of","PA":"Panama","PG":"Papua New Guinea","PY":"Paraguay","PE":"Peru","PH":"Philippines","PN":"Pitcairn","PL":"Poland","PT":"Portugal","PR":"Puerto Rico","QA":"Qatar","RE":"R\u00e9union","RO":"Romania","RU":"Russian Federation","RW":"Rwanda","BL":"Saint Barth\u00e9lemy","SH":"Saint Helena, Ascension and Tristan da Cunha","KN":"Saint Kitts and Nevis","LC":"Saint Lucia","MF":"Saint Martin","PM":"Saint Pierre and Miquelon","VC":"Saint Vincent and the Grenadines","WS":"Samoa","SM":"San Marino","ST":"Sao Tome and Principe","SA":"Saudi Arabia","SN":"Senegal","RS":"Serbia","SC":"Seychelles","SL":"Sierra Leone","SG":"Singapore","SX":"Sint Maarten","SK":"Slovakia","SI":"Slovenia","SB":"Solomon Islands","SO":"Somalia","ZA":"South Africa","GS":"South Georgia and the South Sandwich Islands","SS":"South Sudan","ES":"Spain","LK":"Sri Lanka","SD":"Sudan","SR":"Suriname","SJ":"Svalbard and Jan Mayen","SE":"Sweden","CH":"Switzerland","SY":"Syria Arab Republic","TW":"Taiwan","TJ":"Tajikistan","TZ":"Tanzania, the United Republic of","TH":"Thailand","TL":"Timor-Leste","TG":"Togo","TK":"Tokelau","TO":"Tonga","TT":"Trinidad and Tobago","TN":"Tunisia","TR":"T\u00fcrkiye","TM":"Turkmenistan","TC":"Turks and Caicos Islands","TV":"Tuvalu","UG":"Uganda","UA":"Ukraine","AE":"United Arab Emirates","GB":"United Kingdom","US":"United States","UY":"Uruguay","UM":"US Minor Outlying Islands","UZ":"Uzbekistan","VU":"Vanuatu","VE":"Venezuela","VN":"Viet Nam","VG":"Virgin Islands, British","VI":"Virgin Islands, U.S.","WF":"Wallis and Futuna","EH":"Western Sahara","YE":"Yemen","ZM":"Zambia","ZW":"Zimbabwe"},"strings":{"newRowAdded":"New row added.","rowRemoved":"Row removed","formSaved":"The form has been saved.  The content contains the link to return and complete the form."}};
+var gf_global = {"gf_currency_config":{"name":"U.S. Dollar","symbol_left":"$","symbol_right":"","symbol_padding":"","thousand_separator":",","decimal_separator":".","decimals":2,"code":"USD"},"base_url":"https://clementemuseum.com/wp-content/plugins/gravityforms","number_formats":[],"version_hash":"03f3f71196f0ba309166d8e216a00a16","countries":{"AF":"Afghanistan","AX":"\u00c5land Islands","AL":"Albania","DZ":"Algeria","AS":"American Samoa","AD":"Andorra","AO":"Angola","AI":"Anguilla","AQ":"Antarctica","AG":"Antigua and Barbuda","AR":"Argentina","AM":"Armenia","AW":"Aruba","AU":"Australia","AT":"Austria","AZ":"Azerbaijan","BS":"Bahamas","BH":"Bahrain","BD":"Bangladesh","BB":"Barbados","BY":"Belarus","BE":"Belgium","BZ":"Belize","BJ":"Benin","BM":"Bermuda","BT":"Bhutan","BO":"Bolivia","BQ":"Bonaire, Sint Eustatius and Saba","BA":"Bosnia and Herzegovina","BW":"Botswana","BV":"Bouvet Island","BR":"Brazil","IO":"British Indian Ocean Territory","BN":"Brunei Darussalam","BG":"Bulgaria","BF":"Burkina Faso","BI":"Burundi","CV":"Cabo Verde","KH":"Cambodia","CM":"Cameroon","CA":"Canada","KY":"Cayman Islands","CF":"Central African Republic","TD":"Chad","CL":"Chile","CN":"China","CX":"Christmas Island","CC":"Cocos Islands","CO":"Colombia","KM":"Comoros","CD":"Congo, Democratic Republic of the","CG":"Congo","CK":"Cook Islands","CR":"Costa Rica","CI":"C\u00f4te d'Ivoire","HR":"Croatia","CU":"Cuba","CW":"Cura\u00e7ao","CY":"Cyprus","CZ":"Czechia","DK":"Denmark","DJ":"Djibouti","DM":"Dominica","DO":"Dominican Republic","EC":"Ecuador","EG":"Egypt","SV":"El Salvador","GQ":"Equatorial Guinea","ER":"Eritrea","EE":"Estonia","SZ":"Eswatini","ET":"Ethiopia","FK":"Falkland Islands","FO":"Faroe Islands","FJ":"Fiji","FI":"Finland","FR":"France","GF":"French Guiana","PF":"French Polynesia","TF":"French Southern Territories","GA":"Gabon","GM":"Gambia","GE":"Georgia","DE":"Germany","GH":"Ghana","GI":"Gibraltar","GR":"Greece","GL":"Greenland","GD":"Grenada","GP":"Guadeloupe","GU":"Guam","GT":"Guatemala","GG":"Guernsey","GN":"Guinea","GW":"Guinea-Bissau","GY":"Guyana","HT":"Haiti","HM":"Heard Island and McDonald Islands","VA":"Holy See","HN":"Honduras","HK":"Hong Kong","HU":"Hungary","IS":"Iceland","IN":"India","ID":"Indonesia","IR":"Iran","IQ":"Iraq","IE":"Ireland","IM":"Isle of Man","IL":"Israel","IT":"Italy","JM":"Jamaica","JP":"Japan","JE":"Jersey","JO":"Jordan","KZ":"Kazakhstan","KE":"Kenya","KI":"Kiribati","KP":"Korea, Democratic People's Republic of","KR":"Korea, Republic of","KW":"Kuwait","KG":"Kyrgyzstan","LA":"Lao People's Democratic Republic","LV":"Latvia","LB":"Lebanon","LS":"Lesotho","LR":"Liberia","LY":"Libya","LI":"Liechtenstein","LT":"Lithuania","LU":"Luxembourg","MO":"Macao","MG":"Madagascar","MW":"Malawi","MY":"Malaysia","MV":"Maldives","ML":"Mali","MT":"Malta","MH":"Marshall Islands","MQ":"Martinique","MR":"Mauritania","MU":"Mauritius","YT":"Mayotte","MX":"Mexico","FM":"Micronesia","MD":"Moldova","MC":"Monaco","MN":"Mongolia","ME":"Montenegro","MS":"Montserrat","MA":"Morocco","MZ":"Mozambique","MM":"Myanmar","NA":"Namibia","NR":"Nauru","NP":"Nepal","NL":"Netherlands","NC":"New Caledonia","NZ":"New Zealand","NI":"Nicaragua","NE":"Niger","NG":"Nigeria","NU":"Niue","NF":"Norfolk Island","MK":"North Macedonia","MP":"Northern Mariana Islands","NO":"Norway","OM":"Oman","PK":"Pakistan","PW":"Palau","PS":"Palestine, State of","PA":"Panama","PG":"Papua New Guinea","PY":"Paraguay","PE":"Peru","PH":"Philippines","PN":"Pitcairn","PL":"Poland","PT":"Portugal","PR":"Puerto Rico","QA":"Qatar","RE":"R\u00e9union","RO":"Romania","RU":"Russian Federation","RW":"Rwanda","BL":"Saint Barth\u00e9lemy","SH":"Saint Helena, Ascension and Tristan da Cunha","KN":"Saint Kitts and Nevis","LC":"Saint Lucia","MF":"Saint Martin","PM":"Saint Pierre and Miquelon","VC":"Saint Vincent and the Grenadines","WS":"Samoa","SM":"San Marino","ST":"Sao Tome and Principe","SA":"Saudi Arabia","SN":"Senegal","RS":"Serbia","SC":"Seychelles","SL":"Sierra Leone","SG":"Singapore","SX":"Sint Maarten","SK":"Slovakia","SI":"Slovenia","SB":"Solomon Islands","SO":"Somalia","ZA":"South Africa","GS":"South Georgia and the South Sandwich Islands","SS":"South Sudan","ES":"Spain","LK":"Sri Lanka","SD":"Sudan","SR":"Suriname","SJ":"Svalbard and Jan Mayen","SE":"Sweden","CH":"Switzerland","SY":"Syria Arab Republic","TW":"Taiwan","TJ":"Tajikistan","TZ":"Tanzania, the United Republic of","TH":"Thailand","TL":"Timor-Leste","TG":"Togo","TK":"Tokelau","TO":"Tonga","TT":"Trinidad and Tobago","TN":"Tunisia","TR":"T\u00fcrkiye","TM":"Turkmenistan","TC":"Turks and Caicos Islands","TV":"Tuvalu","UG":"Uganda","UA":"Ukraine","AE":"United Arab Emirates","GB":"United Kingdom","US":"United States","UY":"Uruguay","UM":"US Minor Outlying Islands","UZ":"Uzbekistan","VU":"Vanuatu","VE":"Venezuela","VN":"Viet Nam","VG":"Virgin Islands, British","VI":"Virgin Islands, U.S.","WF":"Wallis and Futuna","EH":"Western Sahara","YE":"Yemen","ZM":"Zambia","ZW":"Zimbabwe"},"strings":{"newRowAdded":"New row added.","rowRemoved":"Row removed","formSaved":"The form has been saved.  The content contains the link to return and complete the form."}};
+var gform_i18n = {"datepicker":{"wdOffset":1,"helpTextShort":"Press F1 for help","helpText":"Press the arrow keys to navigate by day, PageUp and PageDown to navigate by month, Alt+PageUp and Alt+PageDown to navigate by year, or Escape to cancel.","openOnFocusHelpText":"Press Down arrow to browse the calendar, or Escape to close.","tooltipTxt":"Press Escape to cancel","disabledTxt":"Disabled","markedTxt":"Selected","prevTxt":"Previous","nextTxt":"Next","monthTxt":"Month","yearTxt":"Year","months":["January","February","March","April","May","June","July","August","September","October","November","December"],"days":[{"s":"S","l":"Sunday"},{"s":"M","l":"Monday"},{"s":"T","l":"Tuesday"},{"s":"W","l":"Wednesday"},{"s":"T","l":"Thursday"},{"s":"F","l":"Friday"},{"s":"S","l":"Saturday"}]}};
+var gf_legacy_multi = {"8":"1","7":"1"};
+var gform_gravityforms = {"strings":{"invalid_file_extension":"This type of file is not allowed. Must be one of the following:","file_uploaded":"File uploaded","delete_file":"Delete this file","in_progress":"in progress","file_exceeds_limit":"File exceeds size limit","illegal_extension":"This type of file is not allowed.","max_reached":"Maximum number of files reached","unknown_error":"There was a problem while saving the file on the server","currently_uploading":"Please wait for the uploading to complete","cancel":"Cancel","cancel_upload":"Cancel this upload","cancelled":"Cancelled","error":"Error","message":"Message"},"vars":{"images_url":"https://clementemuseum.com/wp-content/plugins/gravityforms/images"}};
+//# sourceURL=gform_gravityforms-js-extra
+</script>
+<script id="gform_gravityforms-js" defer='defer' src="https://clementemuseum.com/wp-content/plugins/gravityforms/js/gravityforms.min.js?ver=3.2.0"></script>
+<script id="gform_placeholder-js" defer='defer' src="https://clementemuseum.com/wp-content/plugins/gravityforms/js/placeholders.jquery.min.js?ver=3.2.0"></script>
+<script id="gform_gravityforms_theme_vendors-js" defer='defer' src="https://clementemuseum.com/wp-content/plugins/gravityforms/assets/js/dist/vendor-theme.min.js?ver=ddae8d403393f0e5eaeedeb511ce46e0"></script>
+<script id="gform_gravityforms_theme-js-extra">
+var gform_theme_config = {"common":{"form":{"honeypot":{"version_hash":"03f3f71196f0ba309166d8e216a00a16"},"ajax":{"ajaxurl":"https://clementemuseum.com/wp-admin/admin-ajax.php","ajax_submission_nonce":"fc1034b8f5","i18n":{"step_announcement":"Step %1$s of %2$s, %3$s","unknown_error":"There was an unknown error processing your request. Please try again.","error_403":"The request was blocked (403 error) for unknown security reasons. Remove any code-like text (scripts or DB queries) and try again."}}}},"fields":{"repeater":{"strings":{"item_added":"added.","item_removed":"removed.","renumbered":"and above renumbered.","max_items":"You have reached the maximum number of repeated items.","confirm_delete":"Are you sure you want to remove {label} {number}?"}}},"hmr_dev":"","public_path":"https://clementemuseum.com/wp-content/plugins/gravityforms/assets/js/dist/","config_nonce":"672e0694f8"};
+//# sourceURL=gform_gravityforms_theme-js-extra
+</script>
+<script id="gform_gravityforms_theme-js" defer='defer' src="https://clementemuseum.com/wp-content/plugins/gravityforms/assets/js/dist/scripts-theme.min.js?ver=97219a00e44efe96fe680a9fde3911cf"></script>
+<script defer id="akismet-frontend-js" src="https://clementemuseum.com/wp-content/plugins/akismet/_inc/akismet-frontend.js?ver=1785900794"></script>
+<script id="jquery-ui-core-js-before">
+jQuery.uiBackCompat = true;
+//# sourceURL=jquery-ui-core-js-before
+</script>
+<script id="jquery-ui-core-js" src="https://c0.wp.com/c/7.1.3/wp-includes/js/jquery/ui/core.min.js"></script>
+<script id="popup-maker-site-js-extra">
+var pum_vars = {"version":"1.25.0","pm_dir_url":"https://clementemuseum.com/wp-content/plugins/popup-maker/","ajaxurl":"https://clementemuseum.com/wp-admin/admin-ajax.php","restapi":"https://clementemuseum.com/wp-json/pum/v1","rest_nonce":null,"default_theme":"326","debug_mode":"","disable_tracking":"","disable_url_params":"","home_url":"/","message_position":"top","core_sub_forms_enabled":"1","popups":[],"cookie_domain":"","paramNames":{"popup_id":"pid","cta":"cta","notrack":"notrack"},"analytics_enabled":"1","analytics_route":"analytics","analytics_api":"https://clementemuseum.com/wp-json/pum/v1"};
+var pum_sub_vars = {"ajaxurl":"https://clementemuseum.com/wp-admin/admin-ajax.php","message_position":"top"};
+var pum_popups = {"pum-58780":{"triggers":[{"type":"click_open","settings":{"cookie_name":"","extra_selectors":".classroom-visit-popup"}},{"type":"click_open","settings":{"cookie_name":"","extra_selectors":"a[href*=\"classroom-visit-popup\"]"}}],"cookies":[],"disable_on_mobile":false,"disable_on_tablet":false,"explain":null,"type_section":null,"theme_id":"326","size":"normal","responsive_min_width":"0%","responsive_max_width":"100%","custom_width":"640px","custom_height_auto":false,"custom_height":"380px","scrollable_content":false,"animation_type":"fade","animation_speed":"350","animation_origin":"center top","open_sound":"none","custom_sound":"","location":"center top","position_top":"100","position_bottom":"0","position_left":"0","position_right":"0","position_from_trigger":false,"position_fixed":false,"overlay_disabled":false,"stackable":false,"disable_reposition":false,"zindex":"1999999999","close_button_delay":"0","close_on_form_submission":false,"close_on_form_submission_delay":"0","close_on_overlay_click":true,"close_on_esc_press":true,"close_on_f4_press":true,"disable_form_reopen":false,"disable_accessibility":false,"atc_promotion":null,"fi_promotion":null,"theme_slug":"default-theme","id":58780,"slug":"classroom-visit"},"pum-58690":{"triggers":[{"type":"click_open","settings":{"cookie_name":"","extra_selectors":".education-popup"}},{"type":"click_open","settings":{"cookie_name":"","extra_selectors":"a[href*=\"education-popup\"]"}}],"cookies":[],"disable_on_mobile":false,"disable_on_tablet":false,"explain":null,"type_section":null,"theme_id":"326","size":"normal","responsive_min_width":"0%","responsive_max_width":"100%","custom_width":"640px","custom_height_auto":false,"custom_height":"380px","scrollable_content":false,"animation_type":"fade","animation_speed":"350","animation_origin":"center top","open_sound":"none","custom_sound":"","location":"center top","position_top":"100","position_bottom":"0","position_left":"0","position_right":"0","position_from_trigger":false,"position_fixed":false,"overlay_disabled":false,"stackable":false,"disable_reposition":false,"zindex":"1999999999","close_button_delay":"0","close_on_form_submission":false,"close_on_form_submission_delay":"0","close_on_overlay_click":true,"close_on_esc_press":true,"close_on_f4_press":true,"disable_form_reopen":false,"disable_accessibility":false,"atc_promotion":null,"fi_promotion":null,"theme_slug":"default-theme","id":58690,"slug":"education-tour"}};
+//# sourceURL=popup-maker-site-js-extra
+</script>
+<script id="popup-maker-site-js" src="//clementemuseum.com/wp-content/uploads/pum/pum-site-scripts.js?defer&#038;generated=1789500912&#038;ver=1.25.0"></script>
+<script id="et-core-common-js" src="https://clementemuseum.com/wp-content/themes/Divi/core/admin/js/common.js?ver=4.27.8"></script>
+<script id="googlesitekit-events-provider-content-events-js-before">
+window._googlesitekit = window._googlesitekit || {};
+window._googlesitekit.contentEvents = {"postID":166,"isSinglePost":false,"hasVimeoEmbed":false};
+//# sourceURL=googlesitekit-events-provider-content-events-js-before
+</script>
+<script id="googlesitekit-events-provider-content-events-js" src="https://clementemuseum.com/wp-content/plugins/google-site-kit/dist/assets/js/googlesitekit-events-provider-content-events-bb83c1a0aedefa5d25d1.js" defer></script>
+<script id="googlesitekit-events-provider-popup-maker-js" src="https://clementemuseum.com/wp-content/plugins/google-site-kit/dist/assets/js/googlesitekit-events-provider-popup-maker-b946f1908d7c0c105eca.js" defer></script>
+<script id="googlesitekit-events-provider-woocommerce-js-before">
+window._googlesitekit.wcdata = window._googlesitekit.wcdata || {};
+window._googlesitekit.wcdata.products = [];
+window._googlesitekit.wcdata.add_to_cart = null;
+window._googlesitekit.wcdata.currency = "USD";
+window._googlesitekit.wcdata.currencyMinorUnit = 2;
+window._googlesitekit.wcdata.eventsToTrack = ["add_to_cart","purchase"];
+//# sourceURL=googlesitekit-events-provider-woocommerce-js-before
+</script>
+<script id="googlesitekit-events-provider-woocommerce-js" src="https://clementemuseum.com/wp-content/plugins/google-site-kit/dist/assets/js/googlesitekit-events-provider-woocommerce-86c5a3ff303665006998.js" defer></script>
+<script id="jetpack-stats-js-before">
+_stq = window._stq || [];
+_stq.push([ "view", {"v":"ext","blog":"159918095","post":"166","tz":"-4","srv":"clementemuseum.com","hp":"atomic","ac":"3","amp":"0","j":"1:16.4-a.3"} ]);
+_stq.push([ "clickTrackerInit", "159918095", "166" ]);
+//# sourceURL=jetpack-stats-js-before
+</script>
+<script data-wp-strategy="defer" defer fetchpriority="low" id="jetpack-stats-js" src="https://stats.wp.com/e-202643.js"></script>
+<script id="divilife-wsc-js-extra">
+var divilife_wsc_localize = {"adminurl":"https://clementemuseum.com/wp-admin/admin-ajax.php","wc_ajax_url":"/?wc-ajax=%%endpoint%%","ajax_atc":"0","added_to_cart":"","auto_open_cart":"1","atc_icons":"1","atc_reset":"0","trigger_class":"dl-menu-cart","cont_height":"full_screen"};
+//# sourceURL=divilife-wsc-js-extra
+</script>
+<script id="divilife-wsc-js" src="https://clementemuseum.com/wp-content/plugins/divi-side-cart-for-woocommerce/public/js/divilife-wsc-public.js?ver=1.2"></script>
+<script id="wc-cart-fragments-js-extra">
+var wc_cart_fragments_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/?wc-ajax=%%endpoint%%","cart_hash_key":"wc_cart_hash_34f226f87ddcdbb99f3a044ae2a64094","fragment_name":"wc_fragments_34f226f87ddcdbb99f3a044ae2a64094","request_timeout":"5000"};
+//# sourceURL=wc-cart-fragments-js-extra
+</script>
+<script data-wp-strategy="defer" defer id="wc-cart-fragments-js" src="https://c0.wp.com/p/woocommerce/11.1.0/assets/js/frontend/cart-fragments.min.js"></script>
+<script id="jetpack-carousel-js-extra">
+var jetpackSwiperLibraryPath = {"url":"https://clementemuseum.com/wp-content/plugins/jetpack/_inc/blocks/swiper.js"};
+var jetpackCarouselStrings = {"widths":[370,700,1000,1200,1400,2000],"is_logged_in":"","lang":"en","ajaxurl":"https://clementemuseum.com/wp-admin/admin-ajax.php","nonce":"3f4db4cb65","display_exif":"1","display_comments":"1","single_image_gallery":"1","single_image_gallery_media_file":"","background_color":"black","comment":"Comment","post_comment":"Post Comment","write_comment":"Write a Comment...","image_label":"Open image in full-screen.","download_original":"View full size \u003Cspan class=\"photo-size\"\u003E{0}\u003Cspan class=\"photo-size-times\"\u003E\u00d7\u003C/span\u003E{1}\u003C/span\u003E","no_comment_text":"Please be sure to submit some text with your comment.","no_comment_email":"Please provide an email address to comment.","no_comment_author":"Please provide your name to comment.","comment_post_error":"Sorry, but there was an error posting your comment. Please try again later.","comment_approved":"Your comment was approved.","comment_unapproved":"Your comment is in moderation.","camera":"Camera","aperture":"Aperture","shutter_speed":"Shutter Speed","focal_length":"Focal Length","copyright":"Copyright","comment_registration":"1","require_name_email":"1","login_url":"https://clementemuseum.com/wp-login.php?redirect_to=https%3A%2F%2Fclementemuseum.com%2F","blog_id":"1","meta_data":["camera","aperture","shutter_speed","focal_length","copyright"],"loading_comments":"Loading Comments..."};
+//# sourceURL=jetpack-carousel-js-extra
+</script>
+<script id="jetpack-carousel-js" src="https://clementemuseum.com/wp-content/plugins/jetpack/_inc/build/carousel/jetpack-carousel.min.js?ver=16.4-a.3"></script>
+<script id="fitvids-js" src="https://clementemuseum.com/wp-content/themes/Divi/includes/builder/feature/dynamic-assets/assets/js/jquery.fitvids.js?ver=4.27.8"></script>
+<script id="jquery-mobile-js" src="https://clementemuseum.com/wp-content/themes/Divi/includes/builder/feature/dynamic-assets/assets/js/jquery.mobile.js?ver=4.27.8"></script>
+		<script type="text/javascript">
+			(function() {
+			var t   = document.createElement( 'script' );
+			t.type  = 'text/javascript';
+			t.async = true;
+			t.id    = 'gauges-tracker';
+			t.setAttribute( 'data-site-id', '5c90f4af76a33b1cdb9641b3' );
+			t.src = '//secure.gaug.es/track.js';
+			var s = document.getElementsByTagName( 'script' )[0];
+			s.parentNode.insertBefore( t, s );
+			})();
+		</script>
+				<script type="text/javascript">
+			(function() {
+				// Always start from a fresh object: a `||` fallback would keep a same-named DOM element alive.
+				window.wcAnalytics = {};
+				const wcAnalytics = window.wcAnalytics;
+
+				// Set the assets URL for webpack to find the split assets.
+				wcAnalytics.assets_url = 'https://clementemuseum.com/wp-content/plugins/jetpack/jetpack_vendor/automattic/woocommerce-analytics/src/../build/';
+
+				// Set the REST API tracking endpoint URL.
+								wcAnalytics.trackEndpoint = "https://clementemuseum.com/wp-json/woocommerce-analytics/v1/track";
+
+				// Set common properties for all events.
+				wcAnalytics.commonProps = {"ui":0,"blog_id":159918095,"store_id":"ca85b173-da60-4373-a272-49a247bb5f8b","url":"https://clementemuseum.com","woo_version":"11.1.0","wp_version":"7.1.3","store_admin":0,"device":"desktop","store_currency":"USD","timezone":"America/New_York","is_guest":1,"package_version":"0.18.0"};
+
+				// Set the event queue.
+				wcAnalytics.eventQueue = [];
+
+				// Features.
+				wcAnalytics.features = {
+					ch: false,
+					sessionTracking: false,
+					proxy: false,
+				};
+
+				wcAnalytics.breadcrumbs = ["Home"];
+
+				// Page context flags.
+				wcAnalytics.pages = {
+					isAccountPage: false,
+					isCart: false,
+				};
+			})();
+		</script>
+		<script>
+gform.initializeOnLoaded( function() { jQuery(document).on('gform_post_render', function(event, formId, currentPage){if(formId == 8) {if(typeof Placeholders != 'undefined'){
+                        Placeholders.enable();
+                    }} } );jQuery(document).on('gform_post_conditional_logic', function(event, formId, fields, isInit){} ) } );
+</script>
+<script>
+gform.initializeOnLoaded( function() {jQuery(document).trigger("gform_pre_post_render", [{ formId: "8", currentPage: "1", abort: function() { this.preventDefault(); } }]);        if (event && event.defaultPrevented) {                return;        }        const gformWrapperDiv = document.getElementById( "gform_wrapper_8" );        if ( gformWrapperDiv ) {            const visibilitySpan = document.createElement( "span" );            visibilitySpan.id = "gform_visibility_test_8";            gformWrapperDiv.insertAdjacentElement( "afterend", visibilitySpan );        }        const visibilityTestDiv = document.getElementById( "gform_visibility_test_8" );        let postRenderFired = false;        function triggerPostRender() {            if ( postRenderFired ) {                return;            }            postRenderFired = true;            gform.core.triggerPostRenderEvents( 8, 1 );            if ( visibilityTestDiv ) {                visibilityTestDiv.parentNode.removeChild( visibilityTestDiv );            }        }        function debounce( func, wait, immediate ) {            var timeout;            return function() {                var context = this, args = arguments;                var later = function() {                    timeout = null;                    if ( !immediate ) func.apply( context, args );                };                var callNow = immediate && !timeout;                clearTimeout( timeout );                timeout = setTimeout( later, wait );                if ( callNow ) func.apply( context, args );            };        }        const debouncedTriggerPostRender = debounce( function() {            triggerPostRender();        }, 200 );        if ( visibilityTestDiv && visibilityTestDiv.offsetParent === null ) {            const observer = new MutationObserver( ( mutations ) => {                mutations.forEach( ( mutation ) => {                    if ( mutation.type === 'attributes' && visibilityTestDiv.offsetParent !== null ) {                        debouncedTriggerPostRender();                        observer.disconnect();                    }                });            });            observer.observe( document.body, {                attributes: true,                childList: false,                subtree: true,                attributeFilter: [ 'style', 'class' ],            });        } else {            triggerPostRender();        }    } );
+</script>
+<script>
+gform.initializeOnLoaded( function() { jQuery(document).on('gform_post_render', function(event, formId, currentPage){if(formId == 7) {if(typeof Placeholders != 'undefined'){
+                        Placeholders.enable();
+                    }} } );jQuery(document).on('gform_post_conditional_logic', function(event, formId, fields, isInit){} ) } );
+</script>
+<script>
+gform.initializeOnLoaded( function() {jQuery(document).trigger("gform_pre_post_render", [{ formId: "7", currentPage: "1", abort: function() { this.preventDefault(); } }]);        if (event && event.defaultPrevented) {                return;        }        const gformWrapperDiv = document.getElementById( "gform_wrapper_7" );        if ( gformWrapperDiv ) {            const visibilitySpan = document.createElement( "span" );            visibilitySpan.id = "gform_visibility_test_7";            gformWrapperDiv.insertAdjacentElement( "afterend", visibilitySpan );        }        const visibilityTestDiv = document.getElementById( "gform_visibility_test_7" );        let postRenderFired = false;        function triggerPostRender() {            if ( postRenderFired ) {                return;            }            postRenderFired = true;            gform.core.triggerPostRenderEvents( 7, 1 );            if ( visibilityTestDiv ) {                visibilityTestDiv.parentNode.removeChild( visibilityTestDiv );            }        }        function debounce( func, wait, immediate ) {            var timeout;            return function() {                var context = this, args = arguments;                var later = function() {                    timeout = null;                    if ( !immediate ) func.apply( context, args );                };                var callNow = immediate && !timeout;                clearTimeout( timeout );                timeout = setTimeout( later, wait );                if ( callNow ) func.apply( context, args );            };        }        const debouncedTriggerPostRender = debounce( function() {            triggerPostRender();        }, 200 );        if ( visibilityTestDiv && visibilityTestDiv.offsetParent === null ) {            const observer = new MutationObserver( ( mutations ) => {                mutations.forEach( ( mutation ) => {                    if ( mutation.type === 'attributes' && visibilityTestDiv.offsetParent !== null ) {                        debouncedTriggerPostRender();                        observer.disconnect();                    }                });            });            observer.observe( document.body, {                attributes: true,                childList: false,                subtree: true,                attributeFilter: [ 'style', 'class' ],            });        } else {            triggerPostRender();        }    } );
+</script>
+</body>
+</html>
+<!--
+	generated in 3.214 seconds
+	187107 bytes batcached for 300 seconds
+-->

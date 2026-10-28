@@ -1,0 +1,187 @@
+[
+  {
+    "id": "pittsburgh_amusement_tax_regulations",
+    "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/finance/documents/tax-forms/9622_amusement_tax_regulations.pdf",
+    "error": "403 Client Error: Forbidden for url: https://www.pittsburghpa.gov/files/assets/city/v/1/finance/documents/tax-forms/9622_amusement_tax_regulations.pdf"
+  },
+  {
+    "id": "pittsburgh_isp_tax_regulations",
+    "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/finance/documents/tax-forms/9623_isp_tax_regulations.pdf",
+    "error": "403 Client Error: Forbidden for url: https://www.pittsburghpa.gov/files/assets/city/v/1/finance/documents/tax-forms/9623_isp_tax_regulations.pdf"
+  },
+  {
+    "id": "pittsburgh_local_services_tax_regulations",
+    "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/finance/documents/tax-forms/9624_local_services_tax_regulations.pdf",
+    "error": "403 Client Error: Forbidden for url: https://www.pittsburghpa.gov/files/assets/city/v/1/finance/documents/tax-forms/9624_local_services_tax_regulations.pdf"
+  },
+  {
+    "id": "pittsburgh_parking_tax_regulations",
+    "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/finance/documents/tax-forms/9625_parking_tax_regulations.pdf",
+    "error": "403 Client Error: Forbidden for url: https://www.pittsburghpa.gov/files/assets/city/v/1/finance/documents/tax-forms/9625_parking_tax_regulations.pdf"
+  },
+  {
+    "id": "pittsburgh_payroll_tax_regulations",
+    "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/finance/documents/tax-forms/9626_payroll_tax_regulations.pdf",
+    "error": "403 Client Error: Forbidden for url: https://www.pittsburghpa.gov/files/assets/city/v/1/finance/documents/tax-forms/9626_payroll_tax_regulations.pdf"
+  },
+  {
+    "id": "pittsburgh_2025_budget",
+    "url": "https://www.pittsburghpa.gov/files/assets/city/v/4/omb/documents/operating-budgets/2025-operating-budget.pdf",
+    "error": "403 Client Error: Forbidden for url: https://www.pittsburghpa.gov/files/assets/city/v/4/omb/documents/operating-budgets/2025-operating-budget.pdf"
+  },
+  {
+    "id": "banana_split_fest",
+    "url": "https://bananasplitfest.com",
+    "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  {
+    "id": "banana_split_fest_vendors",
+    "url": "https://bananasplitfest.com/vendors/",
+    "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  {
+    "id": "pittsburgh_penguins_schedule_october2026",
+    "url": "https://www.nhl.com/penguins/schedule/2026-10-01",
+    "error": "No text extracted from source"
+  },
+  {
+    "id": "pittsburgh_penguins_schedule_november2026",
+    "url": "https://www.nhl.com/penguins/schedule/2026-11-01",
+    "error": "No text extracted from source"
+  },
+  {
+    "id": "pittsburgh_penguins_schedule_december2026",
+    "url": "https://www.nhl.com/penguins/schedule/2026-12-01",
+    "error": "No text extracted from source"
+  },
+  {
+    "id": "pittsburgh_penguins_schedule_january2027",
+    "url": "https://www.nhl.com/penguins/schedule/2027-01-01",
+    "error": "No text extracted from source"
+  },
+  {
+    "id": "pittsburgh_penguins_schedule_february2027",
+    "url": "https://www.nhl.com/penguins/schedule/2027-02-01",
+    "error": "No text extracted from source"
+  },
+  {
+    "id": "pittsburgh_penguins_schedule_march2027",
+    "url": "https://www.nhl.com/penguins/schedule/2027-03-01",
+    "error": "No text extracted from source"
+  },
+  {
+    "id": "pittsburgh_penguins_schedule_april2027",
+    "url": "https://www.nhl.com/penguins/schedule/2027-04-01",
+    "error": "No text extracted from source"
+  },
+  {
+    "id": "cmoa_online_collection",
+    "url": "https://collection.carnegieart.org/",
+    "error": "No text extracted from source"
+  },
+  {
+    "id": "pirates_city_connect",
+    "url": "https://www.mlb.com/pirates/fans/city-connect",
+    "error": "No text extracted from source"
+  },
+  {
+    "id": "westmoreland_museum",
+    "url": "https://www.thewestmoreland.org/",
+    "error": "403 Client Error: Forbidden for url: https://www.thewestmoreland.org/"
+  },
+  {
+    "id": "primanti_bros",
+    "url": "https://primantibros.com/",
+    "error": "No text extracted from source"
+  },
+  {
+    "id": "pitt_music_dept",
+    "url": "https://www.music.pitt.edu/",
+    "error": "No text extracted from source"
+  },
+  {
+    "id": "pittsburgh_budget_landing",
+    "url": "https://www.pittsburghpa.gov/City-Government/Finance-Budget/Budget",
+    "error": "403 Client Error: Forbidden for url: https://www.pittsburghpa.gov/City-Government/Finance-Budget/Budget"
+  },
+  {
+    "id": "straight_no_chaser_tour",
+    "url": "https://sncmusic.com/tour",
+    "error": "No text extracted from source"
+  },
+  {
+    "id": "trustarts_about",
+    "url": "https://trustarts.org/about",
+    "error": "403 Client Error: Forbidden for url: https://trustarts.org/about"
+  },
+  {
+    "id": "positively_pittsburgh_duquesne_incline",
+    "url": "https://positivelypittsburgh.com/the-rise-and-fall-of-the-duquesne-incline/",
+    "error": "403 Client Error: Forbidden for url: https://positivelypittsburgh.com/the-rise-and-fall-of-the-duquesne-incline/"
+  },
+  {
+    "id": "duquesne_hockey_schedule",
+    "url": "https://www.duquesnehockey.com/schedule/upcoming",
+    "error": "No text extracted from source"
+  },
+  {
+    "id": "cmoa_emuseum_collection",
+    "url": "https://collection.carnegiemuseums.org/",
+    "error": "HTTPSConnectionPool(host='collection.carnegiemuseums.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x7dbec8889e50>: Failed to resolve 'collection.carnegiemuseums.org' ([Errno -5] No address associated with hostname)\"))"
+  },
+  {
+    "id": "pittsburgh_city_taxes",
+    "url": "https://www.pittsburghpa.gov/City-Government/Finances/Taxes",
+    "error": "403 Client Error: Forbidden for url: https://www.pittsburghpa.gov/City-Government/Finances/Taxes"
+  },
+  {
+    "id": "heinz_history_center_instagram",
+    "url": "https://www.instagram.com/heinzhistorycenter/",
+    "error": "429 Client Error: Too Many Requests for url: https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fheinzhistorycenter%2F&is_from_rle"
+  },
+  {
+    "id": "demographics_of_pittsburgh_wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Demographics_of_Pittsburgh",
+    "error": "404 Client Error: Not Found for url: https://en.wikipedia.org/wiki/Demographics_of_Pittsburgh"
+  },
+  {
+    "id": "wj_presidents_athletics",
+    "url": "https://www.wjpresidents.com/",
+    "error": "HTTPSConnectionPool(host='www.wjpresidents.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x7dbec888b890>: Failed to resolve 'www.wjpresidents.com' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "id": "cmu_cfa_events",
+    "url": "https://www.cmu.edu/cfa/events/",
+    "error": "404 Client Error: Not Found for url: https://www.cmu.edu/cfa/events/"
+  },
+  {
+    "id": "pittsburgh_city_budget",
+    "url": "https://www.pittsburghpa.gov/City-Government/Finances/Budget",
+    "error": "403 Client Error: Forbidden for url: https://www.pittsburghpa.gov/City-Government/Finances/Budget"
+  },
+  {
+    "id": "little_lake_theatre",
+    "url": "https://www.littlelaketheatre.org/",
+    "error": "HTTPSConnectionPool(host='www.littlelaketheatre.org', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)')))"
+  },
+  {
+    "id": "carnegie_museums_about",
+    "url": "https://carnegiemuseums.org/about/",
+    "error": "404 Client Error: Not Found for url: https://carnegiemuseums.org/about/"
+  },
+  {
+    "id": "meadowcroft",
+    "url": "https://www.meadowcroft.org/",
+    "error": "HTTPSConnectionPool(host='www.meadowcroft.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x7dbec888bd90>: Failed to resolve 'www.meadowcroft.org' ([Errno -3] Temporary failure in name resolution)\"))"
+  },
+  {
+    "id": "guidestar",
+    "url": "https://www.guidestar.org/",
+    "error": "403 Client Error: Forbidden for url: https://www.guidestar.org/"
+  },
+  {
+    "id": "cmu_buggy_wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Buggy_(Carnegie_Mellon_University)",
+    "error": "404 Client Error: Not Found for url: https://en.wikipedia.org/wiki/Buggy_(Carnegie_Mellon_University)"
+  }
+]

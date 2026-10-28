@@ -1,0 +1,33 @@
+# Carnegie Mellon University: History, Landmarks & Campus Traditions
+
+Founded in 1900 by Andrew Carnegie as the Carnegie Technical Schools, Carnegie Mellon University (CMU) in Pittsburgh, Pennsylvania, is a world-leading private research university known for computer science, robotics, engineering, business, and the fine arts.
+
+## Groundbreaking Technology & Research
+
+### The NavLab Project
+What is the significance of the NavLab project at CMU? The NavLab (Navigation Laboratory) project at CMU pioneered self-driving car research in the 1980s and 1990s, leading to advancements in autonomous vehicle technology. Researchers at CMU’s Robotics Institute outfitted test vans and passenger vehicles with sensors, cameras, and neural network algorithms (such as ALVINN), culminating in the historic 1995 "No Hands Across America" tour where the vehicle navigated over 2,800 miles autonomously.
+
+### Deep Thought Chess Computer
+What was Deep Thought, and how was CMU involved? Deep Thought was a chess-playing computer developed at Carnegie Mellon University in the 1980s, which later became the foundation for IBM's Deep Blue, the first computer to defeat a world chess champion. Created by CMU researchers including Feng-hsiung Hsu, Thomas Anantharaman, and Murray Campbell, Deep Thought was the first computer to defeat a grandmaster in a tournament game.
+
+### David D. Clark and Computer Networking
+Which CMU alumnus is known for his work in computer networking and the development of the ARPANET? David D. Clark, a CMU alumnus, played a significant role in developing the ARPANET, the precursor to the modern internet. Clark, who graduated from Carnegie Mellon with a degree in electrical engineering, served as the chief protocol architect for the Internet during the 1980s and contributed heavily to TCP/IP design.
+
+## Academic Colleges & Campus Buildings
+
+### Tepper School of Business
+What is the name of Carnegie Mellon's business school? Carnegie Mellon's business school is named the Tepper School of Business. Originally established in 1949 as the Graduate School of Industrial Administration (GSIA), it was renamed in 2004 following a landmark endowment gift from alumnus and hedge fund investor David A. Tepper. The school is globally recognized for pioneering quantitative analysis and management science.
+
+### College of Fine Arts Building
+Which building on Carnegie Mellon's campus houses the College of Fine Arts? The College of Fine Arts Building houses the College of Fine Arts at Carnegie Mellon. Designed by architect Henry Hornbostel and completed in 1916, this iconic stone edifice features Beaux-Arts styling, majestic murals, grand arched entryways, and studios for architecture, art, drama, design, and music.
+
+## Campus Landmarks & Student Traditions
+
+### 'The Cut'
+What is the significance of 'The Cut' on CMU's campus? 'The Cut' is a central grassy area on campus that was originally a ravine filled in to create open space for gatherings and events. Running alongside Forbes Avenue and the campus lawn, The Cut serves as the primary outdoor gathering spot for university celebrations, relaxation, student activities, and Spring Carnival.
+
+### The Kiltie Band
+What is the 'Kiltie Band' at Carnegie Mellon? The 'Kiltie Band' is a marching band at Carnegie Mellon where members traditionally wear kilts during performances. Reflecting the university's Scottish heritage and founder Andrew Carnegie's roots, the student band performs in full Scottish regalia at football games, parades, and campus rallies.
+
+### Scotty Saturday
+What is the 'Scotty Saturday' tradition at Carnegie Mellon? 'Scotty Saturday' is a tradition during Homecoming Weekend featuring various events and activities for students and alumni. Held on campus, Scotty Saturday includes family-friendly games, festival booths, athletics tailgates, musical performances, and gatherings celebrating Tartan spirit.
